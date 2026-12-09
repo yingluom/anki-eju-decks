@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "exam_repository": "yingluom/eju-mock-exam",
+  "exam_commit": "d4cfe355da7decee73fba644a4e276114b0b3743",
+  "exam_files_sha256": {
+    "jp-2019-1.json": "3ab1f423b83156e590a3278e47405620a9424c44fafa5dcb44351c388bb427ad",
+    "jp-2020-2.json": "c713e067e7545903c72ce518f19bc95461a6ca8d8fcbffe3eca8cbd3b7a09891",
+    "jp-2021-1.json": "e987b3ddbe76184574fe1f7886fc04c35aaa268b2e111fd604f0ded566b658e0",
+    "jp-2021-2.json": "c204dfcbd4d1df213f5ada5c2bcab0041a2554ece8530ec7ff6f0a25c008eb18",
+    "jp-2022-1.json": "9434b53debef5c75d311a7657a56402c3c6dc6a8c1e0293024c36cf3cf1bede5",
+    "jp-2022-2.json": "3fc1ff3f3781eab0beeb824a1af24e61b50c8ee57c9d17f5e7856481001d6114",
+    "jp-2023-1.json": "84a088472f01a731b887302e81739756abe4fd994f6ec81e162c083e4abdf208",
+    "jp-2023-2.json": "69422d46a24c162961ad686e8f261729e82ee5c739c47e19ef8c59c756b9c62e"
+  },
+  "teaching_repository": "5mdld/anki-jlpt-decks",
+  "teaching_commit": "bfcaf2f3829b6aef38bf4eff967f974bf32b2dc2",
+  "teaching_tsv_git_blob_sha": "f345bd73a9d60aaf1a46bb83979ca59be65fb01b"
+}

@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "project": "anki-eju-decks",
+  "release": "v26.12.10",
+  "release_date": "2026-12-10",
+  "guid_namespace": "anki-eju-decks:note:v1:",
+  "model": {
+    "id": 171654850448497,
+    "name": "EJU 高频词 · egg rolls 模板 v1",
+    "sort_field": "EjuRank"
+  },
+  "deck": {
+    "id": 31204378801590,
+    "name": "EJU 高频词"
+  },
+  "subdecks": [
+    {
+      "id": 187139648198788,
+      "name": "EJU 高频词::01 高频",
+      "selection": "EJU真题至少8个回次出现"
+    },
+    {
+      "id": 257120692753183,
+      "name": "EJU 高频词::02 中频",
+      "selection": "EJU真题5–7个回次出现"
+    },
+    {
+      "id": 243717978139366,
+      "name": "EJU 高频词::03 低频",
+      "selection": "EJU真题3–4个回次出现"
+    }
+  ],
+  "fields": [
+    "NoteID",
+    "VocabKanji",
+    "VocabPitch",
+    "VocabPoS",
+    "VocabFurigana",
+    "VocabDefSC",
+    "VocabDefTC",
+    "VocabPlus",
+    "VocabAudio",
+    "SentType1",
+    "SentKanji1",
+    "SentFurigana1",
+    "SentDefSC1",
+    "SentDefTC1",
+    "SentAudio1",
+    "SentType2",
+    "SentKanji2",
+    "SentFurigana2",
+    "SentDefSC2",
+    "SentDefTC2",
+    "SentAudio2",
+    "SentType3",
+    "SentKanji3",
+    "SentFurigana3",
+    "SentDefSC3",
+    "SentDefTC3",
+    "SentAudio3",
+    "SentType4",
+    "SentKanji4",
+    "SentFurigana4",
+    "SentDefSC4",
+    "SentDefTC4",
+    "SentAudio4",
+    "Sort",
+    "Alt1",
+    "Alt2",
+    "UpstreamNoteID",
+    "EjuExamCount",
+    "EjuTokenCount",
+    "EjuCorpusSize",
+    "EjuRank",
+    "EjuSources"
+  ],
+  "templates": [
+    {
+      "name": "日→中",
+      "front": "eju-日-中-front.html",
+      "back": "eju-日-中-back.html",
+      "id": 110831783958145
+    },
+    {
+      "name": "中→日",
+      "front": "eju-中-日-front.html",
+      "back": "eju-中-日-back.html",
+      "id": 115548578771641
+    }
+  ],
+  "css": "eju-styles.css",
+  "static_media": [
+    "_SourceHanSerifCN-Medium.otf",
+    "_SourceHanSerifJP-Medium.otf",
+    "_SourceHanSerifTW-Medium.otf"
+  ],
+  "identity_policy": "All model, field, template and source deck IDs are fixed project namespaced SHA-256 prefixes. Note GUIDs hash guid_namespace + NoteID only. Never change these IDs, field order, or card ordinals after publishing v1. Anki maps source deck names onto target collection-local deck IDs on import. Single-direction and bidirectional releases intentionally share note identity.",
+  "field_ids": {
+    "NoteID": 211739689538542,
+    "VocabKanji": 56964361738478,
+    "VocabPitch": 130347976902485,
+    "VocabPoS": 117266636478977,
+    "VocabFurigana": 265178655612472,
+    "VocabDefSC": 192843246987918,
+    "VocabDefTC": 78475498780083,
+    "VocabPlus": 196977475513111,
+    "VocabAudio": 177107188601381,
+    "SentType1": 76165392038990,
+    "SentKanji1": 148595572321186,
+    "SentFurigana1": 67963083591162,
+    "SentDefSC1": 167151360550984,
+    "SentDefTC1": 167771148862901,
+    "SentAudio1": 258595796273226,
+    "SentType2": 221414541324723,
+    "SentKanji2": 50763928327235,
+    "SentFurigana2": 191985217567411,
+    "SentDefSC2": 187129769837647,
+    "SentDefTC2": 34029212563657,
+    "SentAudio2": 142079070721940,
+    "SentType3": 25853246243016,
+    "SentKanji3": 6256557370751,
+    "SentFurigana3": 266456497542341,
+    "SentDefSC3": 75079578622088,
+    "SentDefTC3": 247852576874380,
+    "SentAudio3": 27276150023481,
+    "SentType4": 207101498039886,
+    "SentKanji4": 17017012630919,
+    "SentFurigana4": 86102266022925,
+    "SentDefSC4": 114011629079923,
+    "SentDefTC4": 216382298604712,
+    "SentAudio4": 271313886288467,
+    "Sort": 237446787604884,
+    "Alt1": 27730117174895,
+    "Alt2": 86827646214134,
+    "UpstreamNoteID": 119812411650644,
+    "EjuExamCount": 268202350489748,
+    "EjuTokenCount": 2289974750610,
+    "EjuCorpusSize": 172882247174612,
+    "EjuRank": 60367987659483,
+    "EjuSources": 82779151922850
+  },
+  "release_timestamp": "2026-12-10T08:04:07+09:00"
+}

@@ -1,0 +1,290 @@
+name: Build and publish Anki decks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - VERSION
+      - requirements.txt
+      - requirements-audio.txt
+      - tests/**
+      - deck-source/**
+      - data/**
+      - scripts/**
+      - licenses/**
+      - LICENSE
+      - THIRD_PARTY_NOTICES.md
+      - docs/RELEASE_NOTES.md
+      - .github/workflows/release.yml
+  pull_request:
+    branches: [main]
+    paths:
+      - VERSION
+      - requirements.txt
+      - requirements-audio.txt
+      - tests/**
+      - deck-source/**
+      - data/**
+      - scripts/**
+      - licenses/**
+      - LICENSE
+      - THIRD_PARTY_NOTICES.md
+      - docs/RELEASE_NOTES.md
+      - .github/workflows/release.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and import both card variants
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    outputs:
+      version: ${{ steps.release_version.outputs.version }}
+    steps:
+      - name: Check out source
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Read release version
+        id: release_version
+        run: |
+          python - <<'PY'
+          import datetime
+          import gzip
+          import json
+          import os
+          import pathlib
+          import re
+
+          version = pathlib.Path('VERSION').read_text(encoding='utf-8').strip()
+          if not re.fullmatch(r'v\d{2}\.\d{2}\.\d{2}(?:\.\d+)?', version):
+              raise SystemExit('VERSION must use vYY.MM.DD or vYY.MM.DD.N.')
+          release_date = datetime.datetime.strptime('.'.join(version[1:].split('.')[:3]), '%y.%m.%d').date().isoformat()
+          schema = json.loads(pathlib.Path('data/schema.json').read_text(encoding='utf-8'))
+          if schema['release'] != version or schema['release_date'] != release_date:
+              raise SystemExit('VERSION and data/schema.json release metadata must agree.')
+          notes = json.loads(gzip.decompress(pathlib.Path('deck-source/notes.json.gz').read_bytes()))
+          for note in notes['notes']:
+              tag_parts = {part for tag in note['tags'] for part in tag.split('::')}
+              if version not in tag_parts:
+                  raise SystemExit('Regenerate notes.json so every card has the current version tag.')
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+              output.write(f'version={version}\n')
+          PY
+
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Fetch and verify the required upstream media
+        run: python scripts/fetch_media.py
+
+      - name: Check source-cleaning and lexical regressions
+        run: |
+          python - <<'PY'
+          import json
+          import gzip
+          import pathlib
+          import zipfile
+          commit = json.loads(gzip.decompress(pathlib.Path('deck-source/notes.json.gz').read_bytes()))['upstream_commit']
+          archive = pathlib.Path('.cache') / f'anki-jlpt-decks-{commit}.zip'
+          with zipfile.ZipFile(archive) as source:
+              names = [name for name in source.namelist() if name.endswith('/deck-source/notes.csv')]
+              if len(names) != 1:
+                  raise SystemExit('Expected exactly one pinned upstream notes.csv.')
+              pathlib.Path('build/upstream-notes.tsv').write_bytes(source.read(names[0]))
+          PY
+          UPSTREAM_NOTES=build/upstream-notes.tsv python -m unittest discover -s tests -p 'test_*.py' -v
+
+      - name: Verify frozen inputs and corpus evidence
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib
+          frozen = json.loads(pathlib.Path('data/frozen-inputs.json').read_text())
+          assert frozen['version'] == pathlib.Path('VERSION').read_text().strip()
+          for name, expected in frozen['sha256'].items():
+              actual = hashlib.sha256(pathlib.Path(name).read_bytes()).hexdigest()
+              if actual != expected:
+                  raise SystemExit(f'Frozen input hash mismatch: {name}')
+          PY
+          python scripts/verify_corpus.py --root . --output dist/validation-corpus.json
+
+      - name: Build and validate the Japanese to Chinese deck
+        run: |
+          python scripts/build_deck.py \
+            --output dist/anki-eju-decks.apkg \
+            --validation-output dist/validation-standard.json \
+            --render-dir build/rendered
+
+      - name: Build and validate the bidirectional deck
+        run: |
+          python scripts/build_deck.py \
+            --reverse \
+            --output dist/anki-eju-decks-bidirectional.apkg \
+            --validation-output dist/validation-bidirectional.json \
+            --render-dir build/rendered-bidirectional
+
+      - name: Prepare the frequency table and checksums
+        run: |
+          python - <<'PY'
+          import hashlib
+          import pathlib
+          import shutil
+
+          destination = pathlib.Path('dist')
+          shutil.copyfile('data/frequency.csv', destination / 'frequency.csv')
+          shutil.copyfile('data/corpus-vocabulary.csv', destination / 'corpus-vocabulary.csv')
+          names = [
+              'anki-eju-decks.apkg',
+              'anki-eju-decks-bidirectional.apkg',
+              'frequency.csv',
+              'corpus-vocabulary.csv',
+              'validation-corpus.json',
+              'validation-standard.json',
+              'validation-bidirectional.json',
+          ]
+          lines = []
+          for name in names:
+              path = destination / name
+              if not path.is_file() or not path.stat().st_size:
+                  raise SystemExit(f'Missing or empty release asset: {path}')
+              with path.open('rb') as stream:
+                  digest = hashlib.file_digest(stream, 'sha256').hexdigest()
+              lines.append(f'{digest}  {name}\n')
+          (destination / 'SHA256SUMS').write_text(''.join(lines), encoding='utf-8')
+          PY
+
+      - name: Save verified release assets
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-assets-${{ steps.release_version.outputs.version }}
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+          path: |
+            dist/anki-eju-decks.apkg
+            dist/anki-eju-decks-bidirectional.apkg
+            dist/frequency.csv
+            dist/corpus-vocabulary.csv
+            dist/validation-corpus.json
+            dist/validation-standard.json
+            dist/validation-bidirectional.json
+            dist/SHA256SUMS
+
+  release:
+    name: Publish a new immutable version
+    needs: build
+    if: github.repository == 'yingluom/anki-eju-decks' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      actions: read
+    env:
+      RELEASE_VERSION: ${{ needs.build.outputs.version }}
+    steps:
+      - name: Refuse to overwrite an existing release or tag
+        id: release_state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.error
+          import urllib.parse
+          import urllib.request
+
+          version = os.environ['RELEASE_VERSION']
+          repository = os.environ['GITHUB_REPOSITORY']
+          base = f"{os.environ['GITHUB_API_URL']}/repos/{repository}"
+          headers = {
+              'Accept': 'application/vnd.github+json',
+              'Authorization': f"Bearer {os.environ['GH_TOKEN']}",
+              'User-Agent': 'anki-eju-decks-release',
+              'X-GitHub-Api-Version': '2022-11-28',
+          }
+
+          def get(path):
+              request = urllib.request.Request(base + path, headers=headers)
+              try:
+                  with urllib.request.urlopen(request, timeout=30) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as error:
+                  if error.code == 404:
+                      return None
+                  raise RuntimeError(f'GitHub version check failed: HTTP {error.code}') from error
+
+          encoded = urllib.parse.quote(version, safe='')
+          existing = get(f'/releases/tags/{encoded}')
+          if existing is not None:
+              publish = 'false'
+              message = (
+                  f'{version} already exists. Its tag and assets are unchanged. '
+                  'Update VERSION and the release notes for the next release.'
+              )
+              print(f'::notice title=Existing release preserved::{message}')
+              with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as summary:
+                  summary.write(f'### Existing release preserved\n\n{message}\n')
+          else:
+              if get(f'/git/ref/tags/{encoded}') is not None:
+                  raise SystemExit(
+                      f'{version} is already a Git tag but has no release. '
+                      'Choose a new VERSION; this workflow will not reuse or move the tag.'
+                  )
+              publish = 'true'
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
+              output.write(f'publish={publish}\n')
+          PY
+
+      - name: Check out the matching release notes
+        if: steps.release_state.outputs.publish == 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Download this run's verified assets
+        if: steps.release_state.outputs.publish == 'true'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: release-assets-${{ needs.build.outputs.version }}
+          path: dist
+
+      - name: Verify downloaded checksums
+        if: steps.release_state.outputs.publish == 'true'
+        working-directory: dist
+        run: sha256sum --check SHA256SUMS
+
+      - name: Create the release and its tag at the built commit
+        if: steps.release_state.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$RELEASE_VERSION" \
+            dist/anki-eju-decks.apkg \
+            dist/anki-eju-decks-bidirectional.apkg \
+            dist/frequency.csv \
+            dist/corpus-vocabulary.csv \
+            dist/validation-corpus.json \
+            dist/validation-standard.json \
+            dist/validation-bidirectional.json \
+            dist/SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" \
+            --title "$RELEASE_VERSION · EJU 高频词" \
+            --notes-file docs/RELEASE_NOTES.md

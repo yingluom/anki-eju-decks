@@ -1,0 +1,5720 @@
+{
+  "accessed_date": "2026-12-10",
+  "official_index": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/",
+  "sources": [
+    {
+      "exam_id": "jp-2011-1",
+      "year": 2011,
+      "session": 1,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/18/2011_1question_iafl.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2011_1.html",
+      "sha256": "27d0667b2faf01f72f9247370adcf5960c409ae9d867d563446f4f04d758cf19",
+      "pages": 12,
+      "id": "jp-2011-1/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 821,
+          "japanese_chars": 491,
+          "ocr_confidence": 88.23,
+          "ocr_review_required": false,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 190,
+          "japanese_chars": 109,
+          "ocr_confidence": 87.76,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 356,
+          "japanese_chars": 249,
+          "ocr_confidence": 93.12,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 206
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 150,
+          "japanese_chars": 72,
+          "ocr_confidence": 85.15,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 622,
+          "japanese_chars": 483,
+          "ocr_confidence": 86.96,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 480
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 454,
+          "japanese_chars": 291,
+          "ocr_confidence": 91.14,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 291
+        },
+        {
+          "page": 7,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 549,
+          "japanese_chars": 408,
+          "ocr_confidence": 91.08,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 392
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 342,
+          "japanese_chars": 209,
+          "ocr_confidence": 87.83,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 9,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 501,
+          "japanese_chars": 203,
+          "ocr_confidence": 89.1,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 200
+        },
+        {
+          "page": 10,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 497,
+          "japanese_chars": 154,
+          "ocr_confidence": 90.21,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 161
+        },
+        {
+          "page": 11,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 363,
+          "japanese_chars": 182,
+          "ocr_confidence": 92.0,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 187
+        },
+        {
+          "page": 12,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 332,
+          "japanese_chars": 212,
+          "ocr_confidence": 90.41,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2011-1",
+      "year": 2011,
+      "session": 1,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/18/2011-1script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2011_1.html",
+      "sha256": "bba32c1954cda4dfcdba12e4b086ea351e8f129267320a0415284e2fd6998a5b",
+      "pages": 2,
+      "id": "jp-2011-1/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 927,
+          "japanese_chars": 699,
+          "ocr_confidence": 90.25,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 666
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 619,
+          "japanese_chars": 440,
+          "ocr_confidence": 89.82,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 400
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2011-1",
+      "year": 2011,
+      "session": 1,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2011_1script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2011_1.html",
+      "sha256": "79e3698ee90b39edd14d30099e2b64eb342d69adf616317a937d95d3db8126b0",
+      "pages": 9,
+      "id": "jp-2011-1/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 615,
+          "japanese_chars": 448,
+          "ocr_confidence": 73.66,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 431
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1054,
+          "japanese_chars": 847,
+          "ocr_confidence": 81.18,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 853
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 980,
+          "japanese_chars": 739,
+          "ocr_confidence": 80.08,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 722
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1021,
+          "japanese_chars": 773,
+          "ocr_confidence": 85.43,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 755
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 628,
+          "japanese_chars": 431,
+          "ocr_confidence": 91.76,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 415
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1121,
+          "japanese_chars": 878,
+          "ocr_confidence": 87.39,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 882
+        },
+        {
+          "page": 7,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1114,
+          "japanese_chars": 797,
+          "ocr_confidence": 92.46,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 774
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 956,
+          "japanese_chars": 715,
+          "ocr_confidence": 90.94,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 725
+        },
+        {
+          "page": 9,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1013,
+          "japanese_chars": 782,
+          "ocr_confidence": 89.26,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 786
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2011-2",
+      "year": 2011,
+      "session": 2,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2011_2question_jafl_1.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2011_2.html",
+      "sha256": "03757d2fc09c0172622024c16ec7e42bfd6e083fa3308dd69d470a4c89349de1",
+      "pages": 12,
+      "id": "jp-2011-2/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 961,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 263,
+          "japanese_chars": 113,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 366,
+          "japanese_chars": 194,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 148
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 214,
+          "japanese_chars": 69,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 861,
+          "japanese_chars": 398,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 398
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 897,
+          "japanese_chars": 624,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 625
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 624,
+          "japanese_chars": 424,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 421
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 407,
+          "japanese_chars": 206,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 756,
+          "japanese_chars": 306,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 313
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 570,
+          "japanese_chars": 270,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 269
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 878,
+          "japanese_chars": 109,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 106
+        },
+        {
+          "page": 12,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 444,
+          "japanese_chars": 216,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2011-2",
+      "year": 2011,
+      "session": 2,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/18/2011-2script_jaf_lr.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2011_2.html",
+      "sha256": "97f7e384cc38f743dc83da7f3cdb8ec4cdd56f9ea75d67bc13c2e839f09f5239",
+      "pages": 2,
+      "id": "jp-2011-2/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 989,
+          "japanese_chars": 726,
+          "ocr_confidence": 93.6,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 662
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 504,
+          "japanese_chars": 370,
+          "ocr_confidence": 93.78,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 370
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2011-2",
+      "year": 2011,
+      "session": 2,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2011_2script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2011_2.html",
+      "sha256": "426c3c3200f3fc40fef5b8f8e976e8fe5c25717b0b4a1398e095d35941b3cc55",
+      "pages": 10,
+      "id": "jp-2011-2/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1034,
+          "japanese_chars": 760,
+          "ocr_confidence": 88.61,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 722
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 873,
+          "japanese_chars": 682,
+          "ocr_confidence": 87.67,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 683
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 588,
+          "japanese_chars": 422,
+          "ocr_confidence": 89.9,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 389
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1166,
+          "japanese_chars": 762,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 777
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1290,
+          "japanese_chars": 769,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 734
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1261,
+          "japanese_chars": 694,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 683
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1136,
+          "japanese_chars": 750,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 740
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1108,
+          "japanese_chars": 733,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 717
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1285,
+          "japanese_chars": 893,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 898
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 186,
+          "japanese_chars": 57,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 57
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2012-1",
+      "year": 2012,
+      "session": 1,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2012_1question_jafl_1.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2012_1.html",
+      "sha256": "f224c074c975d0ec7b1e1ed41762bcbbb076cb828e0cff91eb574eba12538b59",
+      "pages": 16,
+      "id": "jp-2012-1/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 978,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 275,
+          "japanese_chars": 113,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 494,
+          "japanese_chars": 255,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 209
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 226,
+          "japanese_chars": 69,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 787,
+          "japanese_chars": 408,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 408
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 859,
+          "japanese_chars": 521,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 487
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 683,
+          "japanese_chars": 358,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 344
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 798,
+          "japanese_chars": 426,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 412
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1156,
+          "japanese_chars": 691,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 671
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 418,
+          "japanese_chars": 206,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 536,
+          "japanese_chars": 149,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 150
+        },
+        {
+          "page": 12,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 778,
+          "japanese_chars": 185,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 185
+        },
+        {
+          "page": 13,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 740,
+          "japanese_chars": 252,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 251
+        },
+        {
+          "page": 14,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1086,
+          "japanese_chars": 284,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 285
+        },
+        {
+          "page": 15,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 538,
+          "japanese_chars": 118,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 94
+        },
+        {
+          "page": 16,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 431,
+          "japanese_chars": 216,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2012-1",
+      "year": 2012,
+      "session": 1,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/30/2012-1script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2012_1.html",
+      "sha256": "d765bfd981efa42811786741a6d1ad87b7f85cf0db8e4cb097e9a8c5d68fe696",
+      "pages": 3,
+      "id": "jp-2012-1/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 939,
+          "japanese_chars": 698,
+          "ocr_confidence": 93.49,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 674
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 788,
+          "japanese_chars": 600,
+          "ocr_confidence": 93.3,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 599
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 997,
+          "japanese_chars": 757,
+          "ocr_confidence": 92.8,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 731
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2012-1",
+      "year": 2012,
+      "session": 1,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2012_1script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2012_1.html",
+      "sha256": "b8e98846af173c3426e36e0252113ab2c84ee43b4dd0b8e1c4b34588bc19b2d5",
+      "pages": 9,
+      "id": "jp-2012-1/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 613,
+          "japanese_chars": 444,
+          "ocr_confidence": 88.06,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 410
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1116,
+          "japanese_chars": 866,
+          "ocr_confidence": 86.21,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 871
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 574,
+          "japanese_chars": 354,
+          "ocr_confidence": 80.84,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 343
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1307,
+          "japanese_chars": 852,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 840
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1285,
+          "japanese_chars": 707,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 691
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1207,
+          "japanese_chars": 867,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 879
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1161,
+          "japanese_chars": 650,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 639
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1214,
+          "japanese_chars": 778,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 789
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1217,
+          "japanese_chars": 829,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 830
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2012-2",
+      "year": 2012,
+      "session": 2,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2012_2question_jafl_1.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2012_2.html",
+      "sha256": "4f210e0bc3bcc8c99de8e17b8fa367efd3095254bdf0f4077e5e85d35a903221",
+      "pages": 14,
+      "id": "jp-2012-2/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 971,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 241,
+          "japanese_chars": 110,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 431,
+          "japanese_chars": 275,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 232
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 179,
+          "japanese_chars": 66,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 683,
+          "japanese_chars": 454,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 454
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 686,
+          "japanese_chars": 302,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 304
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 864,
+          "japanese_chars": 658,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 638
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 376,
+          "japanese_chars": 126,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 126
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 382,
+          "japanese_chars": 203,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 518,
+          "japanese_chars": 93,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 94
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 525,
+          "japanese_chars": 158,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 138
+        },
+        {
+          "page": 12,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 650,
+          "japanese_chars": 134,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 110
+        },
+        {
+          "page": 13,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 408,
+          "japanese_chars": 104,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 109
+        },
+        {
+          "page": 14,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 396,
+          "japanese_chars": 213,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2012-2",
+      "year": 2012,
+      "session": 2,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/31/2012-2script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2012_2.html",
+      "sha256": "e3017f8f691c6dd5865730b35aa3d39442b45e8323e36a5bd871247434af5d56",
+      "pages": 2,
+      "id": "jp-2012-2/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1004,
+          "japanese_chars": 794,
+          "ocr_confidence": 92.73,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 789
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 882,
+          "japanese_chars": 663,
+          "ocr_confidence": 91.39,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 628
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2012-2",
+      "year": 2012,
+      "session": 2,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/31/2012_2script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2012_2.html",
+      "sha256": "4686efeea72a0ecf987c804a6487639a7a155eca00292861238ecfa6c1dd63fe",
+      "pages": 9,
+      "id": "jp-2012-2/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 747,
+          "japanese_chars": 574,
+          "ocr_confidence": 85.67,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 544
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1097,
+          "japanese_chars": 875,
+          "ocr_confidence": 81.25,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 874
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 600,
+          "japanese_chars": 422,
+          "ocr_confidence": 81.79,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 392
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1074,
+          "japanese_chars": 836,
+          "ocr_confidence": 92.58,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 823
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1001,
+          "japanese_chars": 755,
+          "ocr_confidence": 91.54,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 747
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 942,
+          "japanese_chars": 700,
+          "ocr_confidence": 92.65,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 667
+        },
+        {
+          "page": 7,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1049,
+          "japanese_chars": 800,
+          "ocr_confidence": 93.64,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 807
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1068,
+          "japanese_chars": 862,
+          "ocr_confidence": 92.67,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 862
+        },
+        {
+          "page": 9,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 920,
+          "japanese_chars": 735,
+          "ocr_confidence": 93.34,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 735
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2013-1",
+      "year": 2013,
+      "session": 1,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2013_1question_jafl_1.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2013_1.html",
+      "sha256": "cf5be31c85c72ba750dc8e669b45a56079ff545ec75c4e5657ec485e0ed52479",
+      "pages": 19,
+      "id": "jp-2013-1/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 971,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 241,
+          "japanese_chars": 110,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 521,
+          "japanese_chars": 350,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 308
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 192,
+          "japanese_chars": 66,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 832,
+          "japanese_chars": 603,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 583
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 949,
+          "japanese_chars": 551,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 539
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 617,
+          "japanese_chars": 249,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 263
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 727,
+          "japanese_chars": 528,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 529
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 325,
+          "japanese_chars": 153,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 153
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 789,
+          "japanese_chars": 546,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 513
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 446,
+          "japanese_chars": 214,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 214
+        },
+        {
+          "page": 12,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 382,
+          "japanese_chars": 203,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 13,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 455,
+          "japanese_chars": 125,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 103
+        },
+        {
+          "page": 14,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 582,
+          "japanese_chars": 132,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 97
+        },
+        {
+          "page": 15,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 828,
+          "japanese_chars": 284,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 287
+        },
+        {
+          "page": 16,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 530,
+          "japanese_chars": 153,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 156
+        },
+        {
+          "page": 17,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 942,
+          "japanese_chars": 198,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 174
+        },
+        {
+          "page": 18,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 466,
+          "japanese_chars": 119,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 98
+        },
+        {
+          "page": 19,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 396,
+          "japanese_chars": 213,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2013-1",
+      "year": 2013,
+      "session": 1,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/22/2013-1script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2013_1.html",
+      "sha256": "e85c5c9e9e4147143c17a0ab02a786d7bd6ceaee0522b8bb4f3d58de550a332f",
+      "pages": 3,
+      "id": "jp-2013-1/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 869,
+          "japanese_chars": 689,
+          "ocr_confidence": 92.17,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 680
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1059,
+          "japanese_chars": 822,
+          "ocr_confidence": 92.94,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 800
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1068,
+          "japanese_chars": 829,
+          "ocr_confidence": 92.48,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 829
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2013-1",
+      "year": 2013,
+      "session": 1,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2013_1script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2013_1.html",
+      "sha256": "e5f6a54490174d604a07308ec9d133965e86f8658e60a54e7ed455b891c554d5",
+      "pages": 9,
+      "id": "jp-2013-1/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 731,
+          "japanese_chars": 548,
+          "ocr_confidence": 78.06,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 511
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1088,
+          "japanese_chars": 874,
+          "ocr_confidence": 83.49,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 877
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 533,
+          "japanese_chars": 333,
+          "ocr_confidence": 78.61,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 339
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1046,
+          "japanese_chars": 810,
+          "ocr_confidence": 92.6,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 786
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 940,
+          "japanese_chars": 710,
+          "ocr_confidence": 93.48,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 708
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1059,
+          "japanese_chars": 844,
+          "ocr_confidence": 93.1,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 851
+        },
+        {
+          "page": 7,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1028,
+          "japanese_chars": 775,
+          "ocr_confidence": 93.96,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 757
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 992,
+          "japanese_chars": 785,
+          "ocr_confidence": 93.65,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 787
+        },
+        {
+          "page": 9,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1038,
+          "japanese_chars": 814,
+          "ocr_confidence": 92.75,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 816
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2013-2",
+      "year": 2013,
+      "session": 2,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2013_2question_jafl_1.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2013_2.html",
+      "sha256": "02b4997536dcc8ca25bc9c1f25ee6cfaf91a7e3e88f441f4fd9f0f144b746662",
+      "pages": 12,
+      "id": "jp-2013-2/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 970,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 267,
+          "japanese_chars": 113,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 533,
+          "japanese_chars": 301,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 258
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 218,
+          "japanese_chars": 69,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 804,
+          "japanese_chars": 453,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 431
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 662,
+          "japanese_chars": 416,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 397
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1093,
+          "japanese_chars": 659,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 642
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 803,
+          "japanese_chars": 364,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 361
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 448,
+          "japanese_chars": 206,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 522,
+          "japanese_chars": 115,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 112
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 437,
+          "japanese_chars": 95,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 69
+        },
+        {
+          "page": 12,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 468,
+          "japanese_chars": 216,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2013-2",
+      "year": 2013,
+      "session": 2,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/22/2013-2script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2013_2.html",
+      "sha256": "8b9a0da4237d1ff44bf102013476b0f37b24e3070db9776daa7058c90972e27a",
+      "pages": 1,
+      "id": "jp-2013-2/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1142,
+          "japanese_chars": 897,
+          "ocr_confidence": 93.6,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 888
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2013-2",
+      "year": 2013,
+      "session": 2,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2013_2script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2013_2.html",
+      "sha256": "02fef81d3399a0c052db295c46e0e9b0f5be1a01d5a0db0d9f53267d8e27b84d",
+      "pages": 9,
+      "id": "jp-2013-2/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 645,
+          "japanese_chars": 469,
+          "ocr_confidence": 84.86,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 437
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1213,
+          "japanese_chars": 999,
+          "ocr_confidence": 88.14,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 1007
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1007,
+          "japanese_chars": 742,
+          "ocr_confidence": 84.83,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 716
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 628,
+          "japanese_chars": 437,
+          "ocr_confidence": 86.11,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 404
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1353,
+          "japanese_chars": 888,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 895
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1265,
+          "japanese_chars": 802,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 777
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1163,
+          "japanese_chars": 711,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 695
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1250,
+          "japanese_chars": 728,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 720
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1290,
+          "japanese_chars": 926,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 932
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2014-1",
+      "year": 2014,
+      "session": 1,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2014_1question_jafl_1.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2014_1.html",
+      "sha256": "7de73606680c5f10b72d175da8e95ca0e494f1d7e866e7e6b7ae9fefd05c4ab3",
+      "pages": 21,
+      "id": "jp-2014-1/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 971,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 228,
+          "japanese_chars": 110,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 458,
+          "japanese_chars": 284,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 242
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 179,
+          "japanese_chars": 66,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 677,
+          "japanese_chars": 459,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 460
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 799,
+          "japanese_chars": 400,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 380
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 627,
+          "japanese_chars": 357,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 357
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 700,
+          "japanese_chars": 467,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 469
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 697,
+          "japanese_chars": 419,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 411
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 802,
+          "japanese_chars": 589,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 566
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 498,
+          "japanese_chars": 265,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 265
+        },
+        {
+          "page": 12,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 882,
+          "japanese_chars": 575,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 562
+        },
+        {
+          "page": 13,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 428,
+          "japanese_chars": 251,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 251
+        },
+        {
+          "page": 14,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1158,
+          "japanese_chars": 731,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 732
+        },
+        {
+          "page": 15,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 827,
+          "japanese_chars": 475,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 475
+        },
+        {
+          "page": 16,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 368,
+          "japanese_chars": 203,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 17,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 465,
+          "japanese_chars": 158,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 142
+        },
+        {
+          "page": 18,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 570,
+          "japanese_chars": 174,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 184
+        },
+        {
+          "page": 19,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 538,
+          "japanese_chars": 152,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 152
+        },
+        {
+          "page": 20,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 376,
+          "japanese_chars": 121,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 102
+        },
+        {
+          "page": 21,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 383,
+          "japanese_chars": 213,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2014-1",
+      "year": 2014,
+      "session": 1,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/30/2014-1script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2014_1.html",
+      "sha256": "fa68c361788960347affc1f75054986e759eacb84a053e72867a830fd92988ae",
+      "pages": 2,
+      "id": "jp-2014-1/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 952,
+          "japanese_chars": 734,
+          "ocr_confidence": 89.54,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 719
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1050,
+          "japanese_chars": 820,
+          "ocr_confidence": 88.38,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 820
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2014-1",
+      "year": 2014,
+      "session": 1,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2014_1script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2014_1.html",
+      "sha256": "aed5f0df61d1a04d996096b9e392cd85b789f20f5059ebf204fab0e933a262cf",
+      "pages": 9,
+      "id": "jp-2014-1/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 655,
+          "japanese_chars": 465,
+          "ocr_confidence": 77.75,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 420
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1151,
+          "japanese_chars": 922,
+          "ocr_confidence": 80.66,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 927
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1100,
+          "japanese_chars": 837,
+          "ocr_confidence": 82.72,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 811
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 647,
+          "japanese_chars": 513,
+          "ocr_confidence": 77.37,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 514
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1256,
+          "japanese_chars": 840,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 821
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1219,
+          "japanese_chars": 803,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 805
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1165,
+          "japanese_chars": 766,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 774
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1296,
+          "japanese_chars": 889,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 894
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1235,
+          "japanese_chars": 899,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 905
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2014-2",
+      "year": 2014,
+      "session": 2,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2026/06/02/2014_2question_jafl_rev2.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2014_2.html",
+      "sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "pages": 47,
+      "id": "jp-2014-2/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 898,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 45,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 267,
+          "japanese_chars": 113,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 45,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 634,
+          "japanese_chars": 312,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 267
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 76,
+          "japanese_chars": 21,
+          "ocr_confidence": 92.84,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 218,
+          "japanese_chars": 69,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 45,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 706,
+          "japanese_chars": 371,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 372
+        },
+        {
+          "page": 10,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 158,
+          "japanese_chars": 46,
+          "ocr_confidence": 92.59,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 11,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 102,
+          "japanese_chars": 46,
+          "ocr_confidence": 93.32,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 12,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 143,
+          "japanese_chars": 46,
+          "ocr_confidence": 90.38,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 13,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 90,
+          "japanese_chars": 42,
+          "ocr_confidence": 90.09,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 14,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 156,
+          "japanese_chars": 46,
+          "ocr_confidence": 90.14,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 15,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 95,
+          "japanese_chars": 42,
+          "ocr_confidence": 90.09,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 16,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 638,
+          "japanese_chars": 323,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 305
+        },
+        {
+          "page": 17,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 94,
+          "japanese_chars": 42,
+          "ocr_confidence": 90.09,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 18,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 47,
+          "japanese_chars": 42,
+          "ocr_confidence": 90.09,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 19,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 126,
+          "japanese_chars": 66,
+          "ocr_confidence": 88.13,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 20,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 114,
+          "japanese_chars": 47,
+          "ocr_confidence": 90.13,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 21,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 111,
+          "japanese_chars": 49,
+          "ocr_confidence": 88.48,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 22,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 114,
+          "japanese_chars": 48,
+          "ocr_confidence": 88.67,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 23,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 113,
+          "japanese_chars": 47,
+          "ocr_confidence": 90.53,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 24,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 812,
+          "japanese_chars": 536,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 519
+        },
+        {
+          "page": 25,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 517,
+          "japanese_chars": 202,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 199
+        },
+        {
+          "page": 26,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 120,
+          "japanese_chars": 49,
+          "ocr_confidence": 88.47,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 27,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 77,
+          "japanese_chars": 21,
+          "ocr_confidence": 93.29,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 28,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 410,
+          "japanese_chars": 206,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 29,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 45,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 30,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 380,
+          "japanese_chars": 93,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 31,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 98,
+          "japanese_chars": 46,
+          "ocr_confidence": 93.71,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 32,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 102,
+          "japanese_chars": 47,
+          "ocr_confidence": 93.4,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 33,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 103,
+          "japanese_chars": 47,
+          "ocr_confidence": 91.81,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 34,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 458,
+          "japanese_chars": 97,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 98
+        },
+        {
+          "page": 35,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 130,
+          "japanese_chars": 47,
+          "ocr_confidence": 91.72,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 36,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 104,
+          "japanese_chars": 47,
+          "ocr_confidence": 93.76,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 37,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 103,
+          "japanese_chars": 47,
+          "ocr_confidence": 93.66,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 38,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 575,
+          "japanese_chars": 202,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 202
+        },
+        {
+          "page": 39,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 103,
+          "japanese_chars": 47,
+          "ocr_confidence": 93.47,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 40,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 96,
+          "japanese_chars": 43,
+          "ocr_confidence": 92.94,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 41,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 108,
+          "japanese_chars": 47,
+          "ocr_confidence": 92.2,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 42,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 522,
+          "japanese_chars": 106,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 79
+        },
+        {
+          "page": 43,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 77,
+          "japanese_chars": 21,
+          "ocr_confidence": 93.52,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 44,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 427,
+          "japanese_chars": 216,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 45,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 51,
+          "japanese_chars": 4,
+          "ocr_confidence": 94.76,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 46,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 56,
+          "japanese_chars": 6,
+          "ocr_confidence": 83.62,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 47,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 51,
+          "japanese_chars": 4,
+          "ocr_confidence": 93.2,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2014-2",
+      "year": 2014,
+      "session": 2,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/22/2014-2script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2014_2.html",
+      "sha256": "7722e064689768a2085474579b32c144a9c4e04043f49a22663adeffb3cf7725",
+      "pages": 2,
+      "id": "jp-2014-2/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 907,
+          "japanese_chars": 720,
+          "ocr_confidence": 91.45,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 725
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 602,
+          "japanese_chars": 453,
+          "ocr_confidence": 87.68,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 453
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2014-2",
+      "year": 2014,
+      "session": 2,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2014_2script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2014_2.html",
+      "sha256": "92c488efd600d705fd75a586ba973fcc582a9a43490378d73c7a4e396f0164d0",
+      "pages": 9,
+      "id": "jp-2014-2/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 646,
+          "japanese_chars": 466,
+          "ocr_confidence": 82.29,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 421
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1121,
+          "japanese_chars": 895,
+          "ocr_confidence": 84.8,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 897
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 692,
+          "japanese_chars": 509,
+          "ocr_confidence": 82.13,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 476
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1294,
+          "japanese_chars": 892,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 893
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1266,
+          "japanese_chars": 847,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 847
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1178,
+          "japanese_chars": 774,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 764
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1107,
+          "japanese_chars": 687,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 681
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1157,
+          "japanese_chars": 810,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 774
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1224,
+          "japanese_chars": 822,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 822
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2015-1",
+      "year": 2015,
+      "session": 1,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/22/2015_1question_jafl_1.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2015_1.html",
+      "sha256": "3454027339b9457363c5699c94ca2a005646af83735f1b32da682bd10c06f328",
+      "pages": 12,
+      "id": "jp-2015-1/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 895,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 279,
+          "japanese_chars": 113,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 726,
+          "japanese_chars": 299,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 260
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 230,
+          "japanese_chars": 69,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 992,
+          "japanese_chars": 392,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 396
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 893,
+          "japanese_chars": 584,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 569
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 973,
+          "japanese_chars": 644,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 619
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 461,
+          "japanese_chars": 178,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 175
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 424,
+          "japanese_chars": 206,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 578,
+          "japanese_chars": 77,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 74
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 756,
+          "japanese_chars": 211,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 209
+        },
+        {
+          "page": 12,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 443,
+          "japanese_chars": 216,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2015-1",
+      "year": 2015,
+      "session": 1,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/22/2015-1script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2015_1.html",
+      "sha256": "8422c54d5f0eb8ffd4c6e1fcf942b02aff43f06ef8f9c0a40837adb74fa6d857",
+      "pages": 1,
+      "id": "jp-2015-1/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1012,
+          "japanese_chars": 724,
+          "ocr_confidence": 89.37,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 692
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2015-1",
+      "year": 2015,
+      "session": 1,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2015_1script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2015_1.html",
+      "sha256": "12c2d66d8499ca8181be135201b058c8b704cd0d3845330413b485d9bede6e18",
+      "pages": 8,
+      "id": "jp-2015-1/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 681,
+          "japanese_chars": 514,
+          "ocr_confidence": 82.73,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 481
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1091,
+          "japanese_chars": 855,
+          "ocr_confidence": 82.02,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 858
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1168,
+          "japanese_chars": 765,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 730
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1304,
+          "japanese_chars": 878,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 866
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1284,
+          "japanese_chars": 872,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 841
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1140,
+          "japanese_chars": 743,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 718
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1283,
+          "japanese_chars": 904,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 907
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1257,
+          "japanese_chars": 882,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 882
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2015-2",
+      "year": 2015,
+      "session": 2,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/22/2015_2question_jafl_1.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2015_2.html",
+      "sha256": "d4904ff24ac946e6f735b3e7da16c39b0daa1b62ffa4e8d0157021a6286a27e9",
+      "pages": 14,
+      "id": "jp-2015-2/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 895,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 279,
+          "japanese_chars": 113,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 635,
+          "japanese_chars": 271,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 229
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 230,
+          "japanese_chars": 69,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 862,
+          "japanese_chars": 608,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 578
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 975,
+          "japanese_chars": 644,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 645
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 781,
+          "japanese_chars": 384,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 363
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 849,
+          "japanese_chars": 588,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 567
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1091,
+          "japanese_chars": 328,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 324
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 754,
+          "japanese_chars": 558,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 525
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 467,
+          "japanese_chars": 242,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 239
+        },
+        {
+          "page": 12,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 424,
+          "japanese_chars": 206,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 13,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 658,
+          "japanese_chars": 140,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 105
+        },
+        {
+          "page": 14,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 443,
+          "japanese_chars": 216,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2015-2",
+      "year": 2015,
+      "session": 2,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/22/2015-2script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2015_2.html",
+      "sha256": "0f628a6c3aa249bb61b46b7ae4ed4271d54b5d9b2f6f36f2502e42c7216c6f20",
+      "pages": 1,
+      "id": "jp-2015-2/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 514,
+          "japanese_chars": 392,
+          "ocr_confidence": 87.79,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 394
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2015-2",
+      "year": 2015,
+      "session": 2,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/31/2015_2script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2015_2.html",
+      "sha256": "6e53dd74bbfb25639625d7693e46459d46938b18a83b5ea33411f82b68511663",
+      "pages": 9,
+      "id": "jp-2015-2/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 986,
+          "japanese_chars": 732,
+          "ocr_confidence": 82.99,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 699
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 783,
+          "japanese_chars": 594,
+          "ocr_confidence": 81.65,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 594
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1103,
+          "japanese_chars": 876,
+          "ocr_confidence": 84.27,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 852
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 822,
+          "japanese_chars": 644,
+          "ocr_confidence": 85.64,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 636
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1014,
+          "japanese_chars": 771,
+          "ocr_confidence": 85.14,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 777
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1269,
+          "japanese_chars": 862,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 872
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1115,
+          "japanese_chars": 695,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 659
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1336,
+          "japanese_chars": 927,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 931
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1277,
+          "japanese_chars": 933,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 937
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2016-1",
+      "year": 2016,
+      "session": 1,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/22/2016_1question_jafl_1.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2016_1.html",
+      "sha256": "34ce898d18bad7967dfdbbcebab15f8a3133f62478390b4a0c5edc34901ae244",
+      "pages": 21,
+      "id": "jp-2016-1/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 896,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 239,
+          "japanese_chars": 110,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 684,
+          "japanese_chars": 345,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 303
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 190,
+          "japanese_chars": 66,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 682,
+          "japanese_chars": 452,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 441
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 786,
+          "japanese_chars": 420,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 431
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 661,
+          "japanese_chars": 399,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 378
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 755,
+          "japanese_chars": 516,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 504
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 697,
+          "japanese_chars": 452,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 434
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 801,
+          "japanese_chars": 538,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 522
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 877,
+          "japanese_chars": 634,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 621
+        },
+        {
+          "page": 12,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 440,
+          "japanese_chars": 235,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 235
+        },
+        {
+          "page": 13,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 775,
+          "japanese_chars": 571,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 545
+        },
+        {
+          "page": 14,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 567,
+          "japanese_chars": 274,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 275
+        },
+        {
+          "page": 15,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 659,
+          "japanese_chars": 456,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 421
+        },
+        {
+          "page": 16,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 438,
+          "japanese_chars": 240,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 240
+        },
+        {
+          "page": 17,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1111,
+          "japanese_chars": 852,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 880
+        },
+        {
+          "page": 18,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 685,
+          "japanese_chars": 374,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 390
+        },
+        {
+          "page": 19,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 381,
+          "japanese_chars": 203,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 20,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 431,
+          "japanese_chars": 128,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 99
+        },
+        {
+          "page": 21,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 399,
+          "japanese_chars": 213,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2016-1",
+      "year": 2016,
+      "session": 1,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/25/2016-1script_jaf_l_1.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2016_1.html",
+      "sha256": "75a092f5fb793c5d2c121f27248443ee751642288b3a6197aa1539dbdca70f74",
+      "pages": 1,
+      "id": "jp-2016-1/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 553,
+          "japanese_chars": 416,
+          "ocr_confidence": 91.07,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 416
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2016-1",
+      "year": 2016,
+      "session": 1,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/30/2016_1script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2016_1.html",
+      "sha256": "3eeb0b4154ffcf26971c71e1a9951ebb25b7afccf921e577957bf4b7e1adbdde",
+      "pages": 9,
+      "id": "jp-2016-1/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 663,
+          "japanese_chars": 482,
+          "ocr_confidence": 90.24,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 443
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1076,
+          "japanese_chars": 851,
+          "ocr_confidence": 89.64,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 851
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 685,
+          "japanese_chars": 490,
+          "ocr_confidence": 90.18,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 466
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 998,
+          "japanese_chars": 768,
+          "ocr_confidence": 93.0,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 751
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1050,
+          "japanese_chars": 824,
+          "ocr_confidence": 90.88,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 829
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1081,
+          "japanese_chars": 865,
+          "ocr_confidence": 92.28,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 866
+        },
+        {
+          "page": 7,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 890,
+          "japanese_chars": 642,
+          "ocr_confidence": 91.92,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 615
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1053,
+          "japanese_chars": 824,
+          "ocr_confidence": 93.27,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 833
+        },
+        {
+          "page": 9,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1004,
+          "japanese_chars": 758,
+          "ocr_confidence": 90.46,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 760
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2016-2",
+      "year": 2016,
+      "session": 2,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2016_2question_jafl.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2016_2.html",
+      "sha256": "bf0f52828980e7b9d4b50a1ea3d3bca99f2c664cae4b995ac94d43c5fc3e3425",
+      "pages": 16,
+      "id": "jp-2016-2/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 971,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 240,
+          "japanese_chars": 110,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 702,
+          "japanese_chars": 275,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 233
+        },
+        {
+          "page": 4,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 191,
+          "japanese_chars": 66,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 833,
+          "japanese_chars": 417,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 427
+        },
+        {
+          "page": 6,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 709,
+          "japanese_chars": 412,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 394
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 611,
+          "japanese_chars": 385,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 385
+        },
+        {
+          "page": 8,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 670,
+          "japanese_chars": 478,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 436
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 458,
+          "japanese_chars": 246,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 246
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 876,
+          "japanese_chars": 546,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 530
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 501,
+          "japanese_chars": 233,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 233
+        },
+        {
+          "page": 12,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 381,
+          "japanese_chars": 203,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 13,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 627,
+          "japanese_chars": 239,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 227
+        },
+        {
+          "page": 14,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 578,
+          "japanese_chars": 245,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 255
+        },
+        {
+          "page": 15,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 406,
+          "japanese_chars": 79,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 79
+        },
+        {
+          "page": 16,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 400,
+          "japanese_chars": 213,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2016-2",
+      "year": 2016,
+      "session": 2,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2016-2script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2016_2.html",
+      "sha256": "9187baba51de77d7cbab92666384b1da914a7308abf2d106a51911a68a8c1a46",
+      "pages": 2,
+      "id": "jp-2016-2/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 925,
+          "japanese_chars": 732,
+          "ocr_confidence": 84.13,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 737
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 608,
+          "japanese_chars": 476,
+          "ocr_confidence": 80.82,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 476
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2016-2",
+      "year": 2016,
+      "session": 2,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/03/24/2016_2script_jaf_lr-3.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2016_2.html",
+      "sha256": "5b3599c315780488e8293646eecaf8037326c304d9e6a56ac1b0bff13bfad525",
+      "pages": 9,
+      "id": "jp-2016-2/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_best_300dpi",
+          "extracted_chars": 1021,
+          "japanese_chars": 445,
+          "ocr_confidence": 76.16,
+          "ocr_review_required": false,
+          "low_resolution_source": true,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 452
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_best_300dpi",
+          "extracted_chars": 1741,
+          "japanese_chars": 846,
+          "ocr_confidence": 76.03,
+          "ocr_review_required": false,
+          "low_resolution_source": true,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 826
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_best_300dpi",
+          "extracted_chars": 1706,
+          "japanese_chars": 836,
+          "ocr_confidence": 77.12,
+          "ocr_review_required": false,
+          "low_resolution_source": true,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 836
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_best_300dpi",
+          "extracted_chars": 1094,
+          "japanese_chars": 518,
+          "ocr_confidence": 78.18,
+          "ocr_review_required": false,
+          "low_resolution_source": true,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 501
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_best_300dpi",
+          "extracted_chars": 1536,
+          "japanese_chars": 739,
+          "ocr_confidence": 77.62,
+          "ocr_review_required": false,
+          "low_resolution_source": true,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 731
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_best_300dpi",
+          "extracted_chars": 1748,
+          "japanese_chars": 860,
+          "ocr_confidence": 77.2,
+          "ocr_review_required": false,
+          "low_resolution_source": true,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 867
+        },
+        {
+          "page": 7,
+          "extraction_method": "tesseract_5.5.0_jpn_best_300dpi",
+          "extracted_chars": 1376,
+          "japanese_chars": 666,
+          "ocr_confidence": 76.55,
+          "ocr_review_required": false,
+          "low_resolution_source": true,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 659
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_best_300dpi",
+          "extracted_chars": 1688,
+          "japanese_chars": 830,
+          "ocr_confidence": 74.57,
+          "ocr_review_required": false,
+          "low_resolution_source": true,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 838
+        },
+        {
+          "page": 9,
+          "extraction_method": "tesseract_5.5.0_jpn_best_300dpi",
+          "extracted_chars": 1732,
+          "japanese_chars": 860,
+          "ocr_confidence": 73.74,
+          "ocr_review_required": false,
+          "low_resolution_source": true,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 859
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2017-1",
+      "year": 2017,
+      "session": 1,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2025/04/28/2017_1question_jafl.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2017_1.html",
+      "sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "pages": 43,
+      "id": "jp-2017-1/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 866,
+          "japanese_chars": 460,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 44,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 236,
+          "japanese_chars": 107,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 44,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 773,
+          "japanese_chars": 347,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 311
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 77,
+          "japanese_chars": 21,
+          "ocr_confidence": 93.13,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 190,
+          "japanese_chars": 66,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 44,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 767,
+          "japanese_chars": 501,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 506
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 757,
+          "japanese_chars": 513,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 517
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 985,
+          "japanese_chars": 612,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 617
+        },
+        {
+          "page": 12,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 136,
+          "japanese_chars": 51,
+          "ocr_confidence": 90.89,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 13,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 726,
+          "japanese_chars": 362,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 371
+        },
+        {
+          "page": 14,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 355,
+          "japanese_chars": 216,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 222
+        },
+        {
+          "page": 15,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 545,
+          "japanese_chars": 444,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 452
+        },
+        {
+          "page": 16,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 383,
+          "japanese_chars": 231,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 234
+        },
+        {
+          "page": 17,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 51,
+          "japanese_chars": 41,
+          "ocr_confidence": 94.31,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 18,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 636,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 455
+        },
+        {
+          "page": 19,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 398,
+          "japanese_chars": 199,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 199
+        },
+        {
+          "page": 20,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 57,
+          "japanese_chars": 45,
+          "ocr_confidence": 94.77,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 21,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 58,
+          "japanese_chars": 45,
+          "ocr_confidence": 94.41,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 22,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 60,
+          "japanese_chars": 46,
+          "ocr_confidence": 93.46,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 23,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 29,
+          "japanese_chars": 21,
+          "ocr_confidence": 94.15,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 24,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 292,
+          "japanese_chars": 203,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 25,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 0,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 26,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 217,
+          "japanese_chars": 90,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 27,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 324,
+          "japanese_chars": 159,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 143
+        },
+        {
+          "page": 28,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 920,
+          "japanese_chars": 192,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 150
+        },
+        {
+          "page": 29,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 58,
+          "japanese_chars": 46,
+          "ocr_confidence": 94.28,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 30,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 821,
+          "japanese_chars": 283,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 289
+        },
+        {
+          "page": 31,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 473,
+          "japanese_chars": 95,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 70
+        },
+        {
+          "page": 32,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 51,
+          "japanese_chars": 43,
+          "ocr_confidence": 93.31,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 33,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 58,
+          "japanese_chars": 46,
+          "ocr_confidence": 93.77,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 34,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 2716,
+          "japanese_chars": 269,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 241
+        },
+        {
+          "page": 35,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 59,
+          "japanese_chars": 47,
+          "ocr_confidence": 93.09,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 36,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 95,
+          "japanese_chars": 42,
+          "ocr_confidence": 94.44,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 37,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 901,
+          "japanese_chars": 144,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 115
+        },
+        {
+          "page": 38,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 653,
+          "japanese_chars": 254,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 260
+        },
+        {
+          "page": 39,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 29,
+          "japanese_chars": 21,
+          "ocr_confidence": 94.47,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 40,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 308,
+          "japanese_chars": 213,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 41,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 7,
+          "japanese_chars": 4,
+          "ocr_confidence": 93.89,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 42,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 7,
+          "japanese_chars": 4,
+          "ocr_confidence": 93.58,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 43,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 52,
+          "japanese_chars": 4,
+          "ocr_confidence": 93.46,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2017-1",
+      "year": 2017,
+      "session": 1,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2025/04/25/2017_1script_jaf_lr_1.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2017_1.html",
+      "sha256": "3cfdae76a402d1f0d2cc9e8fb157c042afdafc6777edd2d6d8fa20efd753b0a4",
+      "pages": 6,
+      "id": "jp-2017-1/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1057,
+          "japanese_chars": 802,
+          "ocr_confidence": 94.29,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 565
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 730,
+          "japanese_chars": 543,
+          "ocr_confidence": 94.3,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 495
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 615,
+          "japanese_chars": 474,
+          "ocr_confidence": 93.58,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 433
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 564,
+          "japanese_chars": 366,
+          "ocr_confidence": 93.75,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 284
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 420,
+          "japanese_chars": 82,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 382,
+          "japanese_chars": 288,
+          "ocr_confidence": 90.69,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 288
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2017-1",
+      "year": 2017,
+      "session": 1,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2025/04/25/2017_1script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2017_1.html",
+      "sha256": "f300a5725dc52c2e4895cba1902cf2b38bf828227f29481b343b1d9523647cb6",
+      "pages": 9,
+      "id": "jp-2017-1/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 948,
+          "japanese_chars": 656,
+          "ocr_confidence": 91.06,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 363
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1085,
+          "japanese_chars": 822,
+          "ocr_confidence": 92.22,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 814
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1048,
+          "japanese_chars": 805,
+          "ocr_confidence": 91.71,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 787
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1132,
+          "japanese_chars": 874,
+          "ocr_confidence": 92.95,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 850
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1048,
+          "japanese_chars": 772,
+          "ocr_confidence": 92.74,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 758
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1167,
+          "japanese_chars": 946,
+          "ocr_confidence": 92.29,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 948
+        },
+        {
+          "page": 7,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1006,
+          "japanese_chars": 729,
+          "ocr_confidence": 92.25,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 687
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1228,
+          "japanese_chars": 956,
+          "ocr_confidence": 93.22,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 964
+        },
+        {
+          "page": 9,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 959,
+          "japanese_chars": 747,
+          "ocr_confidence": 92.2,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 756
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2017-2",
+      "year": 2017,
+      "session": 2,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2025/04/24/2017_2question_jafl.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2017_2.html",
+      "sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "pages": 50,
+      "id": "jp-2017-2/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 969,
+          "japanese_chars": 464,
+          "ocr_confidence": null,
+          "cleaning": "cover_instructions",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 44,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 236,
+          "japanese_chars": 107,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 44,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 766,
+          "japanese_chars": 326,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 284
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 77,
+          "japanese_chars": 21,
+          "ocr_confidence": 93.13,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 7,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 190,
+          "japanese_chars": 66,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 44,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 9,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 200,
+          "japanese_chars": 83,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 10,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 721,
+          "japanese_chars": 337,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 344
+        },
+        {
+          "page": 11,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 219,
+          "japanese_chars": 105,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 106
+        },
+        {
+          "page": 12,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 915,
+          "japanese_chars": 642,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 616
+        },
+        {
+          "page": 13,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 204,
+          "japanese_chars": 83,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 14,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 202,
+          "japanese_chars": 83,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 15,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 839,
+          "japanese_chars": 499,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 500
+        },
+        {
+          "page": 16,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 205,
+          "japanese_chars": 83,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 17,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 638,
+          "japanese_chars": 413,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 398
+        },
+        {
+          "page": 18,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 797,
+          "japanese_chars": 538,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 539
+        },
+        {
+          "page": 19,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 750,
+          "japanese_chars": 405,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 401
+        },
+        {
+          "page": 20,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 204,
+          "japanese_chars": 83,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 21,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 205,
+          "japanese_chars": 83,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 22,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 77,
+          "japanese_chars": 26,
+          "ocr_confidence": 94.65,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 23,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 801,
+          "japanese_chars": 472,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 440
+        },
+        {
+          "page": 24,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 495,
+          "japanese_chars": 238,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 238
+        },
+        {
+          "page": 25,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 203,
+          "japanese_chars": 83,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 26,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 204,
+          "japanese_chars": 83,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 27,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 1114,
+          "japanese_chars": 760,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 745
+        },
+        {
+          "page": 28,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 538,
+          "japanese_chars": 261,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 261
+        },
+        {
+          "page": 29,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 203,
+          "japanese_chars": 83,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 30,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 78,
+          "japanese_chars": 21,
+          "ocr_confidence": 94.42,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 31,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 380,
+          "japanese_chars": 203,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 32,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 44,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 33,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 308,
+          "japanese_chars": 90,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 34,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 455,
+          "japanese_chars": 127,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 110
+        },
+        {
+          "page": 35,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 201,
+          "japanese_chars": 84,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 36,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 523,
+          "japanese_chars": 136,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 85
+        },
+        {
+          "page": 37,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 199,
+          "japanese_chars": 83,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 38,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 2218,
+          "japanese_chars": 167,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 167
+        },
+        {
+          "page": 39,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 206,
+          "japanese_chars": 84,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 40,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 481,
+          "japanese_chars": 144,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 118
+        },
+        {
+          "page": 41,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 205,
+          "japanese_chars": 84,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 42,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 201,
+          "japanese_chars": 84,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 43,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 199,
+          "japanese_chars": 84,
+          "ocr_confidence": null,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 44,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 450,
+          "japanese_chars": 128,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 102
+        },
+        {
+          "page": 45,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 265,
+          "japanese_chars": 88,
+          "ocr_confidence": null,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 88
+        },
+        {
+          "page": 46,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 78,
+          "japanese_chars": 21,
+          "ocr_confidence": 94.74,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 47,
+          "extraction_method": "pdf_text_layer",
+          "extracted_chars": 399,
+          "japanese_chars": 213,
+          "ocr_confidence": null,
+          "cleaning": "section_instructions_or_practice",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 48,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 52,
+          "japanese_chars": 4,
+          "ocr_confidence": 93.89,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 49,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 49,
+          "japanese_chars": 2,
+          "ocr_confidence": 61.73,
+          "ocr_review_required": true,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 50,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 52,
+          "japanese_chars": 4,
+          "ocr_confidence": 93.46,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2017-2",
+      "year": 2017,
+      "session": 2,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2025/04/25/2017_2script_jaf_lr.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2017_2.html",
+      "sha256": "2b81f9ceaafb1810629005640981714b229f4d2a200315c47eb25f9d4596ec0e",
+      "pages": 6,
+      "id": "jp-2017-2/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 862,
+          "japanese_chars": 654,
+          "ocr_confidence": 93.44,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 386
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 596,
+          "japanese_chars": 444,
+          "ocr_confidence": 92.41,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 362
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 715,
+          "japanese_chars": 518,
+          "ocr_confidence": 93.62,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 443
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 445,
+          "japanese_chars": 310,
+          "ocr_confidence": 90.19,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 228
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 580,
+          "japanese_chars": 430,
+          "ocr_confidence": 92.11,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 392
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 456,
+          "japanese_chars": 354,
+          "ocr_confidence": 91.09,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 356
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2017-2",
+      "year": 2017,
+      "session": 2,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2025/04/25/2017_2script_jaf_l.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2017_2.html",
+      "sha256": "a617ac0fc2d2536115222058534f72a6233313d1d762ac00fd5440ceb12c0b86",
+      "pages": 9,
+      "id": "jp-2017-2/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 922,
+          "japanese_chars": 669,
+          "ocr_confidence": 92.65,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 396
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1166,
+          "japanese_chars": 928,
+          "ocr_confidence": 93.34,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 931
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1109,
+          "japanese_chars": 828,
+          "ocr_confidence": 93.75,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 825
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1000,
+          "japanese_chars": 748,
+          "ocr_confidence": 93.07,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 721
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1162,
+          "japanese_chars": 926,
+          "ocr_confidence": 92.6,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 927
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1036,
+          "japanese_chars": 790,
+          "ocr_confidence": 94.19,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 753
+        },
+        {
+          "page": 7,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1023,
+          "japanese_chars": 773,
+          "ocr_confidence": 91.21,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 735
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1017,
+          "japanese_chars": 790,
+          "ocr_confidence": 92.7,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 791
+        },
+        {
+          "page": 9,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1033,
+          "japanese_chars": 808,
+          "ocr_confidence": 91.32,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 811
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2018-1",
+      "year": 2018,
+      "session": 1,
+      "section": "booklet",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2026/02/24/2018_1question_jafl.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2018_1.html",
+      "sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "pages": 32,
+      "id": "jp-2018-1/booklet",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1165,
+          "japanese_chars": 575,
+          "ocr_confidence": 81.79,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 95,
+          "japanese_chars": 1,
+          "ocr_confidence": 0.0,
+          "ocr_review_required": true,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 189,
+          "japanese_chars": 112,
+          "ocr_confidence": 88.75,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 45,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 342,
+          "japanese_chars": 227,
+          "ocr_confidence": 91.4,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 184
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 76,
+          "japanese_chars": 21,
+          "ocr_confidence": 91.76,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 7,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 157,
+          "japanese_chars": 70,
+          "ocr_confidence": 86.77,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 213,
+          "japanese_chars": 9,
+          "ocr_confidence": 5.62,
+          "ocr_review_required": true,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 9,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 91,
+          "japanese_chars": 42,
+          "ocr_confidence": 92.46,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 10,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 871,
+          "japanese_chars": 494,
+          "ocr_confidence": 91.01,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 504
+        },
+        {
+          "page": 11,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 91,
+          "japanese_chars": 42,
+          "ocr_confidence": 94.09,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 12,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 661,
+          "japanese_chars": 475,
+          "ocr_confidence": 88.48,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 481
+        },
+        {
+          "page": 13,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 103,
+          "japanese_chars": 42,
+          "ocr_confidence": 89.9,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 14,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 637,
+          "japanese_chars": 448,
+          "ocr_confidence": 91.3,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 454
+        },
+        {
+          "page": 15,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 76,
+          "japanese_chars": 26,
+          "ocr_confidence": 94.92,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 16,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 696,
+          "japanese_chars": 527,
+          "ocr_confidence": 91.72,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 514
+        },
+        {
+          "page": 17,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 407,
+          "japanese_chars": 275,
+          "ocr_confidence": 91.91,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 272
+        },
+        {
+          "page": 18,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 110,
+          "japanese_chars": 45,
+          "ocr_confidence": 86.86,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 19,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1122,
+          "japanese_chars": 883,
+          "ocr_confidence": 90.56,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 885
+        },
+        {
+          "page": 20,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 770,
+          "japanese_chars": 517,
+          "ocr_confidence": 88.44,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 520
+        },
+        {
+          "page": 21,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 77,
+          "japanese_chars": 21,
+          "ocr_confidence": 91.81,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 22,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 293,
+          "japanese_chars": 153,
+          "ocr_confidence": 79.35,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 23,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 43,
+          "japanese_chars": 0,
+          "ocr_confidence": null,
+          "ocr_review_required": false,
+          "cleaning": "empty_or_placeholder",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 24,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 274,
+          "japanese_chars": 101,
+          "ocr_confidence": 86.03,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 25,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 101,
+          "japanese_chars": 45,
+          "ocr_confidence": 93.79,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 26,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 344,
+          "japanese_chars": 68,
+          "ocr_confidence": 93.48,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 68
+        },
+        {
+          "page": 27,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 119,
+          "japanese_chars": 50,
+          "ocr_confidence": 89.95,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 28,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 77,
+          "japanese_chars": 21,
+          "ocr_confidence": 91.32,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 29,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 356,
+          "japanese_chars": 226,
+          "ocr_confidence": 85.54,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 30,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 51,
+          "japanese_chars": 4,
+          "ocr_confidence": 94.33,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 31,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 56,
+          "japanese_chars": 6,
+          "ocr_confidence": 88.21,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        },
+        {
+          "page": 32,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 51,
+          "japanese_chars": 4,
+          "ocr_confidence": 93.73,
+          "ocr_review_required": false,
+          "cleaning": "manual_page_exclusion",
+          "cleaned_japanese_chars": 0
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2018-1",
+      "year": 2018,
+      "session": 1,
+      "section": "listeningReading",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2026/02/18/2018_1script_jaf_lr.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2018_1.html",
+      "sha256": "8e6ef308e96b7fe0cda6756004c1a32134c40125ea1b7c65a01d2fa3ebb0321f",
+      "pages": 1,
+      "id": "jp-2018-1/listeningReading",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 735,
+          "japanese_chars": 517,
+          "ocr_confidence": 92.46,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 271
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "exam_id": "jp-2018-1",
+      "year": 2018,
+      "session": 1,
+      "section": "listening",
+      "url": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/__icsFiles/afieldfile/2022/02/04/2018_1script_jaf_lr.pdf",
+      "source_page": "https://www.jasso.go.jp/ryugaku/eju/examinee/pastpaper_sample/pastpaper_2018_1.html",
+      "sha256": "8786a64669d7519c6234069ecf245e2c01fed993d53466c58cce827fd050a125",
+      "pages": 9,
+      "id": "jp-2018-1/listening",
+      "kind": "jasso_official_public_sample",
+      "coverage": "permission-cleared subset; not necessarily a complete paper",
+      "page_quality": [
+        {
+          "page": 1,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 935,
+          "japanese_chars": 654,
+          "ocr_confidence": 93.82,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 359
+        },
+        {
+          "page": 2,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1136,
+          "japanese_chars": 910,
+          "ocr_confidence": 92.66,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 911
+        },
+        {
+          "page": 3,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 915,
+          "japanese_chars": 707,
+          "ocr_confidence": 93.37,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 710
+        },
+        {
+          "page": 4,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1124,
+          "japanese_chars": 887,
+          "ocr_confidence": 92.33,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 887
+        },
+        {
+          "page": 5,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1126,
+          "japanese_chars": 857,
+          "ocr_confidence": 93.25,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 842
+        },
+        {
+          "page": 6,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1065,
+          "japanese_chars": 823,
+          "ocr_confidence": 93.69,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 825
+        },
+        {
+          "page": 7,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1051,
+          "japanese_chars": 777,
+          "ocr_confidence": 92.07,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 733
+        },
+        {
+          "page": 8,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1106,
+          "japanese_chars": 878,
+          "ocr_confidence": 93.77,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 881
+        },
+        {
+          "page": 9,
+          "extraction_method": "tesseract_5.5.0_jpn_fast_250dpi",
+          "extracted_chars": 1020,
+          "japanese_chars": 802,
+          "ocr_confidence": 93.12,
+          "ocr_review_required": false,
+          "cleaning": "kept",
+          "cleaned_japanese_chars": 802
+        }
+      ],
+      "statistics_role": "primary"
+    },
+    {
+      "id": "jp-2019-1/repository",
+      "exam_id": "jp-2019-1",
+      "year": 2019,
+      "session": 1,
+      "kind": "user_repository_transcription",
+      "section": "mixed",
+      "url": "https://github.com/yingluom/eju-mock-exam/blob/d4cfe355da7decee73fba644a4e276114b0b3743/data/exams/jp-2019-1.json",
+      "sha256": "3ab1f423b83156e590a3278e47405620a9424c44fafa5dcb44351c388bb427ad",
+      "source_commit": "d4cfe355da7decee73fba644a4e276114b0b3743",
+      "coverage": {
+        "writing": 2,
+        "reading": 142,
+        "listeningReading": 66,
+        "listening": 113
+      },
+      "coverage_note": "User-provided transcription, not independently line-by-line verified. Missing sections are not counted as word absence. Chinese explanations, sample essays, vocabulary annotations, citations and UI text excluded.",
+      "statistics_role": "primary"
+    },
+    {
+      "id": "jp-2020-2/repository",
+      "exam_id": "jp-2020-2",
+      "year": 2020,
+      "session": 2,
+      "kind": "user_repository_transcription",
+      "section": "mixed",
+      "url": "https://github.com/yingluom/eju-mock-exam/blob/d4cfe355da7decee73fba644a4e276114b0b3743/data/exams/jp-2020-2.json",
+      "sha256": "c713e067e7545903c72ce518f19bc95461a6ca8d8fcbffe3eca8cbd3b7a09891",
+      "source_commit": "d4cfe355da7decee73fba644a4e276114b0b3743",
+      "coverage": {
+        "writing": 2,
+        "reading": 142,
+        "listeningReading": 75,
+        "listening": 114
+      },
+      "coverage_note": "User-provided transcription, not independently line-by-line verified. Missing sections are not counted as word absence. Chinese explanations, sample essays, vocabulary annotations, citations and UI text excluded.",
+      "statistics_role": "primary"
+    },
+    {
+      "id": "jp-2021-1/repository",
+      "exam_id": "jp-2021-1",
+      "year": 2021,
+      "session": 1,
+      "kind": "user_repository_transcription",
+      "section": "mixed",
+      "url": "https://github.com/yingluom/eju-mock-exam/blob/d4cfe355da7decee73fba644a4e276114b0b3743/data/exams/jp-2021-1.json",
+      "sha256": "e987b3ddbe76184574fe1f7886fc04c35aaa268b2e111fd604f0ded566b658e0",
+      "source_commit": "d4cfe355da7decee73fba644a4e276114b0b3743",
+      "coverage": {
+        "writing": 2,
+        "reading": 142,
+        "listeningReading": 74,
+        "listening": 116
+      },
+      "coverage_note": "User-provided transcription, not independently line-by-line verified. Missing sections are not counted as word absence. Chinese explanations, sample essays, vocabulary annotations, citations and UI text excluded.",
+      "statistics_role": "primary"
+    },
+    {
+      "id": "jp-2021-2/repository",
+      "exam_id": "jp-2021-2",
+      "year": 2021,
+      "session": 2,
+      "kind": "user_repository_transcription",
+      "section": "mixed",
+      "url": "https://github.com/yingluom/eju-mock-exam/blob/d4cfe355da7decee73fba644a4e276114b0b3743/data/exams/jp-2021-2.json",
+      "sha256": "c204dfcbd4d1df213f5ada5c2bcab0041a2554ece8530ec7ff6f0a25c008eb18",
+      "source_commit": "d4cfe355da7decee73fba644a4e276114b0b3743",
+      "coverage": {
+        "writing": 2,
+        "reading": 139,
+        "listeningReading": 66,
+        "listening": 117
+      },
+      "coverage_note": "User-provided transcription, not independently line-by-line verified. Missing sections are not counted as word absence. Chinese explanations, sample essays, vocabulary annotations, citations and UI text excluded.",
+      "statistics_role": "primary"
+    },
+    {
+      "id": "jp-2022-1/repository",
+      "exam_id": "jp-2022-1",
+      "year": 2022,
+      "session": 1,
+      "kind": "user_repository_transcription",
+      "section": "mixed",
+      "url": "https://github.com/yingluom/eju-mock-exam/blob/d4cfe355da7decee73fba644a4e276114b0b3743/data/exams/jp-2022-1.json",
+      "sha256": "9434b53debef5c75d311a7657a56402c3c6dc6a8c1e0293024c36cf3cf1bede5",
+      "source_commit": "d4cfe355da7decee73fba644a4e276114b0b3743",
+      "coverage": {
+        "writing": 2,
+        "reading": 141,
+        "listeningReading": 69,
+        "listening": 117
+      },
+      "coverage_note": "User-provided transcription, not independently line-by-line verified. Missing sections are not counted as word absence. Chinese explanations, sample essays, vocabulary annotations, citations and UI text excluded.",
+      "statistics_role": "primary"
+    },
+    {
+      "id": "jp-2022-2/repository",
+      "exam_id": "jp-2022-2",
+      "year": 2022,
+      "session": 2,
+      "kind": "user_repository_transcription",
+      "section": "mixed",
+      "url": "https://github.com/yingluom/eju-mock-exam/blob/d4cfe355da7decee73fba644a4e276114b0b3743/data/exams/jp-2022-2.json",
+      "sha256": "3fc1ff3f3781eab0beeb824a1af24e61b50c8ee57c9d17f5e7856481001d6114",
+      "source_commit": "d4cfe355da7decee73fba644a4e276114b0b3743",
+      "coverage": {
+        "writing": 2,
+        "reading": 142
+      },
+      "coverage_note": "User-provided transcription, not independently line-by-line verified. Missing sections are not counted as word absence. Chinese explanations, sample essays, vocabulary annotations, citations and UI text excluded.",
+      "statistics_role": "primary"
+    },
+    {
+      "id": "jp-2023-1/repository",
+      "exam_id": "jp-2023-1",
+      "year": 2023,
+      "session": 1,
+      "kind": "user_repository_transcription",
+      "section": "mixed",
+      "url": "https://github.com/yingluom/eju-mock-exam/blob/d4cfe355da7decee73fba644a4e276114b0b3743/data/exams/jp-2023-1.json",
+      "sha256": "84a088472f01a731b887302e81739756abe4fd994f6ec81e162c083e4abdf208",
+      "source_commit": "d4cfe355da7decee73fba644a4e276114b0b3743",
+      "coverage": {
+        "writing": 2,
+        "reading": 142
+      },
+      "coverage_note": "User-provided transcription, not independently line-by-line verified. Missing sections are not counted as word absence. Chinese explanations, sample essays, vocabulary annotations, citations and UI text excluded.",
+      "statistics_role": "primary"
+    },
+    {
+      "id": "jp-2023-2/repository",
+      "exam_id": "jp-2023-2",
+      "year": 2023,
+      "session": 2,
+      "kind": "user_repository_transcription",
+      "section": "mixed",
+      "url": "https://github.com/yingluom/eju-mock-exam/blob/d4cfe355da7decee73fba644a4e276114b0b3743/data/exams/jp-2023-2.json",
+      "sha256": "69422d46a24c162961ad686e8f261729e82ee5c739c47e19ef8c59c756b9c62e",
+      "source_commit": "d4cfe355da7decee73fba644a4e276114b0b3743",
+      "coverage": {
+        "writing": 2,
+        "reading": 142,
+        "listeningReading": 58,
+        "listening": 111
+      },
+      "coverage_note": "User-provided transcription, not independently line-by-line verified. Missing sections are not counted as word absence. Chinese explanations, sample essays, vocabulary annotations, citations and UI text excluded.",
+      "statistics_role": "primary"
+    }
+  ]
+}

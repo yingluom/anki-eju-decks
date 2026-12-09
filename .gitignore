@@ -1,0 +1,15 @@
+.venv/
+.cache/
+build/
+dist/
+__pycache__/
+*.pyc
+*.anki2
+*.anki2-*
+*.apkg
+*.pdf
+*.tsv.raw
+
+
+# Local expanded TTS files; publish hash-verified ZIP shards instead.
+deck-source/media-generated/

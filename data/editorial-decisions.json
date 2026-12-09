@@ -1,0 +1,4207 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-10",
+  "scope": "Context-grounded decisions on candidate form/sense and teaching mappings. Exclusions apply to this evidence snapshot, not a permanent word blacklist.",
+  "exclusions": [
+    {
+      "candidate_id": "EJU-C-ccf0b4d113fdbaf7c4e1abca",
+      "lemma": "知れる",
+      "reading": "シレル",
+      "reason": "所见主要为「かもしれない」中的语法成分，不能以独立动词「知れる」的意义计算高频学习词。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-1/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-5/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-12/body",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-6ad971c1cd2634990f368752",
+      "lemma": "す",
+      "reading": "ス",
+      "reason": "「すべき」等「する」的语法活用及OCR残片；本项目内容词表不单独收录功能动词「す」。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/r-7/option-1",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/r-5/option-2",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/r-5/option-3",
+          "exam_id": "jp-2020-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-7e4c6653e0ff7ad0db2a6e51",
+      "lemma": "いける",
+      "reading": "イケル",
+      "reason": "所见主要为「てはいけない／なければいけない」等语法结构，未建立独立「いける」词义的可靠词频。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-1/booklet",
+          "locator": "p.9",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-4/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listeningReading/lr-7/script-1",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-d79e1543095eec4bfef73f8f",
+      "lemma": "略",
+      "reading": "リャク",
+      "reason": "所见为文章删节标识「（略）」；属于编辑标记，不是考查正文中的词汇出现。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/booklet",
+          "locator": "p.6",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2014-1/booklet",
+          "locator": "p.14",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-1/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-4/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-6/body",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-db52566b4c13d07cc95f0681",
+      "lemma": "いま",
+      "reading": "イマ",
+      "reason": "官方证据混入「います／いました」被换行拆出的「いま」；今的正常词项另有记录，此受污染异写不直接合并计数。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-9/body",
+          "exam_id": "jp-2020-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-2f8ef2414ebfda9114b3c7a2",
+      "lemma": "問い",
+      "reading": "トイ",
+      "reason": "证据混有「問1／問2」题号和答题指示，不能将这些题号当作名词「問い」出现。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-1/booklet",
+          "locator": "p.9",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-8/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/r-11/stem",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/r-12/stem",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-815b72d65bfb47c535f25be9",
+      "lemma": "おく",
+      "reading": "オク",
+      "reason": "所见主要为「における」结构的分词结果，不是表示放置的独立动词。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-1/booklet",
+          "locator": "p.3",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listeningReading/lr-4/script-1",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listening/l-15/stem",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-7/body",
+          "exam_id": "jp-2020-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-11574538c6293217763d4191",
+      "lemma": "数",
+      "reading": "スウ",
+      "reason": "当前词项混合复合词的数量后项和图表标签，且部分独立「数」应读かず；不额外建立读すう的独立卡片。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-2/booklet",
+          "locator": "p.11",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/r-10/option-2",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "reading/p-17/body",
+          "exam_id": "jp-2021-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "listening/l-24/script-1",
+          "exam_id": "jp-2021-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-8680be3c3f70e7bf8651c76d",
+      "lemma": "とも",
+      "reading": "トモ",
+      "reason": "所见主要为「とともに」语法结构及「ことも」残片；不作独立名词「とも」统计。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/booklet",
+          "locator": "p.3",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2013-1/booklet",
+          "locator": "p.3",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-2/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "reading/p-14/body",
+          "exam_id": "jp-2021-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "reading/r-12/option-4",
+          "exam_id": "jp-2021-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-218cfd1cdafcff52d8ace56a",
+      "lemma": "自",
+      "reading": "ジ",
+      "reason": "所见为OCR误识和「自種」等复合词的前项，不作独立内容词卡片。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-13/body",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-24656d0b718635f6b8ae5cd5",
+      "lemma": "みたい",
+      "reading": "ミタイ",
+      "reason": "「みたい」为比况助动词语干，归语法学习范畴，不纳入本次内容词表。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-15/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listeningReading/lr-9/script-2",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-15/body",
+          "exam_id": "jp-2020-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-13ea38d0a97a5a7d23ef6ea4",
+      "lemma": "もらえる",
+      "reading": "モラエル",
+      "reason": "所见为「てもらえる」授受补助结构；该词项主要统计语法活用，未建立独立实义词的频率。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/r-2/option-3",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/r-18/option-1",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "reading/p-3/body",
+          "exam_id": "jp-2021-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-cd872f34c53136ebca35aa3d",
+      "lemma": "きく",
+      "reading": "キク",
+      "reason": "官方例证大量为「ときき／大きき／小きい」等OCR误识；清晰的利く等词项保留，受污染假名词项不直接合并。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2023-1/repository",
+          "locator": "reading/p-8/body",
+          "exam_id": "jp-2023-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-c263ad459606a2b830f08b7c",
+      "lemma": "感",
+      "reading": "カン",
+      "reason": "所见主要为「一体感／開放感／圧迫感」的复合词后项并混有OCR错误，不作独立词卡。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2014-1/booklet",
+          "locator": "p.14",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-7/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listeningReading/lr-7/script-1",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-17/body",
+          "exam_id": "jp-2020-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-3f91798cfd26c6ac036807b9",
+      "lemma": "つく",
+      "reading": "ツク",
+      "reason": "所见包含「つくる」断词和「について」误分；无法据此可靠区分付く、着く等独立动词。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-2/booklet",
+          "locator": "p.6",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2012-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-d9791361a046a3a8e24ce09a",
+      "lemma": "なれる",
+      "reading": "ナレル",
+      "reason": "主要是功能动词「なる」的可能形，不误配为「慣れる」。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2015-2/booklet",
+          "locator": "p.10",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-7/body",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-15/body",
+          "exam_id": "jp-2020-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-2e2efca8b98c8443ba776962",
+      "lemma": "着せる",
+      "reading": "キセル",
+      "reason": "所见为「させる」的OCR误识，未见给人穿衣的「着せる」词义证据。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2013-1/listeningReading",
+          "locator": "p.3",
+          "exam_id": "jp-2013-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-de1e5c25ec1e6df956500a4a",
+      "lemma": "金",
+      "reading": "キン",
+      "reason": "所见主要为日程表中星期五的简称「金」，不误读为金钱词卡。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/booklet",
+          "locator": "p.11",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-2/booklet",
+          "locator": "p.5",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2015-1/booklet",
+          "locator": "p.11",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "reading/p-2/body",
+          "exam_id": "jp-2022-1"
+        },
+        {
+          "source_id": "jp-2022-2/repository",
+          "locator": "reading/p-2/body",
+          "exam_id": "jp-2022-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-b6674eca488443dc57d0f369",
+      "lemma": "えき",
+      "reading": "エキ",
+      "reason": "所见为「えさ」识别成「えき」的错误，不误配为駅或液。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2014-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-f34d2a81089f80c7b1b3378c",
+      "lemma": "ぬ",
+      "reading": "ヌ",
+      "reason": "OCR残片，未形成可确认的独立词汇意义。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-1/booklet",
+          "locator": "p.14",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2013-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-ab8fa5aeb9a03312538e8ad3",
+      "lemma": "価",
+      "reading": "アタイ",
+      "reason": "所见为何／体等字的OCR误识，不将其认定为独立词「価」。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2011-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-07185219a379451e09b8e8bd",
+      "lemma": "め",
+      "reading": "メ",
+      "reason": "所见为「ため／集める」等拆分残片及OCR错误，不误配为目或芽。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/booklet",
+          "locator": "p.5",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2014-1/booklet",
+          "locator": "p.6",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2014-1/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2014-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-633659d023ffcc90d770cc45",
+      "lemma": "をり",
+      "reading": "ヲリ",
+      "reason": "所见为句内无意义的「をる」等OCR插入，不作古语动词。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2013-1/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2015-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-c56fa8a3f40e90da503c1176",
+      "lemma": "入り",
+      "reading": "イリ",
+      "reason": "所见主要为「人」被OCR识为「入」及复合词后项，未建立独立名词「入り」词频。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "reading/p-10/body",
+          "exam_id": "jp-2022-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-edf7601eb303520b856346e9",
+      "lemma": "基",
+      "reading": "モト",
+      "reason": "官方定位混有其他字的OCR误识；有意义的元／もと词项另行保留，不将本组污染计数并入。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2015-1/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "listening/l-24/script-1",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "reading/r-6/option-1",
+          "exam_id": "jp-2021-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-e1cb0348f12729f292c41f42",
+      "lemma": "選る",
+      "reading": "エル",
+      "reason": "所见为句中其他动词残片的误识，不是挑选意义的「選る」。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2012-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-39732b088e8df62ad4a6f9d3",
+      "lemma": "つれる",
+      "reading": "ツレル",
+      "reason": "所见为「につれ」表示随变化的语法结构，不误配为带领人的「連れる」。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2014-2/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "listeningReading/lr-5/script-1",
+          "exam_id": "jp-2021-1"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "listeningReading/lr-8/script-1",
+          "exam_id": "jp-2022-1"
+        },
+        {
+          "source_id": "jp-2023-2/repository",
+          "locator": "listeningReading/lr-3/script-2",
+          "exam_id": "jp-2023-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-fb29a9837375ce457c56227a",
+      "lemma": "高し",
+      "reading": "タカシ",
+      "reason": "所见为「高さ」等被识为「高き」的OCR问题，不新增古语形容词卡。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2013-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-1ab7eeda0d3d7ff083843be6",
+      "lemma": "音",
+      "reading": "オン",
+      "reason": "所见主要为生活音／作業音等复合词后项并混有识别错字；独立声音词音（おと）另有词项。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2018-1/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2018-1"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "listeningReading/lr-4/script-1",
+          "exam_id": "jp-2022-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-5c572666451fbb4ead65d66f",
+      "lemma": "ぎ",
+      "reading": "ギ",
+      "reason": "所见为OCR残片，不是可确认的独立词。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-1/booklet",
+          "locator": "p.8",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2013-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2013-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-f28a69b7406f517d3f507406",
+      "lemma": "一回",
+      "reading": "イチカイ",
+      "reason": "数词与次数单位构成的计数表达，不纳入内容词表。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/booklet",
+          "locator": "p.6",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2017-2/booklet",
+          "locator": "p.23",
+          "exam_id": "jp-2017-2"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "listeningReading/lr-10/option-1",
+          "exam_id": "jp-2021-2"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "listeningReading/lr-10/option-2",
+          "exam_id": "jp-2021-2"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "listeningReading/lr-10/option-3",
+          "exam_id": "jp-2021-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-ad71be1f43f94f5493fb418f",
+      "lemma": "きん",
+      "reading": "キン",
+      "reason": "所见为「たくさん／みなさん／さん」误识，不误配为金等同音词。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2013-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-b923764881759485d946f413",
+      "lemma": "土",
+      "reading": "ド",
+      "reason": "所见为日程中的星期六简称「土」，不误配为土壤（つち）。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/booklet",
+          "locator": "p.9",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-2/body",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "reading/p-2/body",
+          "exam_id": "jp-2021-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-0ed9ab2cac0667044acc20ad",
+      "lemma": "技",
+      "reading": "ワザ",
+      "reason": "当前次数混入枯れ枝／魅力等OCR错误；所检真实技义尚不足以支撑该组标称跨回次数，暂不据污染统计制卡。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2014-2/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2017-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2017-2"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "reading/p-4/body",
+          "exam_id": "jp-2022-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-16fe42374e7bb5bd19b1adf6",
+      "lemma": "きん",
+      "reading": "キン",
+      "reason": "所见为「たくさん」被误识的残片，不是独立副词。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2011-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-61aaa7e0a138045eb8bc0028",
+      "lemma": "上人",
+      "reading": "ショウニン",
+      "reason": "所见为「人」周围OCR插字，不能当作佛教称谓「上人」。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2012-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-052248738f146bb2c684dbbc",
+      "lemma": "理",
+      "reading": "リ",
+      "reason": "所见为OCR误识字，未建立独立「理」的可靠词义出现。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2015-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2015-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-6ac1460fc2bb45c6ed97972c",
+      "lemma": "要",
+      "reading": "ヨウ",
+      "reason": "所见为概要／需要等词被误识后残留的字，不单独建卡。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-5e836680b329bf93c51206f6",
+      "lemma": "かり",
+      "reading": "カリ",
+      "reason": "当前组混合「すっかり／ばかり」断行残片与「かりに」；未逐页分清前不合并为仮的词频。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/booklet",
+          "locator": "p.7",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2013-2/booklet",
+          "locator": "p.5",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2016-1/booklet",
+          "locator": "p.8",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-1/body",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2022-2/repository",
+          "locator": "reading/p-8/body",
+          "exam_id": "jp-2022-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-3ae56d42e1b4529d8ab020f1",
+      "lemma": "意",
+      "reading": "イ",
+      "reason": "所见为意識等词被拆分及OCR错字，不据此生成独立「意」卡片。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2013-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2014-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-837f288e4406939487fe77e1",
+      "lemma": "記",
+      "reading": "キ",
+      "reason": "jp-2011-1/listening p.9 为記憶的OCR断片；jp-2015-1/booklet p.5 为通知格式标题；jp-2015-2/listening p.2 为句中OCR插字。5回中至少3回不是独立词用例，最多剩2回。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2015-1/booklet",
+          "locator": "p.5",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2016-1/booklet",
+          "locator": "p.6",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2017-1/booklet",
+          "locator": "p.13",
+          "exam_id": "jp-2017-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-1317adaac71924a98fdba606",
+      "lemma": "こ",
+      "reading": "コ",
+      "reason": "jp-2011-1/listening p.7 为こと的断片；jp-2014-1/booklet p.7 为ヤマネコ跨行尾部，listening p.1 为插字。至少2回无独立こ词义，4回不足以支持3回有效用例。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.7",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2014-1/booklet",
+          "locator": "p.7",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2015-2/booklet",
+          "locator": "p.5",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2017-2/booklet",
+          "locator": "p.18",
+          "exam_id": "jp-2017-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-8c5fbc0259402d2f220f44fa",
+      "lemma": "ち",
+      "reading": "チ",
+      "reason": "jp-2011-1/listening p.9 的ち来自子ども周边错字和うち跨行切分；jp-2014-1/listening p.2 为落ち葉周边OCR损坏。不是血或地的用例。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2015-1/booklet",
+          "locator": "p.3",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2015-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2017-1/booklet",
+          "locator": "p.15",
+          "exam_id": "jp-2017-1"
+        },
+        {
+          "source_id": "jp-2017-1/booklet",
+          "locator": "p.18",
+          "exam_id": "jp-2017-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-7d79e200e274beb22876be53",
+      "lemma": "ゆう",
+      "reading": "ユウ",
+      "reason": "jp-2011-1/listening p.1 是そういう的非标准转写，p.2 为おいた附近插字；jp-2012-2/listening p.5 为くらい附近插字。均不支持結う词义，扣除这些回次不足门槛。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2013-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2013-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2014-1/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2014-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-eb5791a6bd95db6d2af43250",
+      "lemma": "さくい",
+      "reading": "サクイ",
+      "reason": "jp-2014-1/listeningReading p.2、jp-2016-1/listeningReading p.1、jp-2016-2/listeningReading p.2 均在小さい位置误出さきい；不是さくい或作意。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-1/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2016-1/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.7",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2018-1/booklet",
+          "locator": "p.16",
+          "exam_id": "jp-2018-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-b913b8562e812a0a0df5c06f",
+      "lemma": "ち",
+      "reading": "チ",
+      "reason": "jp-2011-1/listening p.3、p.4 和jp-2015-1/listening p.2 的ち均为句中插入、损坏的假名；无血或地词义，去掉至少2回后不能达到3回。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2015-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2017-1/booklet",
+          "locator": "p.18",
+          "exam_id": "jp-2017-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-bc33c010a706ac87a74d64be",
+      "lemma": "有り",
+      "reading": "アリ",
+      "reason": "jp-2011-2/booklet p.10、jp-2012-1/booklet p.13 的あり是表格或说明中的存在谓语、ある的书面简写；应沿用存在功能词过滤，不作为独立名词有り。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/booklet",
+          "locator": "p.10",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2012-1/booklet",
+          "locator": "p.13",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2012-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2017-2/booklet",
+          "locator": "p.36",
+          "exam_id": "jp-2017-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-bc9fa75fa1977c28dc4ee03e",
+      "lemma": "誠",
+      "reading": "マコト",
+      "reason": "jp-2012-2/listening p.3、jp-2014-1/listening p.2、jp-2016-2/listening p.3 的誠分别替代助词或其他字；无诚意词义，剩余回次不足3。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2017-2/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2017-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-cdf79ba8acc73f095a721a1a",
+      "lemma": "たく",
+      "reading": "タク",
+      "reason": "jp-2011-1/listening p.1、p.4 与jp-2012-2/listening p.2 的たく来自たくさん被误识别、切断；至少两回不是独立词。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2018-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2018-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-0ea58ffeaa1fc7d887ce015e",
+      "lemma": "売り",
+      "reading": "ウリ",
+      "reason": "jp-2013-1/listening p.2 是売れる的OCR损坏；jp-2014-2/listening p.8 是売り上げ跨行片段；jp-2023-2/repository reading/p-8/body 为売る连用形，不支持独立名词卖点或售卖的3回证据。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2023-2/repository",
+          "locator": "reading/p-8/body",
+          "exam_id": "jp-2023-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-6c4b70b58d5d399e06fc6e2f",
+      "lemma": "忌み",
+      "reading": "イミ",
+      "reason": "jp-2011-1/booklet p.6、jp-2012-2/listening p.6、jp-2016-1/listening p.5 的忌位于选项数字/OCR残片中；无忌讳词义，至少3回非词汇。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/booklet",
+          "locator": "p.6",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2016-1/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2016-1/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2017-1/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2017-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-5c16356e15fb15325e2a0224",
+      "lemma": "知",
+      "reading": "チ",
+      "reason": "jp-2011-1/listening p.4 为寄付位置的OCR错字；jp-2013-1/listening p.1 为知りません损坏；jp-2014-1/listening p.2 为汚く附近误字。不是独立名词知。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2017-2/booklet",
+          "locator": "p.15",
+          "exam_id": "jp-2017-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-dcc9c9ce5f42a69b0a10f14e",
+      "lemma": "砕く",
+      "reading": "クダク",
+      "reason": "jp-2011-1/listeningReading p.2、jp-2014-2/listeningReading p.1 的くだき来自ください／くださいました错误；两回已不足以支持该词4回中的3回真实砕く用例。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2014-2/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2016-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2016-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-99809bbcad5524293f1e45f4",
+      "lemma": "あう",
+      "reading": "アウ",
+      "reason": "jp-2011-2/listening p.7、jp-2012-1/booklet p.8、jp-2013-1/booklet p.10 的あう是动词连用形后的相互动作成分，不是独立的会う、合う或遭う。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.7",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2012-1/booklet",
+          "locator": "p.8",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2013-1/booklet",
+          "locator": "p.10",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2015-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-a9d8e04163c94ad19ef71d91",
+      "lemma": "きら",
+      "reading": "キラ",
+      "reason": "jp-2014-1/listeningReading p.2、jp-2015-1/listening p.2、jp-2016-2/listening p.6 的きら均处在さらに位置；无独立きら词义。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-1/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2015-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2018-1/booklet",
+          "locator": "p.12",
+          "exam_id": "jp-2018-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-229c9fd6e141a45ae3437382",
+      "lemma": "ね",
+      "reading": "ネ",
+      "reason": "jp-2013-1/listeningReading p.2、jp-2017-1/listening p.2 为呼语ねえ的损坏；jp-2014-2/booklet p.16 为狙う上方注音残片。不能匹配名词根。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2014-2/booklet",
+          "locator": "p.16",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2017-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2017-1"
+        },
+        {
+          "source_id": "jp-2017-2/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2017-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-4b3c5bc161e6bcdd55e30455",
+      "lemma": "スクリプト",
+      "reading": "スクリプト",
+      "reason": "jp-2014-1、jp-2015-1、jp-2015-2 的listeningReading p.1 均是聴読解問題スクリプト页标题，非受测正文，剩余回次不足3。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-1/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2015-1/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2015-2/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2016-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-f81123b5115e207172d6b221",
+      "lemma": "世",
+      "reading": "ヨ",
+      "reason": "jp-2011-1/listening p.2 为骨的OCR错字；jp-2016-1/booklet p.17 仅在书目标题；jp-2016-2/listening p.6 为世界的损坏片段。4回最多剩1回独立世。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2016-1/booklet",
+          "locator": "p.17",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2018-1/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2018-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-a654be0dddc2014633e09294",
+      "lemma": "失",
+      "reading": "シツ",
+      "reason": "jp-2011-1/listeningReading p.1 为損失跨行，jp-2014-2/listening p.8 为失敗跨行，jp-2017-2/listening p.7 为OCR错字。不是独立失。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2017-2/listening",
+          "locator": "p.7",
+          "exam_id": "jp-2017-2"
+        },
+        {
+          "source_id": "jp-2018-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2018-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-d42dd639dbc61fb2de36f475",
+      "lemma": "御座る",
+      "reading": "ゴザル",
+      "reason": "jp-2011-2/listening p.8、jp-2016-1/listening p.3、jp-2017-1/listening p.2、jp-2021-1/repository reading/p-15/body 均为ございます／ございません等礼貌公式或补助表达，不建立古风独立动词御座る卡片。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2016-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2017-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2017-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "reading/p-15/body",
+          "exam_id": "jp-2021-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-647fa4ce9cfc7c49c707752f",
+      "lemma": "由",
+      "reading": "ヨシ",
+      "reason": "jp-2011-1/listening p.2 的由为骨等正文识别错字；jp-2011-2/listening p.2 和jp-2014-1/listening p.3 为難しい位置错误；无由来、缘由的词义。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2016-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-7b650ab6d8e7caa754a1e587",
+      "lemma": "画",
+      "reading": "ガ",
+      "reason": "jp-2013-1/listening p.2 为積極的损坏；jp-2014-1/listening p.3 为面白い损坏；jp-2015-2/booklet p.6 为計画跨行末字，不能作独立画。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2015-2/booklet",
+          "locator": "p.6",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2017-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2017-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-4a7c972b9b5134a18a848afb",
+      "lemma": "起",
+      "reading": "キ",
+      "reason": "jp-2013-1/listening p.2 为助词位置错字；jp-2014-2/listening p.2 为報道误识别；jp-2015-2/booklet p.8 为起こる跨行词干。不是名词起。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2015-2/booklet",
+          "locator": "p.8",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2016-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-5eacf3ecb0c3b84349a9a641",
+      "lemma": "雇",
+      "reading": "ヤトイ",
+      "reason": "jp-2013-2/listening p.2、jp-2014-2/listening p.1、jp-2015-2/listening p.3 的雇分别出现在決める／決まり位置；不支持雇用词义。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.7",
+          "exam_id": "jp-2016-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-b111d808877f73846d826bb2",
+      "lemma": "電",
+      "reading": "デン",
+      "reason": "jp-2012-1/listening p.3 为角色标签错误；jp-2012-2/listening p.2 为环境条件文字损坏；jp-2015-1/booklet p.5 为電話跨行，均非独立電。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2015-1/booklet",
+          "locator": "p.5",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2016-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-d20695bb279a2ab460a7692e",
+      "lemma": "返し",
+      "reading": "カエシ",
+      "reason": "jp-2016-1/listening p.3 为返す的连用形；jp-2019-1/repository listening/l-13 与jp-2020-2/repository listeningReading/lr-2/script-1 为お返し回礼。两种用法不能合成名词返し的3回同义频率，回礼仅2回。",
+      "evidence": [
+        {
+          "source_id": "jp-2016-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listening/l-13/option-2",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listening/l-13/option-3",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listening/l-13/script-4",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listening/l-13/script-6",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "listeningReading/lr-2/script-1",
+          "exam_id": "jp-2020-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-64db53ebedac6acf182e802f",
+      "lemma": "天",
+      "reading": "テン",
+      "reason": "jp-2014-2/listening p.1 为去年错字、p.4 为天敵跨行；jp-2016-2/listening p.2 为大学错字。jp-2021-1/repository reading/p-16/body 的天空词义真实，但独立有效回次不足3。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "reading/p-16/body",
+          "exam_id": "jp-2021-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-3d5d326589ad35a7b6bbe72a",
+      "lemma": "ほ",
+      "reading": "ホ",
+      "reason": "jp-2013-1/listening p.2、jp-2015-2/listening p.3、jp-2016-2/listening p.1 的ほ为假名误插或词语损坏，没有独立词义。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.7",
+          "exam_id": "jp-2016-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-e665ae23d46264da17554b7d",
+      "lemma": "覗く",
+      "reading": "ノゾク",
+      "reason": "jp-2014-1/listening p.3 唯一出现处为使い方的OCR错误，去除此回已至多剩2回；jp-2016-2/listening p.5、p.6 另有使いこなす、使い捨て被误识别。jp-2022-2/repository reading/p-16/body 的覗く真实，保留其原始证据但不达当前3回门槛。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2022-2/repository",
+          "locator": "reading/p-16/body",
+          "exam_id": "jp-2022-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-7d16e7c379a93dfd52ae464c",
+      "lemma": "コミュニティー",
+      "reading": "コミュニティー",
+      "reason": "jp-2017-1/booklet p.10 的两次コミュニティ仅出现在书目来源标题。其余真实证据为jp-2022-1 reading/p-16/body 与jp-2022-2 reading/p-6/body，只有2回；不表示该词本身无效。",
+      "evidence": [
+        {
+          "source_id": "jp-2017-1/booklet",
+          "locator": "p.10",
+          "exam_id": "jp-2017-1"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "reading/p-16/body",
+          "exam_id": "jp-2022-1"
+        },
+        {
+          "source_id": "jp-2022-2/repository",
+          "locator": "reading/p-6/body",
+          "exam_id": "jp-2022-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-0044a69f2011202675643dc4",
+      "lemma": "作",
+      "reading": "サク",
+      "reason": "jp-2011-1/listening p.2 为句末OCR误字；jp-2013-1/booklet p.17 为作用表格损坏和重复字片。至少2个回次非独立名词，3回最多剩1回有效。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2013-1/booklet",
+          "locator": "p.17",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2016-1/booklet",
+          "locator": "p.17",
+          "exam_id": "jp-2016-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-551d6d1e834386e8132b515e",
+      "lemma": "囲い",
+      "reading": "カコイ",
+      "reason": "jp-2013-1/listening p.2 的囲来自聞き手的OCR错误，去除此回最多剩2回；jp-2014-1/booklet p.8 为囲まれる跨行词干。jp-2019-1/repository listening/l-15/script-5 的围栏词义真实，但不足3回。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2014-1/booklet",
+          "locator": "p.8",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2014-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listening/l-15/script-5",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-247644e104fd7e4ad5d467ca",
+      "lemma": "流",
+      "reading": "リュウ",
+      "reason": "三个回次分别为交流的缺字、泳ぐ的 OCR 错字、流暢的 OCR 碎片，均不是独立词「流」的有效用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2015-1/listening",
+          "exam_id": "jp-2015-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.7"
+        },
+        {
+          "source_id": "jp-2018-1/listening",
+          "exam_id": "jp-2018-1",
+          "locator": "p.6"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-86dfe1ed0829a0e217db00d7",
+      "lemma": "言",
+      "reading": "ゲン",
+      "reason": "三回定位均为其他文字串的 OCR 误识或碎片，没有可确认的独立词「言（げん）」用法；不能因同音而映射「現」。",
+      "evidence": [
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.6"
+        },
+        {
+          "source_id": "jp-2016-2/listeningReading",
+          "exam_id": "jp-2016-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2017-1/booklet",
+          "exam_id": "jp-2017-1",
+          "locator": "p.15"
+        },
+        {
+          "source_id": "jp-2017-2/listening",
+          "exam_id": "jp-2017-2",
+          "locator": "p.8"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-a4de21d7b89c6ed319c20419",
+      "lemma": "交",
+      "reading": "コウ",
+      "reason": "官方定位是多く、光等的 OCR 误识，项目转录定位则为近交弱勢中的构词部分，不能视为独立词「交」在三回出现。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "exam_id": "jp-2012-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "exam_id": "jp-2014-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "exam_id": "jp-2014-1",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "exam_id": "jp-2021-2",
+          "locator": "reading/p-15/body"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-e012e1f3df5f2d57c7313afa",
+      "lemma": "個",
+      "reading": "コ",
+      "reason": "定位分别是側、傾向、何等的 OCR 误识，不是可供计量词教学的「個」的三个真实用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "exam_id": "jp-2012-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.7"
+        },
+        {
+          "source_id": "jp-2017-2/booklet",
+          "exam_id": "jp-2017-2",
+          "locator": "p.15"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-5a366730ed9c43558b1d9ea4",
+      "lemma": "切",
+      "reading": "セツ",
+      "reason": "定位为大切等完整词被 OCR 损坏后的片段，不是独立词「切（せつ）」；同音「説」不能替代。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-1/listening",
+          "exam_id": "jp-2014-1",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2014-2/listeningReading",
+          "exam_id": "jp-2014-2",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.6"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-2188c18a3e53a43859c9da97",
+      "lemma": "宅",
+      "reading": "タク",
+      "reason": "仅 2011-2 的高齢者宅有真实住所义；其余定位为たくさん的 OCR 错字、在宅勤務的断行或 OCR 碎片。独立词真实回次不足三回。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/booklet",
+          "exam_id": "jp-2011-2",
+          "locator": "p.10"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.5"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-a81849dc5f1baa0bacb0a1cf",
+      "lemma": "察",
+      "reading": "サツ",
+      "reason": "定位是民家等词的 OCR 错字及损坏字符串的碎片，未形成独立词「察」的三个有效语境。",
+      "evidence": [
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.8"
+        },
+        {
+          "source_id": "jp-2017-1/listening",
+          "exam_id": "jp-2017-1",
+          "locator": "p.2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-90e6523d31015ed16eb5de64",
+      "lemma": "居",
+      "reading": "キョ",
+      "reason": "定位分别为年龄、地层和健康診断等字符串的 OCR 误识，不能作为独立词「居（きょ）」入卡。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-1/listeningReading",
+          "exam_id": "jp-2014-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2015-1/listeningReading",
+          "exam_id": "jp-2015-1",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2017-1/listening",
+          "exam_id": "jp-2017-1",
+          "locator": "p.7"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-80d1c402c65b8498e9556b58",
+      "lemma": "応",
+      "reading": "オウ",
+      "reason": "定位为反応等损坏词及其他词的 OCR 错字，不构成独立词「応」的三个用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "exam_id": "jp-2012-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2017-2/booklet",
+          "exam_id": "jp-2017-2",
+          "locator": "p.18"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-7d23677c50789f02db6acb34",
+      "lemma": "才",
+      "reading": "サイ",
+      "reason": "定位是考え、多い等的 OCR 误识，并非才能或年龄单位的真实「才」用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "exam_id": "jp-2014-1",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2015-1/listening",
+          "exam_id": "jp-2015-1",
+          "locator": "p.2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-d3509e47d66f7de005ca7ab1",
+      "lemma": "物作り",
+      "reading": "モノヅクリ",
+      "reason": "2015-1 booklet p.5 的干物づくり被错误切成物づくり；真实ものづくり仅见两个项目转录回次，未达到三回门槛。",
+      "evidence": [
+        {
+          "source_id": "jp-2015-1/booklet",
+          "exam_id": "jp-2015-1",
+          "locator": "p.5"
+        },
+        {
+          "source_id": "jp-2023-1/repository",
+          "exam_id": "jp-2023-1",
+          "locator": "reading/r-11/option-3"
+        },
+        {
+          "source_id": "jp-2023-2/repository",
+          "exam_id": "jp-2023-2",
+          "locator": "listening/l-22/script-1"
+        },
+        {
+          "source_id": "jp-2023-2/repository",
+          "exam_id": "jp-2023-2",
+          "locator": "listening/l-22/stem"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-e738f05730a8eaaac4fbef2c",
+      "lemma": "視覚的",
+      "reading": "シカクテキ",
+      "reason": "2015-2 booklet p.5 唯一定位为词注释义，不是题目正文词汇证据；排除该词注后真实正文仅两回，未达到三回门槛。",
+      "evidence": [
+        {
+          "source_id": "jp-2015-2/booklet",
+          "exam_id": "jp-2015-2",
+          "locator": "p.5"
+        },
+        {
+          "source_id": "jp-2016-2/booklet",
+          "exam_id": "jp-2016-2",
+          "locator": "p.14"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "exam_id": "jp-2021-2",
+          "locator": "reading/p-9/body"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-9890610d3e53cd8c6f13cf60",
+      "lemma": "近",
+      "reading": "キン",
+      "reason": "定位为挫折、撮る等的 OCR 错字或碎片，均不是独立词「近（きん）」的词汇用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-1/listening",
+          "exam_id": "jp-2014-1",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.8"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-14cd735f29d5ff7dafaa5701",
+      "lemma": "おける",
+      "reading": "オケル",
+      "reason": "三个语境均为「〜ておく」的可能形接在其他动词后，属于补助动词结构，不是独立动词「おける」的三回词汇证据。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-1/listening",
+          "exam_id": "jp-2014-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2018-1/listening",
+          "exam_id": "jp-2018-1",
+          "locator": "p.8"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-dd68a2981c92fc682c9d05f7",
+      "lemma": "この先",
+      "reading": "コノサキ",
+      "reason": "三回均为「この先生」在断行处被切成「この先」和「生」，不是表示今后的词组「この先」。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.6"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "exam_id": "jp-2014-1",
+          "locator": "p.4"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.6"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-5106e8ee6630108443550de0",
+      "lemma": "さ",
+      "reading": "サ",
+      "reason": "定位为さなぎ等断行碎片及さて等 OCR 损坏串，不是独立词「さ」，也不能映射同音「差」。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/booklet",
+          "exam_id": "jp-2012-2",
+          "locator": "p.7"
+        },
+        {
+          "source_id": "jp-2016-2/listeningReading",
+          "exam_id": "jp-2016-2",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2017-2/listeningReading",
+          "exam_id": "jp-2017-2",
+          "locator": "p.4"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-4ebda4216f24f980e4866fa3",
+      "lemma": "づける",
+      "reading": "ヅケル",
+      "reason": "三个定位均为関連づける、位置づける、関係づける等复合动词的后部，没有独立词「づける」用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/booklet",
+          "exam_id": "jp-2012-2",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.4"
+        },
+        {
+          "source_id": "jp-2022-2/repository",
+          "exam_id": "jp-2022-2",
+          "locator": "reading/p-15/body"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-a4265f5b98ad246250c61ac7",
+      "lemma": "のた",
+      "reading": "ノタ",
+      "reason": "三回均为のため等表达的 OCR 错字形成的「のた」，不是可确认的独立词。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.4"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "exam_id": "jp-2013-1",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.5"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-2f37c5fc7ed2eb28357898eb",
+      "lemma": "ほ",
+      "reading": "ホ",
+      "reason": "定位是ほとんど等词的 OCR 损坏或切分碎片，没有独立词「ほ」用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "exam_id": "jp-2012-2",
+          "locator": "p.4"
+        },
+        {
+          "source_id": "jp-2014-2/booklet",
+          "exam_id": "jp-2014-2",
+          "locator": "p.16"
+        },
+        {
+          "source_id": "jp-2017-1/listeningReading",
+          "exam_id": "jp-2017-1",
+          "locator": "p.4"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-3b5d1499320465efecad002b",
+      "lemma": "まえる",
+      "reading": "マエル",
+      "reason": "定位为捕まえる等词被 OCR 或断行破坏后产生的词尾碎片，不是独立动词「まえる」。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/listening",
+          "exam_id": "jp-2011-2",
+          "locator": "p.7"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "exam_id": "jp-2014-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.3"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-78bb5cdd9d089c846e8573e5",
+      "lemma": "もる",
+      "reading": "モル",
+      "reason": "定位均为其他表达中多出的 OCR 字符组成的「もる」，并非漏る、盛る等动词的用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-1/listening",
+          "exam_id": "jp-2014-1",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2016-1/listeningReading",
+          "exam_id": "jp-2016-1",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.9"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-676d0a73d8e4a0cb76c82902",
+      "lemma": "ろ",
+      "reading": "ロ",
+      "reason": "定位为いろいろ、揃える、後ろ等词的切分或 OCR 碎片，不是独立词「ろ」。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.6"
+        },
+        {
+          "source_id": "jp-2012-1/listeningReading",
+          "exam_id": "jp-2012-1",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "exam_id": "jp-2014-2",
+          "locator": "p.2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-ce91c385603310b015a3754e",
+      "lemma": "任",
+      "reading": "ニン",
+      "reason": "定位为 track 类页内标签的 OCR 噪声和責任等损坏词，未形成独立词「任」的三回词汇证据。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-1/listening",
+          "exam_id": "jp-2012-1",
+          "locator": "p.8"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.5"
+        },
+        {
+          "source_id": "jp-2018-1/listening",
+          "exam_id": "jp-2018-1",
+          "locator": "p.4"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-fe30dd35b13e69821ab3f28d",
+      "lemma": "信",
+      "reading": "シン",
+      "reason": "三回定位均是 OCR 损坏字符串，没有独立的「信（しん）」用法；同音「心・芯・真」不能替代。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "exam_id": "jp-2012-2",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-4a28355bbefef34ef12dd292",
+      "lemma": "動",
+      "reading": "ドウ",
+      "reason": "三回分别为食べ物等的 OCR 损坏、勉強的错字，以及動物被断行分开；并非独立词「動」。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2012-1/listening",
+          "exam_id": "jp-2012-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2013-2/booklet",
+          "exam_id": "jp-2013-2",
+          "locator": "p.7"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-e35449be37c349889a724338",
+      "lemma": "午",
+      "reading": "ウマ",
+      "reason": "定位分别为潜水、華道、経済等语境中的 OCR 错字，不是干支「午」或动物「馬」。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "exam_id": "jp-2012-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "exam_id": "jp-2013-1",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "exam_id": "jp-2014-2",
+          "locator": "p.1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-835c930d06454842dbb4cd03",
+      "lemma": "友",
+      "reading": "トモ",
+      "reason": "定位分别是友人被断行、反応的 OCR 错字和考える附近的损坏串；独立词「友」没有三回证据。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-1/booklet",
+          "exam_id": "jp-2012-1",
+          "locator": "p.6"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "exam_id": "jp-2012-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.4"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-5eec0c101e5aed0fd6bcda01",
+      "lemma": "商",
+      "reading": "ショウ",
+      "reason": "前两回为免疫力、売上等的 OCR 损坏，第三回为书目作者信息中的损坏字符，不是数学或商业义「商」。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "exam_id": "jp-2012-2",
+          "locator": "p.8"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.9"
+        },
+        {
+          "source_id": "jp-2018-1/booklet",
+          "exam_id": "jp-2018-1",
+          "locator": "p.14"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-1004f360375b3b710e224165",
+      "lemma": "増",
+      "reading": "ゾウ",
+      "reason": "定位为増える、増やす和増大被断行或 OCR 损坏后的部分，没有独立名词「増」的三回用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/booklet",
+          "exam_id": "jp-2013-1",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.5"
+        },
+        {
+          "source_id": "jp-2017-2/booklet",
+          "exam_id": "jp-2017-2",
+          "locator": "p.12"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-9ff9d0c0670d007f2b25e379",
+      "lemma": "将",
+      "reading": "ショウ",
+      "reason": "定位为将来等词的缺字或错字及風習附近的损坏串，不是将领义的独立词「将」。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-1/listening",
+          "exam_id": "jp-2012-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.9"
+        },
+        {
+          "source_id": "jp-2018-1/booklet",
+          "exam_id": "jp-2018-1",
+          "locator": "p.19"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-aa4fd168a140a2d9abd33c76",
+      "lemma": "導べ",
+      "reading": "シルベ",
+      "reason": "所有表面形均为孤立的導，来自取り組み、導入等的 OCR 损坏；没有「しるべ」的实际读音或用法证据。",
+      "evidence": [
+        {
+          "source_id": "jp-2015-1/listening",
+          "exam_id": "jp-2015-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.3"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-b6bef297887d5002696dc70d",
+      "lemma": "打ち",
+      "reading": "ウチ",
+      "reason": "两回为打ち込む、打ち合わせ的 OCR 碎片，另一回是不意打ち的复合词部分；不构成独立名词「打ち」的三回词汇证据。",
+      "evidence": [
+        {
+          "source_id": "jp-2015-1/listening",
+          "exam_id": "jp-2015-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-1/booklet",
+          "exam_id": "jp-2016-1",
+          "locator": "p.11"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.5"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-a6e2b5c8996f71ce61f55673",
+      "lemma": "攻",
+      "reading": "コウ",
+      "reason": "定位为発表、敵、縫う等语境中的 OCR 错字，没有独立词「攻」的有效用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.4"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "exam_id": "jp-2014-1",
+          "locator": "p.4"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-25485cbee04538215d4d8bb6",
+      "lemma": "明",
+      "reading": "メイ",
+      "reason": "定位包含说话人标签 OCR 噪声、照明附近的损坏文字和明記断行碎片，不是独立词「明（めい）」。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-1/listening",
+          "exam_id": "jp-2012-1",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "exam_id": "jp-2014-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-1/booklet",
+          "exam_id": "jp-2016-1",
+          "locator": "p.6"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-e9edbfc42dac467b16ec981f",
+      "lemma": "是",
+      "reading": "ゼ",
+      "reason": "定位为是非断行、虫等的 OCR 错字和图表字母标识的误识，不是独立词「是（ぜ）」。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/booklet",
+          "exam_id": "jp-2011-2",
+          "locator": "p.5"
+        },
+        {
+          "source_id": "jp-2014-1/listening",
+          "exam_id": "jp-2014-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2017-1/listeningReading",
+          "exam_id": "jp-2017-1",
+          "locator": "p.3"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-26bf6935b090482b35c76dc7",
+      "lemma": "書",
+      "reading": "ショ",
+      "reason": "定位是書く等谓词被 OCR 损坏和書店被断行后的片段，没有书法等名词「書」的三回用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "exam_id": "jp-2012-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2017-1/booklet",
+          "exam_id": "jp-2017-1",
+          "locator": "p.18"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-49386cadfd74a8fc293ca1e6",
+      "lemma": "杜",
+      "reading": "モリ",
+      "reason": "第一、三回为仕事及柵柱等语境中的 OCR 错字；仅中间一回可能对应树林，不能将三回全部映射到「森」。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-1/listening",
+          "exam_id": "jp-2016-1",
+          "locator": "p.9"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-ae5acb806e9c95b5f2a1e277",
+      "lemma": "民",
+      "reading": "ミン",
+      "reason": "定位为置く、册数计量和民家等被 OCR 破坏的片段，不能作为独立词「民（みん）」的三回用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.6"
+        },
+        {
+          "source_id": "jp-2013-2/listening",
+          "exam_id": "jp-2013-2",
+          "locator": "p.4"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-6e8b2051c358ec99e7e45dbd",
+      "lemma": "満つ",
+      "reading": "ミツ",
+      "reason": "官方两回是満たされた等被 OCR 损坏后误析为満つ；仅 2023-1 的満たない为真实用法，真实回次不足三回。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-1/listeningReading",
+          "exam_id": "jp-2014-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2015-2/listeningReading",
+          "exam_id": "jp-2015-2",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2023-1/repository",
+          "exam_id": "jp-2023-1",
+          "locator": "reading/p-10/body"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-0403f7d9620673311c465536",
+      "lemma": "瑞",
+      "reading": "ズイ",
+      "reason": "定位为先輩、最先端以及著者等语境中的 OCR 错字，没有瑞（ずい）的实际词汇用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "exam_id": "jp-2013-1",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "exam_id": "jp-2014-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.8"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-3988b54c9b269021b6a5c16a",
+      "lemma": "積",
+      "reading": "セキ",
+      "reason": "仅 2017-2 是数学乘积义；另两回分别为種類、積極的附近的 OCR 损坏。真实独立词仅一回，不达到三回门槛。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.7"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "exam_id": "jp-2013-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2017-2/booklet",
+          "exam_id": "jp-2017-2",
+          "locator": "p.12"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-929a5bdd357b1b55a49d8a63",
+      "lemma": "考",
+      "reading": "カンガエ",
+      "reason": "定位为考える的 OCR 或断行碎片以及場合附近的错字，不是名词「考え」的三个真实用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-2/listening",
+          "exam_id": "jp-2013-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-1/booklet",
+          "exam_id": "jp-2016-1",
+          "locator": "p.9"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.3"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-5f12e0b54ff415f840758c92",
+      "lemma": "至り",
+      "reading": "イタリ",
+      "reason": "仅 2022-1 的若気の至り为真实名词用法；其他两回分别为聞いたり的 OCR 碎片和至る的断行碎片，真实回次不足三回。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "exam_id": "jp-2012-2",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2015-1/booklet",
+          "exam_id": "jp-2015-1",
+          "locator": "p.7"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "exam_id": "jp-2022-1",
+          "locator": "reading/p-5/body"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-c6c6185d29b54c755c1917fa",
+      "lemma": "衣",
+      "reading": "イ",
+      "reason": "定位为浴衣被错分、说话人标签 OCR 噪声和食堂的错字，不是独立词「衣（い）」的三回用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/booklet",
+          "exam_id": "jp-2011-1",
+          "locator": "p.9"
+        },
+        {
+          "source_id": "jp-2012-1/listening",
+          "exam_id": "jp-2012-1",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2015-1/listening",
+          "exam_id": "jp-2015-1",
+          "locator": "p.1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-8e3414b4d26a512ea9ef2ede",
+      "lemma": "要",
+      "reading": "カナメ",
+      "reason": "三个定位均为必要被缺字或断行拆开，不是表示关键的独立词「要（かなめ）」。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "exam_id": "jp-2011-1",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2012-1/listeningReading",
+          "exam_id": "jp-2012-1",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2015-2/booklet",
+          "exam_id": "jp-2015-2",
+          "locator": "p.6"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-5ac1a7311c6f020218907f6d",
+      "lemma": "証",
+      "reading": "アカシ",
+      "reason": "三回均是其他词句的 OCR 错字，没有表示证据的独立词「証（あかし）」用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "exam_id": "jp-2013-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.5"
+        },
+        {
+          "source_id": "jp-2018-1/booklet",
+          "exam_id": "jp-2018-1",
+          "locator": "p.12"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-a38496936e5c347182550b6f",
+      "lemma": "評",
+      "reading": "ヒョウ",
+      "reason": "前两回均为評価在图表排版或行末被拆开，第三回是社会的評価附近的 OCR 损坏，未形成独立词「評」。",
+      "evidence": [
+        {
+          "source_id": "jp-2015-1/booklet",
+          "exam_id": "jp-2015-1",
+          "locator": "p.10"
+        },
+        {
+          "source_id": "jp-2016-1/booklet",
+          "exam_id": "jp-2016-1",
+          "locator": "p.17"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "exam_id": "jp-2016-2",
+          "locator": "p.7"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-0fdd0cce9c75d6ea08c5090f",
+      "lemma": "選",
+      "reading": "セン",
+      "reason": "三回分别为翼的 OCR 误识和選ぶ被 OCR 损坏后的部分，不能作为独立名词「選（せん）」。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listeningReading",
+          "exam_id": "jp-2012-2",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2013-2/listening",
+          "exam_id": "jp-2013-2",
+          "locator": "p.1"
+        },
+        {
+          "source_id": "jp-2016-1/listening",
+          "exam_id": "jp-2016-1",
+          "locator": "p.2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-6c8d351475c65033a3a0cd44",
+      "lemma": "都",
+      "reading": "ト",
+      "reason": "前两回来自虚构大学名称的片段，第三回为都会的 OCR 错字；不是行政区划「都」的三个真实独立用法。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/booklet",
+          "exam_id": "jp-2011-1",
+          "locator": "p.11"
+        },
+        {
+          "source_id": "jp-2013-1/booklet",
+          "exam_id": "jp-2013-1",
+          "locator": "p.15"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "exam_id": "jp-2015-2",
+          "locator": "p.2"
+        }
+      ]
+    }
+  ],
+  "teaching_overrides": [
+    {
+      "candidate_id": "EJU-C-a5f9d56005d4e08e00a7ef4e",
+      "upstream_note_id": "0b71c594-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "良く／よく为同一副词的异写，采用副词释义，不采用欲。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.7",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-9/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-11/body",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-37b48f21faf2efebc82c1e59",
+      "upstream_note_id": "0bc5f164-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "上下文为更加的副词より，排除比较格助词同形资源。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2013-1/booklet",
+          "locator": "p.3",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listeningReading/lr-7/script-1",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listening/l-21/stem",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listening/l-27/script-1",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-0bb260f659b36af0801d2454",
+      "upstream_note_id": "0b8b202a-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "上下文为消失、用完的無くなる，排除亡故义。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listening/l-22/script-1",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "listeningReading/lr-5/script-1",
+          "exam_id": "jp-2021-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-f4118291b14aee689a5755c5",
+      "upstream_note_id": "0cdfc1ec-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "チョウ为生物蝶的片假名异写，非町、庁或腸。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/booklet",
+          "locator": "p.7",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "listening/l-24/script-1",
+          "exam_id": "jp-2021-1"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "reading/p-4/body",
+          "exam_id": "jp-2021-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-e32da62456b09388374d2804",
+      "upstream_note_id": "0bf9fc7a-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "極く／ごく为程度副词的异写，匹配极其义。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-2/booklet",
+          "locator": "p.7",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2016-1/booklet",
+          "locator": "p.10",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/r-5/option-3",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "reading/p-6/body",
+          "exam_id": "jp-2021-1"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "reading/p-9/body",
+          "exam_id": "jp-2022-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-07e19153447729bcb1027dd2",
+      "upstream_note_id": "0b9a02ac-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "さる／サル为动物猿的异写，非离去义动词。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-2/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-13/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/r-15/option-1",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-76e6df988b4459f0241b430e",
+      "upstream_note_id": "0c6ad2d8-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "メス与雌为同词异写，例证指雌性动物。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2015-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2016-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "listeningReading/lr-8/script-1",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "listening/l-23/script-1",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2023-1/repository",
+          "locator": "reading/p-17/body",
+          "exam_id": "jp-2023-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-bdae8ca121b368ba63d1fb4f",
+      "upstream_note_id": "0be9d62e-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "もと对应元／基的来源、根据义；作为教学异写统一，不采用其他同音词。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listeningReading",
+          "locator": "p.1",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2013-2/booklet",
+          "locator": "p.6",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-2/body",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-5150b23d9dfb692ee68551cc",
+      "upstream_note_id": "0bba60ec-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "なし对应無し的没有义，非梨。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/booklet",
+          "locator": "p.6",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-1/booklet",
+          "locator": "p.13",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-12/body",
+          "exam_id": "jp-2020-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-d1b01cf19daffe1ff908c480",
+      "upstream_note_id": "0b652f82-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "ほんとは本当（ほんとう）的口语读音变体，沿用完整读音的教学卡。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "listeningReading/lr-6/script-8",
+          "exam_id": "jp-2021-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-b2f4401c0d70ccc1d687a0fc",
+      "upstream_note_id": "0b6bfcc2-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "ゴミ／ごみ为同词异写。",
+      "evidence": [
+        {
+          "source_id": "jp-2015-1/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-14/body",
+          "exam_id": "jp-2020-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-1fe95072bed1b245498a44c6",
+      "upstream_note_id": "0b8b17ce-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "なくす为無くす的失去、消除义异写。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-1/booklet",
+          "locator": "p.5",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2016-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2017-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2017-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listening/l-15/option-4",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listening/l-15/script-5",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2023-2/repository",
+          "locator": "reading/p-12/body",
+          "exam_id": "jp-2023-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-c47f64fb4dc7a998f8e2c66d",
+      "upstream_note_id": "0b96f7ba-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "上下文为失误义ミス，排除小姐及选美称号义。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-1/booklet",
+          "locator": "p.7",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "listening/l-25/script-4",
+          "exam_id": "jp-2021-1"
+        },
+        {
+          "source_id": "jp-2023-1/repository",
+          "locator": "reading/p-11/body",
+          "exam_id": "jp-2023-1"
+        },
+        {
+          "source_id": "jp-2023-2/repository",
+          "locator": "reading/p-16/body",
+          "exam_id": "jp-2023-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-57e28fe95eef8dc7205a63bd",
+      "upstream_note_id": "0b8a616c-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2013-1/listening p.6、jp-2020-2/repository reading/p-13/body 等为一人暮らし；グラシ是复合词中的连浊，独立词暮らし读くらし，生活义一致。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.6",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2015-1/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2018-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2018-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-13/body",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/r-15/option-1",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/r-15/option-3",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/r-15/stem",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/r-16/option-2",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/r-16/option-4",
+          "exam_id": "jp-2020-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-7b0b0c9c2f9cad11f44cca72",
+      "upstream_note_id": "0bc0caf4-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2012-2/listening p.4 为用手划水，jp-2013-1/listening p.5、jp-2021-2 listening/l-26 为出汗；与搔く的扒、出汗义一致，不是書く或描く。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-2/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2012-2"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2013-2/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "listening/l-26/script-1",
+          "exam_id": "jp-2021-2"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "listening/l-26/stem",
+          "exam_id": "jp-2021-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-7b9f62ff2801f4d05c1773f9",
+      "upstream_note_id": "0c198360-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2012-1/listening p.8、jp-2013-1/listening p.4、jp-2019-1 reading/p-5/body 均为昆虫蚂蚁；アリ与蟻同词。",
+      "evidence": [
+        {
+          "source_id": "jp-2012-1/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.4",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2017-2/booklet",
+          "locator": "p.15",
+          "exam_id": "jp-2017-2"
+        },
+        {
+          "source_id": "jp-2017-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2017-2"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-5/body",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-464c897b0f381d73ee9a307c",
+      "upstream_note_id": "0b5e9410-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2011-1/booklet p.9 为正门前，jp-2012-1/listening p.8 为前中后位置，jp-2020-2 listeningReading/lr-1 为この前。语义和自然读音均对应前／まえ，候选ゼン是分析误读。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/booklet",
+          "locator": "p.9",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-1/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "listeningReading/lr-1/script-4",
+          "exam_id": "jp-2020-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-83ba7ee59004512719fac6c2",
+      "upstream_note_id": "0bb4aa9e-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2016-1/booklet p.13 为获得机会、jp-2021-1 reading/r-13 为获得满意；其他上下文为可能表达。得る的える与うる为该动词相关读法，现有得到／能够释义覆盖；不匹配売る。",
+      "evidence": [
+        {
+          "source_id": "jp-2016-1/booklet",
+          "locator": "p.13",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2016-1/booklet",
+          "locator": "p.9",
+          "exam_id": "jp-2016-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "listening/l-25/script-1",
+          "exam_id": "jp-2021-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "reading/r-13/option-1",
+          "exam_id": "jp-2021-1"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "reading/p-5/body",
+          "exam_id": "jp-2021-2"
+        },
+        {
+          "source_id": "jp-2023-1/repository",
+          "locator": "reading/r-18/option-1",
+          "exam_id": "jp-2023-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-2651b4d52a17e87b5f91a856",
+      "upstream_note_id": "0b6072c6-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2013-2/listening p.3、p.5 为价值所置或处于环境，jp-2022-2 reading/r-14/option-1 为留出时间，均对应置く。已标为补助用法的te-oku不提供证据；jp-2014-2/booklet p.24 的において残余应局部清理。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-2/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2013-2/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2014-2/booklet",
+          "locator": "p.24",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2015-1/booklet",
+          "locator": "p.3",
+          "exam_id": "jp-2015-1"
+        },
+        {
+          "source_id": "jp-2022-2/repository",
+          "locator": "reading/r-14/option-1",
+          "exam_id": "jp-2022-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-1a730ddc0351f25b09bb3a25",
+      "upstream_note_id": "0b5f4658-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2013-1/listening p.5、jp-2020-2 reading/p-12/body、jp-2022-1 reading/p-6/body 的身体均指身体、躯体；候选读からだ，匹配体／からだ，不混用另一读音しんたい。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2013-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "reading/p-12/body",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "reading/r-12/option-3",
+          "exam_id": "jp-2021-2"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "reading/p-10/body",
+          "exam_id": "jp-2022-1"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "reading/p-6/body",
+          "exam_id": "jp-2022-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-3de0e0070132805d969882cb",
+      "upstream_note_id": "0bc25248-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2019-1 listeningReading/lr-9、jp-2020-2 listeningReading/lr-1、jp-2023-1 reading/p-4 均为しょうがない，属于しようがない的缩约形式，完整资源仕様がない同义。jp-2014-2/listening p.5 是でしょう的断片，应扣除；其余3回仍达门槛。",
+      "evidence": [
+        {
+          "source_id": "jp-2014-2/listening",
+          "locator": "p.5",
+          "exam_id": "jp-2014-2"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listeningReading/lr-9/script-4",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "listeningReading/lr-1/script-6",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2023-1/repository",
+          "locator": "reading/p-4/body",
+          "exam_id": "jp-2023-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-2b452a1d90d1716ab731b02f",
+      "upstream_note_id": "0b498a3e-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2011-1/listening p.2、jp-2012-1/listening p.3 为挤满，jp-2021-1 listeningReading/lr-10、jp-2021-2 reading/p-4 为达到限度，均对应いっぱい的充满、很多义。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2012-1/listening",
+          "locator": "p.3",
+          "exam_id": "jp-2012-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "locator": "listeningReading/lr-10/script-1",
+          "exam_id": "jp-2021-1"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "reading/p-4/body",
+          "exam_id": "jp-2021-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-c7c6a74a5c09189c3e15cd54",
+      "upstream_note_id": "0b883bf8-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2011-1/listening p.9、jp-2011-2/listening p.7 与jp-2019-1 listeningReading/lr-8 均为容器箱子。独立词读はこ，候选バコ是连浊词典变体被用于单独名词；现有箱／はこ词义正确。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-1/listening",
+          "locator": "p.9",
+          "exam_id": "jp-2011-1"
+        },
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.7",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2011-2/listening",
+          "locator": "p.8",
+          "exam_id": "jp-2011-2"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listeningReading/lr-8/option-1",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listeningReading/lr-8/option-2",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listeningReading/lr-8/option-3",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listeningReading/lr-8/option-4",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "listeningReading/lr-8/script-1",
+          "exam_id": "jp-2019-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-98ac09c1491424c1af4a7443",
+      "upstream_note_id": "0c44280e-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2019-1 reading/p-5/body 与jp-2020-2 listeningReading/lr-8 均为蜂类昆虫，匹配蜂，不匹配鉢或数字八。",
+      "evidence": [
+        {
+          "source_id": "jp-2019-1/repository",
+          "locator": "reading/p-5/body",
+          "exam_id": "jp-2019-1"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "locator": "listeningReading/lr-8/script-1",
+          "exam_id": "jp-2020-2"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "listeningReading/lr-6/script-1",
+          "exam_id": "jp-2022-1"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "listeningReading/lr-6/stem",
+          "exam_id": "jp-2022-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-b8e96f32b7df2493d2aa87d1",
+      "upstream_note_id": "0bc5ab82-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "jp-2013-2/listening p.2、jp-2021-2 reading/p-17/body、jp-2022-1 reading/p-13/body 所指为もったいない，不应制作孤立名词勿体卡片；完整形容词资源的浪费、可惜义一致。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-2/listening",
+          "locator": "p.2",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2021-2/repository",
+          "locator": "reading/p-17/body",
+          "exam_id": "jp-2021-2"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "reading/p-13/body",
+          "exam_id": "jp-2022-1"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "reading/r-15/stem",
+          "exam_id": "jp-2022-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-2d5a1a84893ea71a2ac27ef8",
+      "upstream_note_id": "0b8773c6-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "各定位均是气味义；假名におい与完整教学条目匂い同词同义，避免与其他同音词混用。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-2/listening",
+          "exam_id": "jp-2013-2",
+          "locator": "p.8"
+        },
+        {
+          "source_id": "jp-2017-2/listening",
+          "exam_id": "jp-2017-2",
+          "locator": "p.8"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "exam_id": "jp-2020-2",
+          "locator": "listening/l-14/option-4"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "exam_id": "jp-2020-2",
+          "locator": "listening/l-14/script-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-87ed5744b299a0dc6172b110",
+      "upstream_note_id": "0b56ec10-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "三个定位均为钥匙或关键的引申义，假名かぎ对应鍵；与已有完整教学条目同词同义。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-1/listening",
+          "exam_id": "jp-2013-1",
+          "locator": "p.2"
+        },
+        {
+          "source_id": "jp-2016-1/booklet",
+          "exam_id": "jp-2016-1",
+          "locator": "p.16"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "exam_id": "jp-2020-2",
+          "locator": "reading/p-5/body"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-a23a47b956bfcfaaeb39960f",
+      "upstream_note_id": "0b85337c-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "定位均表示超过数量或抽象范围，假名こえる对应超える；未采用越える、肥える的其他词义。",
+      "evidence": [
+        {
+          "source_id": "jp-2017-2/booklet",
+          "exam_id": "jp-2017-2",
+          "locator": "p.17"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "exam_id": "jp-2020-2",
+          "locator": "listening/l-13/script-1"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "exam_id": "jp-2021-1",
+          "locator": "listening/l-15/script-1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-2b3c5b10726b2d67d14b7a48",
+      "upstream_note_id": "0b814cbc-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "三个定位均是询问义，假名たずねる对应尋ねる，不是访问义的訪ねる。",
+      "evidence": [
+        {
+          "source_id": "jp-2017-2/listening",
+          "exam_id": "jp-2017-2",
+          "locator": "p.4"
+        },
+        {
+          "source_id": "jp-2020-2/repository",
+          "exam_id": "jp-2020-2",
+          "locator": "reading/p-13/body"
+        },
+        {
+          "source_id": "jp-2021-1/repository",
+          "exam_id": "jp-2021-1",
+          "locator": "reading/p-15/body"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-07a18f8e0153163620d5ee8b",
+      "upstream_note_id": "0b582076-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "三个定位均表示拥挤；教学条目込む明确含混む义且例句使用混む。未采用进入或充分程度的复合动词词尾条目。",
+      "evidence": [
+        {
+          "source_id": "jp-2011-2/listening",
+          "exam_id": "jp-2011-2",
+          "locator": "p.9"
+        },
+        {
+          "source_id": "jp-2012-1/listening",
+          "exam_id": "jp-2012-1",
+          "locator": "p.3"
+        },
+        {
+          "source_id": "jp-2017-1/listening",
+          "exam_id": "jp-2017-1",
+          "locator": "p.5"
+        }
+      ]
+    }
+  ]
+}

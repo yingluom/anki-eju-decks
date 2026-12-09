@@ -1,0 +1,3478 @@
+{
+  "schema_version": 1,
+  "notes": [
+    {
+      "lemma": "お知らせ",
+      "reading": "オシラセ",
+      "headword": "お知らせ",
+      "reading_hiragana": "おしらせ",
+      "part_of_speech": "名詞",
+      "definition_sc": "通知；告知某件事情的信息。",
+      "definition_tc": "通知；告知某件事情的資訊。",
+      "pitch": "",
+      "sentence": "授業の変更についてのお知らせを確認した。",
+      "sentence_furigana": "授業[じゅぎょう]の 変更[へんこう]についての お 知[し]らせを 確認[かくにん]した。",
+      "sentence_sc": "确认了有关课程变更的通知。",
+      "sentence_tc": "確認了有關課程變更的通知。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-700dd3022adb87aa53b4053d"
+      ]
+    },
+    {
+      "lemma": "お金",
+      "reading": "オカネ",
+      "headword": "お金",
+      "reading_hiragana": "おかね",
+      "part_of_speech": "名詞",
+      "definition_sc": "钱；金钱。",
+      "definition_tc": "錢；金錢。",
+      "pitch": "",
+      "sentence": "新しい設備を買うには、多くのお金が必要だ。",
+      "sentence_furigana": "新[あたら]しい 設備[せつび]を 買[か]うには、 多[おお]くのお 金[かね]が 必要[ひつよう]だ。",
+      "sentence_sc": "购买新设备需要很多钱。",
+      "sentence_tc": "購買新設備需要很多錢。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-5f9de07cdc1f3f6e96315558"
+      ]
+    },
+    {
+      "lemma": "かえる",
+      "reading": "カエル",
+      "headword": "かえる",
+      "reading_hiragana": "かえる",
+      "part_of_speech": "動詞",
+      "definition_sc": "（変える）改变；（孵る）幼鸟、幼虫等从卵中出来。注意同音异义。",
+      "definition_tc": "（変える）改變；（孵る）幼鳥、幼蟲等從卵中出來。注意同音異義。",
+      "pitch": "",
+      "sentence": "卵からかえった幼虫は、葉を食べ始めた。",
+      "sentence_furigana": "卵[たまご]からかえった 幼虫[ようちゅう]は、 葉[は]を 食[た]べ 始[はじ]めた。",
+      "sentence_sc": "从卵中孵出的幼虫开始吃叶子。",
+      "sentence_tc": "從卵中孵出的幼蟲開始吃葉子。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-18ece8f3bcceee88f48a1eef"
+      ]
+    },
+    {
+      "lemma": "かける",
+      "reading": "カケル",
+      "headword": "かける",
+      "reading_hiragana": "かける",
+      "part_of_speech": "他動詞",
+      "definition_sc": "（掛ける）挂；花费时间或金钱；打电话；施加作用。具体意思取决于搭配。",
+      "definition_tc": "（掛ける）掛；花費時間或金錢；打電話；施加作用。具體意思取決於搭配。",
+      "pitch": "",
+      "sentence": "時間をかけて、実験の結果を確かめた。",
+      "sentence_furigana": "時間[じかん]をかけて、 実験[じっけん]の 結果[けっか]を 確[たし]かめた。",
+      "sentence_sc": "花时间确认了实验结果。",
+      "sentence_tc": "花時間確認了實驗結果。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-368b6cce95d5765e7d40b7d2"
+      ]
+    },
+    {
+      "lemma": "すむ",
+      "reading": "スム",
+      "headword": "すむ",
+      "reading_hiragana": "すむ",
+      "part_of_speech": "動詞",
+      "definition_sc": "（住む）居住；（済む）结束、解决；〜なくてすむ表示不必做某事。",
+      "definition_tc": "（住む）居住；（済む）結束、解決；〜なくてすむ表示不必做某事。",
+      "pitch": "",
+      "sentence": "予約しておけば、長く待たずにすむ。",
+      "sentence_furigana": "予約[よやく]しておけば、 長[なが]く 待[ま]たずにすむ。",
+      "sentence_sc": "提前预约就不用久等。",
+      "sentence_tc": "提前預約就不用久等。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-50de84d18a7063a53e00f1ec"
+      ]
+    },
+    {
+      "lemma": "その後",
+      "reading": "ソノアト",
+      "headword": "その後",
+      "reading_hiragana": "そのあと",
+      "part_of_speech": "名詞",
+      "definition_sc": "此后；在那之后。也可读「そのご」。",
+      "definition_tc": "此後；在那之後。也可讀「そのご」。",
+      "pitch": "",
+      "sentence": "まず資料を読み、その後で意見をまとめた。",
+      "sentence_furigana": "まず 資料[しりょう]を 読[よ]み、その 後[あと]で 意見[いけん]をまとめた。",
+      "sentence_sc": "先阅读资料，之后整理了意见。",
+      "sentence_tc": "先閱讀資料，之後整理了意見。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-03ffb9d38ac34c370fd7f1c2"
+      ],
+      "sentence_tts": "まず資料を読み、そのあとで意見をまとめた。",
+      "sentence_tts_note": "後[あと]をゴと読むため、当該一字だけを仮名化。"
+    },
+    {
+      "lemma": "たつ",
+      "reading": "タツ",
+      "headword": "たつ",
+      "reading_hiragana": "たつ",
+      "part_of_speech": "動詞",
+      "definition_sc": "（経つ）时间过去；（立つ）站立、处于某种立场。需结合搭配判断。",
+      "definition_tc": "（経つ）時間過去；（立つ）站立、處於某種立場。需結合搭配判斷。",
+      "pitch": "",
+      "sentence": "実験を始めてから、一時間がたった。",
+      "sentence_furigana": "実験[じっけん]を 始[はじ]めてから、 一時間[いちじかん]がたった。",
+      "sentence_sc": "实验开始后已经过了一小时。",
+      "sentence_tc": "實驗開始後已經過了一小時。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-63aa7e2f23ce90b4f98b0448"
+      ]
+    },
+    {
+      "lemma": "たまる",
+      "reading": "タマル",
+      "headword": "たまる",
+      "reading_hiragana": "たまる",
+      "part_of_speech": "動詞",
+      "definition_sc": "（溜まる）积存、积累；（堪る）忍受，常见于「〜てたまらない」。",
+      "definition_tc": "（溜まる）積存、積累；（堪る）忍受，常見於「〜てたまらない」。",
+      "pitch": "",
+      "sentence": "雨が降ると、この場所に水がたまる。",
+      "sentence_furigana": "雨[あめ]が 降[ふ]ると、この 場所[ばしょ]に 水[みず]がたまる。",
+      "sentence_sc": "一下雨，这个地方就会积水。",
+      "sentence_tc": "一下雨，這個地方就會積水。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-87307734eb27d7e4442060e0"
+      ]
+    },
+    {
+      "lemma": "つい",
+      "reading": "ツイ",
+      "headword": "つい",
+      "reading_hiragana": "つい",
+      "part_of_speech": "副詞",
+      "definition_sc": "不由得；无意中；刚刚、不久前。",
+      "definition_tc": "不由得；無意中；剛剛、不久前。",
+      "pitch": "",
+      "sentence": "面白い本を読むと、つい時間を忘れてしまう。",
+      "sentence_furigana": "面白[おもしろ]い 本[ほん]を 読[よ]むと、つい 時間[じかん]を 忘[わす]れてしまう。",
+      "sentence_sc": "读有趣的书时，总会不知不觉忘记时间。",
+      "sentence_tc": "讀有趣的書時，總會不知不覺忘記時間。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-0ef7dda099a49b1c4a506ef7"
+      ]
+    },
+    {
+      "lemma": "つける",
+      "reading": "ツケル",
+      "headword": "つける",
+      "reading_hiragana": "つける",
+      "part_of_speech": "他動詞",
+      "definition_sc": "（付ける）安装、附加、记录；（点ける）点燃、打开灯。気をつける表示留意。",
+      "definition_tc": "（付ける）安裝、附加、記錄；（点ける）點燃、打開燈。気をつける表示留意。",
+      "pitch": "",
+      "sentence": "資料には、分かりやすい見出しをつけてください。",
+      "sentence_furigana": "資料[しりょう]には、 分[わ]かりやすい 見出[みだ]しをつけてください。",
+      "sentence_sc": "请给资料加上清楚易懂的小标题。",
+      "sentence_tc": "請給資料加上清楚易懂的小標題。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-e2305164be67f4ca1d76c2fb"
+      ]
+    },
+    {
+      "lemma": "とれる",
+      "reading": "トレル",
+      "headword": "取れる",
+      "reading_hiragana": "とれる",
+      "part_of_speech": "動詞（一段）",
+      "definition_sc": "能够取得、获得；能抽出时间或机会；消除、脱落。",
+      "definition_tc": "能夠取得、獲得；能抽出時間或機會；消除、脫落。",
+      "pitch": "",
+      "sentence": "明日なら、相談する時間が取れる。",
+      "sentence_furigana": "明日[あした]なら、 相談[そうだん]する 時間[じかん]が 取[と]れる。",
+      "sentence_sc": "如果是明天，就能抽出时间商量。",
+      "sentence_tc": "如果是明天，就能抽出時間商量。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-23b7ee8d5fde356d5dd0f080"
+      ]
+    },
+    {
+      "lemma": "どのような",
+      "reading": "ドノヨウナ",
+      "headword": "どのような",
+      "reading_hiragana": "どのような",
+      "part_of_speech": "連体詞",
+      "definition_sc": "什么样的；怎样的。用于询问性质、状态或方式。",
+      "definition_tc": "什麼樣的；怎樣的。用於詢問性質、狀態或方式。",
+      "pitch": "",
+      "sentence": "この調査から、どのようなことが分かりますか。",
+      "sentence_furigana": "この 調査[ちょうさ]から、どのようなことが 分[わ]かりますか。",
+      "sentence_sc": "从这项调查中可以看出什么？",
+      "sentence_tc": "從這項調查中可以看出什麼？",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-55431d6760afb103c43c5b3f"
+      ]
+    },
+    {
+      "lemma": "はかる",
+      "reading": "ハカル",
+      "headword": "はかる",
+      "reading_hiragana": "はかる",
+      "part_of_speech": "他動詞・五段",
+      "definition_sc": "测量、衡量；谋求、设法实现。按语义可写作「計る・測る・図る」等。",
+      "definition_tc": "測量、衡量；謀求、設法實現。按語義可寫作「計る・測る・図る」等。",
+      "pitch": "",
+      "sentence": "作業時間をはかり、仕事の効率化をはかる。",
+      "sentence_furigana": "作業時間[さぎょうじかん]をはかり、 仕事[しごと]の 効率化[こうりつか]をはかる。",
+      "sentence_sc": "测量作业时间，设法提高工作效率。",
+      "sentence_tc": "測量作業時間，設法提高工作效率。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-2d9342f6a3b73fe82afa8d3d"
+      ]
+    },
+    {
+      "lemma": "はじめ",
+      "reading": "ハジメ",
+      "headword": "はじめ",
+      "reading_hiragana": "はじめ",
+      "part_of_speech": "名詞",
+      "definition_sc": "（初め・始め）最初、开始；〜をはじめ表示以某事物为首。",
+      "definition_tc": "（初め・始め）最初、開始；〜をはじめ表示以某事物為首。",
+      "pitch": "",
+      "sentence": "はじめに、調査の目的を説明します。",
+      "sentence_furigana": "はじめに、 調査[ちょうさ]の 目的[もくてき]を 説明[せつめい]します。",
+      "sentence_sc": "首先说明调查的目的。",
+      "sentence_tc": "首先說明調查的目的。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-e8598c78aa30b70d90edc63f"
+      ]
+    },
+    {
+      "lemma": "カー",
+      "reading": "カー",
+      "headword": "カー",
+      "reading_hiragana": "かー",
+      "part_of_speech": "名詞",
+      "definition_sc": "汽车。常用于「レンタカー・選挙カー」等复合词。",
+      "definition_tc": "汽車。常用於「レンタカー・選挙カー」等複合詞。",
+      "pitch": "",
+      "sentence": "旅先ではレンタカーを借りて移動した。",
+      "sentence_furigana": "旅先[たびさき]ではレンタカーを 借[か]りて 移動[いどう]した。",
+      "sentence_sc": "旅行时，我租车出行。",
+      "sentence_tc": "旅行時，我租車出行。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-ce26bc3cf474eb4e291d440a"
+      ]
+    },
+    {
+      "lemma": "ゼミ",
+      "reading": "ゼミ",
+      "headword": "ゼミ",
+      "reading_hiragana": "ぜみ",
+      "part_of_speech": "名詞",
+      "definition_sc": "研讨课；在教师指导下进行发表、讨论和研究的小班课程。",
+      "definition_tc": "研討課；在教師指導下進行發表、討論和研究的小班課程。",
+      "pitch": "",
+      "sentence": "来週のゼミで、調査の結果を発表する。",
+      "sentence_furigana": "来週[らいしゅう]の ゼミで、 調査[ちょうさ]の 結果[けっか]を 発表[はっぴょう]する。",
+      "sentence_sc": "下周将在研讨课上发表调查结果。",
+      "sentence_tc": "下週將在研討課上發表調查結果。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-9cad748b08c60836694646b5"
+      ]
+    },
+    {
+      "lemma": "バクテリア",
+      "reading": "バクテリア",
+      "headword": "バクテリア",
+      "reading_hiragana": "ばくてりあ",
+      "part_of_speech": "名詞",
+      "definition_sc": "细菌；一类微小的单细胞生物。",
+      "definition_tc": "細菌；一類微小的單細胞生物。",
+      "pitch": "",
+      "sentence": "顕微鏡を使って、バクテリアを観察した。",
+      "sentence_furigana": "顕微鏡[けんびきょう]を 使[つか]って、 バクテリアを 観察[かんさつ]した。",
+      "sentence_sc": "使用显微镜观察了细菌。",
+      "sentence_tc": "使用顯微鏡觀察了細菌。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-a76ec4b8a1170c2c5239c6fe"
+      ]
+    },
+    {
+      "lemma": "パニック",
+      "reading": "パニック",
+      "headword": "パニック",
+      "reading_hiragana": "ぱにっく",
+      "part_of_speech": "名詞",
+      "definition_sc": "恐慌；因突然的危险或混乱而失去冷静。",
+      "definition_tc": "恐慌；因突然的危險或混亂而失去冷靜。",
+      "pitch": "",
+      "sentence": "突然の停電でも、パニックにならず落ち着いて行動した。",
+      "sentence_furigana": "突然[とつぜん]の 停電[ていでん]でも、パニックにならず 落[お]ち 着[つ]いて 行動[こうどう]した。",
+      "sentence_sc": "即使突然停电，也没有惊慌，而是冷静地行动了。",
+      "sentence_tc": "即使突然停電，也沒有驚慌，而是冷靜地行動了。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-b04a90a82d0477fbf5221024"
+      ]
+    },
+    {
+      "lemma": "ホーム",
+      "reading": "ホーム",
+      "headword": "ホーム",
+      "reading_hiragana": "ほーむ",
+      "part_of_speech": "名詞",
+      "definition_sc": "站台、月台；也表示家、家庭，常作为复合词的一部分。",
+      "definition_tc": "月台；也表示家、家庭，常作為複合詞的一部分。",
+      "pitch": "",
+      "sentence": "電車が来るまで、ホームの安全な場所で待った。",
+      "sentence_furigana": "電車[でんしゃ]が 来[く]るまで、 ホームの 安全[あんぜん]な 場所[ばしょ]で 待[ま]った。",
+      "sentence_sc": "在站台的安全区域等候列车到来。",
+      "sentence_tc": "在月台的安全區域等候列車到來。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-a911c80a65862d09f65f0d47"
+      ]
+    },
+    {
+      "lemma": "マーケティング",
+      "reading": "マーケティング",
+      "headword": "マーケティング",
+      "reading_hiragana": "まーけてぃんぐ",
+      "part_of_speech": "名詞",
+      "definition_sc": "市场营销；调查需求并规划商品、销售等的活动。",
+      "definition_tc": "市場行銷；調查需求並規劃商品、銷售等的活動。",
+      "pitch": "",
+      "sentence": "新商品を売り出す前に、マーケティングの計画を立てた。",
+      "sentence_furigana": "新商品[しんしょうひん]を 売[う]り 出[だ]す 前[まえ]に、 マーケティングの 計画[けいかく]を 立[た]てた。",
+      "sentence_sc": "推出新商品前，制定了市场营销计划。",
+      "sentence_tc": "推出新商品前，制定了市場行銷計畫。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-e33c2e0fc19f276dad56f3ca"
+      ]
+    },
+    {
+      "lemma": "一斉",
+      "reading": "イッセイ",
+      "headword": "一斉",
+      "reading_hiragana": "いっせい",
+      "part_of_speech": "名詞・副詞",
+      "definition_sc": "同时、一齐；多个对象在同一时间行动。常用「一斉に」。",
+      "definition_tc": "同時、一齊；多個對象在同一時間行動。常用「一斉に」。",
+      "pitch": "",
+      "sentence": "合図とともに、全員が一斉に手を挙げた。",
+      "sentence_furigana": "合図[あいず]とともに、 全員[ぜんいん]が 一斉[いっせい]に 手[て]を 挙[あ]げた。",
+      "sentence_sc": "随着信号，所有人一齐举起了手。",
+      "sentence_tc": "隨著信號，所有人一齊舉起了手。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-514225362f93a4d3ae3de5e4"
+      ]
+    },
+    {
+      "lemma": "一気",
+      "reading": "イッキ",
+      "headword": "一気",
+      "reading_hiragana": "いっき",
+      "part_of_speech": "名詞",
+      "definition_sc": "一口气；一下子。常以「一気に」表示不停顿地完成或迅速变化。",
+      "definition_tc": "一口氣；一下子。常以「一気に」表示不停頓地完成或迅速變化。",
+      "pitch": "",
+      "sentence": "面白かったので、その小説を一気に読んだ。",
+      "sentence_furigana": "面白[おもしろ]かったので、その 小説[しょうせつ]を 一気[いっき]に 読[よ]んだ。",
+      "sentence_sc": "因为很有趣，我一口气读完了那本小说。",
+      "sentence_tc": "因為很有趣，我一口氣讀完了那本小說。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-f55b03fc4b3568a11dcb9c63"
+      ]
+    },
+    {
+      "lemma": "万一",
+      "reading": "マンイチ",
+      "headword": "万一",
+      "reading_hiragana": "まんいち",
+      "part_of_speech": "副詞・名詞",
+      "definition_sc": "万一；假如发生可能性很小的意外情况。",
+      "definition_tc": "萬一；假如發生可能性很小的意外情況。",
+      "pitch": "",
+      "sentence": "万一、集合時間に間に合わなければ、電話で連絡してください。",
+      "sentence_furigana": "万一[まんいち]、 集合時間[しゅうごうじかん]に 間[ま]に 合[あ]わなければ、 電話[でんわ]で 連絡[れんらく]してください。",
+      "sentence_sc": "万一赶不上集合时间，请打电话联系。",
+      "sentence_tc": "萬一趕不上集合時間，請打電話聯繫。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-52a8d1a7caac15702075ac9a"
+      ]
+    },
+    {
+      "lemma": "下",
+      "reading": "モト",
+      "headword": "下",
+      "reading_hiragana": "もと",
+      "part_of_speech": "名詞",
+      "definition_sc": "在某种条件、管理或影响之下。常用「〜の下で」。",
+      "definition_tc": "在某種條件、管理或影響之下。常用「〜の下で」。",
+      "pitch": "",
+      "sentence": "同じ条件の下で、二つの方法を比較した。",
+      "sentence_furigana": "同[おな]じ 条件[じょうけん]の 下[もと]で、 二[ふた]つの 方法[ほうほう]を 比較[ひかく]した。",
+      "sentence_sc": "在相同条件下比较了两种方法。",
+      "sentence_tc": "在相同條件下比較了兩種方法。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-bbcaf206c5af979a23a7b042"
+      ],
+      "sentence_tts": "同じ条件のもとで、二つの方法を比較した。",
+      "sentence_tts_note": "「条件の下」の下[もと]をシタと読むため、当該一字だけを仮名化。"
+    },
+    {
+      "lemma": "且つ",
+      "reading": "カツ",
+      "headword": "かつ",
+      "reading_hiragana": "かつ",
+      "part_of_speech": "接続詞",
+      "definition_sc": "并且；而且。连接同时成立的性质、条件或行动。",
+      "definition_tc": "並且；而且。連接同時成立的性質、條件或行動。",
+      "pitch": "",
+      "sentence": "説明は簡潔で、かつ正確である必要がある。",
+      "sentence_furigana": "説明[せつめい]は 簡潔[かんけつ]で、 かつ 正確[せいかく]である 必要[ひつよう]がある。",
+      "sentence_sc": "说明需要简洁，而且准确。",
+      "sentence_tc": "說明需要簡潔，而且準確。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-cbcef398e26a4e51de94a47f"
+      ]
+    },
+    {
+      "lemma": "世界中",
+      "reading": "セカイジュウ",
+      "headword": "世界中",
+      "reading_hiragana": "せかいじゅう",
+      "part_of_speech": "名詞",
+      "definition_sc": "全世界；世界各地。",
+      "definition_tc": "全世界；世界各地。",
+      "pitch": "",
+      "sentence": "世界中の研究者と情報を交換したい。",
+      "sentence_furigana": "世界中[せかいじゅう]の 研究者[けんきゅうしゃ]と 情報[じょうほう]を 交換[こうかん]したい。",
+      "sentence_sc": "我想与世界各地的研究人员交流信息。",
+      "sentence_tc": "我想與世界各地的研究人員交流資訊。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-ccf4f1d544488ad9c14ccc10"
+      ]
+    },
+    {
+      "lemma": "主な",
+      "reading": "オモナ",
+      "headword": "主な",
+      "reading_hiragana": "おもな",
+      "part_of_speech": "連体詞",
+      "definition_sc": "主要的；重要的。用于名词前。",
+      "definition_tc": "主要的；重要的。用於名詞前。",
+      "pitch": "",
+      "sentence": "今回の調査の主な目的を説明した。",
+      "sentence_furigana": "今回[こんかい]の 調査[ちょうさ]の 主[おも]な 目的[もくてき]を 説明[せつめい]した。",
+      "sentence_sc": "说明了此次调查的主要目的。",
+      "sentence_tc": "說明了此次調查的主要目的。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-365afb3ed8e1ac7e35a93ab8"
+      ]
+    },
+    {
+      "lemma": "主に",
+      "reading": "オモニ",
+      "headword": "主に",
+      "reading_hiragana": "おもに",
+      "part_of_speech": "副詞",
+      "definition_sc": "主要地；大多。",
+      "definition_tc": "主要地；大多。",
+      "pitch": "",
+      "sentence": "この調査では、主に大学生を対象にした。",
+      "sentence_furigana": "この 調査[ちょうさ]では、 主[おも]に 大学生[だいがくせい]を 対象[たいしょう]にした。",
+      "sentence_sc": "这项调查主要以大学生为对象。",
+      "sentence_tc": "這項調查主要以大學生為對象。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-72715c51fa44d63cd0113fac"
+      ]
+    },
+    {
+      "lemma": "主体",
+      "reading": "シュタイ",
+      "headword": "主体",
+      "reading_hiragana": "しゅたい",
+      "part_of_speech": "名詞",
+      "definition_sc": "主体；在活动中起主要或主导作用的人、组织等。",
+      "definition_tc": "主體；在活動中起主要或主導作用的人、組織等。",
+      "pitch": "",
+      "sentence": "地域の住民が主体となって、祭りを運営している。",
+      "sentence_furigana": "地域[ちいき]の 住民[じゅうみん]が 主体[しゅたい]となって、 祭[まつ]りを 運営[うんえい]している。",
+      "sentence_sc": "当地居民作为主体组织运营这个节庆活动。",
+      "sentence_tc": "當地居民作為主體組織營運這個節慶活動。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-c7e27428440dd80d18ad8933"
+      ]
+    },
+    {
+      "lemma": "事務局",
+      "reading": "ジムキョク",
+      "headword": "事務局",
+      "reading_hiragana": "じむきょく",
+      "part_of_speech": "名詞",
+      "definition_sc": "事务局；负责组织日常事务或活动安排的部门。",
+      "definition_tc": "事務局；負責組織日常事務或活動安排的部門。",
+      "pitch": "",
+      "sentence": "申込方法について、事務局に問い合わせた。",
+      "sentence_furigana": "申込方法[もうしこみほうほう]について、 事務局[じむきょく]に 問[と]い 合[あ]わせた。",
+      "sentence_sc": "向事务局咨询了报名方法。",
+      "sentence_tc": "向事務局諮詢了報名方法。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-30f1aa9b9df8971c7b304b11"
+      ]
+    },
+    {
+      "lemma": "人工的",
+      "reading": "ジンコウテキ",
+      "headword": "人工的",
+      "reading_hiragana": "じんこうてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "人工的；由人加工、制造或改变而形成的。",
+      "definition_tc": "人工的；由人加工、製造或改變而形成的。",
+      "pitch": "",
+      "sentence": "研究のために、人工的な環境を作った。",
+      "sentence_furigana": "研究[けんきゅう]のために、 人工的[じんこうてき]な 環境[かんきょう]を 作[つく]った。",
+      "sentence_sc": "为了研究，构建了一个人工环境。",
+      "sentence_tc": "為了研究，建構了一個人工環境。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-48ceed5d0560a3eec9c24158"
+      ]
+    },
+    {
+      "lemma": "他",
+      "reading": "タ",
+      "headword": "他",
+      "reading_hiragana": "た",
+      "part_of_speech": "名詞",
+      "definition_sc": "其他；别的。その他读「そのた」，他の・他に也常读「ほかの・ほかに」。",
+      "definition_tc": "其他；別的。その他讀「そのた」，他の・他に也常讀「ほかの・ほかに」。",
+      "pitch": "",
+      "sentence": "その他の資料は、図書館で確認できます。",
+      "sentence_furigana": "その 他[た]の 資料[しりょう]は、 図書館[としょかん]で 確認[かくにん]できます。",
+      "sentence_sc": "其他资料可以在图书馆查阅。",
+      "sentence_tc": "其他資料可以在圖書館查閱。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-f2c0002b5b36d70140859bc5"
+      ]
+    },
+    {
+      "lemma": "件数",
+      "reading": "ケンスウ",
+      "headword": "件数",
+      "reading_hiragana": "けんすう",
+      "part_of_speech": "名詞",
+      "definition_sc": "件数；事件、申请、交易等的数量。",
+      "definition_tc": "件數；事件、申請、交易等的數量。",
+      "pitch": "",
+      "sentence": "今年の相談件数を、去年と比較した。",
+      "sentence_furigana": "今年[ことし]の 相談[そうだん] 件数[けんすう]を、 去年[きょねん]と 比較[ひかく]した。",
+      "sentence_sc": "比较了今年与去年的咨询件数。",
+      "sentence_tc": "比較了今年與去年的諮詢件數。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-6db7319301a8f2be4de7e7dc"
+      ]
+    },
+    {
+      "lemma": "伝統的",
+      "reading": "デントウテキ",
+      "headword": "伝統的",
+      "reading_hiragana": "でんとうてき",
+      "part_of_speech": "形状詞",
+      "definition_sc": "传统的；沿袭过去做法或风格的。",
+      "definition_tc": "傳統的；沿襲過去做法或風格的。",
+      "pitch": "",
+      "sentence": "この地域では、伝統的な祭りが今も続いている。",
+      "sentence_furigana": "この 地域[ちいき]では、 伝統的[でんとうてき]な 祭[まつ]りが 今[いま]も 続[つづ]いている。",
+      "sentence_sc": "这个地区至今仍保留着传统祭典。",
+      "sentence_tc": "這個地區至今仍保留著傳統祭典。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-caef76369b0dedda8e8e5dc5"
+      ]
+    },
+    {
+      "lemma": "体長",
+      "reading": "タイチョウ",
+      "headword": "体長",
+      "reading_hiragana": "たいちょう",
+      "part_of_speech": "名詞",
+      "definition_sc": "体长；动物身体的长度。",
+      "definition_tc": "體長；動物身體的長度。",
+      "pitch": "",
+      "sentence": "観察した魚の体長を記録した。",
+      "sentence_furigana": "観察[かんさつ]した 魚[さかな]の 体長[たいちょう]を 記録[きろく]した。",
+      "sentence_sc": "记录了所观察的鱼的体长。",
+      "sentence_tc": "記錄了所觀察的魚的體長。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-2bf270ca04e6e1716e68c001"
+      ]
+    },
+    {
+      "lemma": "作り",
+      "reading": "ツクリ",
+      "headword": "作り",
+      "reading_hiragana": "つくり",
+      "part_of_speech": "名詞",
+      "definition_sc": "构造、样式；制作。也作复合词后项，如物作り。",
+      "definition_tc": "構造、樣式；製作。也作複合詞後項，如物作り。",
+      "pitch": "",
+      "sentence": "この建物は、風が通りやすい作りになっている。",
+      "sentence_furigana": "この 建物[たてもの]は、 風[かぜ]が 通[とお]りやすい 作[つく]りになっている。",
+      "sentence_sc": "这座建筑采用了便于通风的结构。",
+      "sentence_tc": "這座建築採用了便於通風的結構。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-75cf14e090949e396eb8d1ae"
+      ]
+    },
+    {
+      "lemma": "作り",
+      "reading": "ヅクリ",
+      "headword": "～作り",
+      "reading_hiragana": "づくり",
+      "part_of_speech": "名詞（接尾的）",
+      "definition_sc": "制作、建设、营造。接在名词后，表示做出或形成某物。",
+      "definition_tc": "製作、建設、營造。接在名詞後，表示做出或形成某物。",
+      "pitch": "",
+      "sentence": "住民が集まれる場所作りを進めている。",
+      "sentence_furigana": "住民[じゅうみん]が 集[あつ]まれる 場所作[ばしょづく]りを 進[すす]めている。",
+      "sentence_sc": "正在建设供居民聚集的场所。",
+      "sentence_tc": "正在建設供居民聚集的場所。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-f192e1c65d5eb4f5bd7b3714"
+      ]
+    },
+    {
+      "lemma": "作れる",
+      "reading": "ツクレル",
+      "headword": "作れる",
+      "reading_hiragana": "つくれる",
+      "part_of_speech": "動詞",
+      "definition_sc": "能够制作；能够生产。作る的可能形。",
+      "definition_tc": "能夠製作；能夠生產。作る的可能形。",
+      "pitch": "",
+      "sentence": "少ない材料でも、丈夫な箱が作れる。",
+      "sentence_furigana": "少[すく]ない 材料[ざいりょう]でも、 丈夫[じょうぶ]な 箱[はこ]が 作[つく]れる。",
+      "sentence_sc": "即使用较少的材料，也能做出结实的箱子。",
+      "sentence_tc": "即使用較少的材料，也能做出結實的箱子。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-48289635c3a715189b6aab6c"
+      ]
+    },
+    {
+      "lemma": "使える",
+      "reading": "ツカエル",
+      "headword": "使える",
+      "reading_hiragana": "つかえる",
+      "part_of_speech": "動詞",
+      "definition_sc": "能够使用；有用。使う的可能形。",
+      "definition_tc": "能夠使用；有用。使う的可能形。",
+      "pitch": "",
+      "sentence": "この資料は、次の発表にも使える。",
+      "sentence_furigana": "この 資料[しりょう]は、 次[つぎ]の 発表[はっぴょう]にも 使[つか]える。",
+      "sentence_sc": "这份资料也可以用于下次发表。",
+      "sentence_tc": "這份資料也可以用於下次發表。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-6b1bbee51f8c98857c62d1e5"
+      ]
+    },
+    {
+      "lemma": "使用量",
+      "reading": "シヨウリョウ",
+      "headword": "使用量",
+      "reading_hiragana": "しようりょう",
+      "part_of_speech": "名詞",
+      "definition_sc": "使用量；使用某种物品、资源等的数量。",
+      "definition_tc": "使用量；使用某種物品、資源等的數量。",
+      "pitch": "",
+      "sentence": "毎月の電気の使用量を確認している。",
+      "sentence_furigana": "毎月[まいつき]の 電気[でんき]の 使用量[しようりょう]を 確認[かくにん]している。",
+      "sentence_sc": "每个月都会查看用电量。",
+      "sentence_tc": "每個月都會查看用電量。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-f6a54c9a6b3fcee84dfbabd5"
+      ]
+    },
+    {
+      "lemma": "個性的",
+      "reading": "コセイテキ",
+      "headword": "個性的",
+      "reading_hiragana": "こせいてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "有个性的；具有鲜明个人特色的。",
+      "definition_tc": "有個性的；具有鮮明個人特色的。",
+      "pitch": "",
+      "sentence": "学生たちは、身近な材料で個性的な作品を作った。",
+      "sentence_furigana": "学生[がくせい]たちは、 身近[みぢか]な 材料[ざいりょう]で 個性的[こせいてき]な 作品[さくひん]を 作[つく]った。",
+      "sentence_sc": "学生们用身边的材料制作了富有个性的作品。",
+      "sentence_tc": "學生們用身邊的材料製作了富有個性的作品。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-50c84ef2a164a54efef970c3"
+      ]
+    },
+    {
+      "lemma": "値",
+      "reading": "アタイ",
+      "headword": "値",
+      "reading_hiragana": "あたい",
+      "part_of_speech": "名詞・サ変",
+      "definition_sc": "数值；价值。「〜に値する」表示值得、配得上。",
+      "definition_tc": "數值；價值。「〜に値する」表示值得、配得上。",
+      "pitch": "",
+      "sentence": "実験で得た値を表にまとめた。",
+      "sentence_furigana": "実験[じっけん]で 得[え]た 値[あたい]を 表[ひょう]にまとめた。",
+      "sentence_sc": "把实验得到的数值整理成了表格。",
+      "sentence_tc": "把實驗得到的數值整理成了表格。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-dc6539c4960b453e1262c35f"
+      ],
+      "sentence_tts": "実験で得たあたいを表にまとめた。",
+      "sentence_tts_note": "値[あたい]をネと読むため、当該一字だけを仮名化。"
+    },
+    {
+      "lemma": "働き掛ける",
+      "reading": "ハタラキカケル",
+      "headword": "働き掛ける",
+      "reading_hiragana": "はたらきかける",
+      "part_of_speech": "動詞",
+      "definition_sc": "施加影响；积极促使对方行动或改变。",
+      "definition_tc": "施加影響；積極促使對方行動或改變。",
+      "pitch": "",
+      "sentence": "地域の人々に働き掛けて、活動への参加を求めた。",
+      "sentence_furigana": "地域[ちいき]の 人々[ひとびと]に 働[はたら]き 掛[か]けて、 活動[かつどう]への 参加[さんか]を 求[もと]めた。",
+      "sentence_sc": "主动联系当地居民，邀请他们参加活动。",
+      "sentence_tc": "主動聯繫當地居民，邀請他們參加活動。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-e169d4509ae9ddf84781d43d"
+      ]
+    },
+    {
+      "lemma": "先",
+      "reading": "サキ",
+      "headword": "先",
+      "reading_hiragana": "さき",
+      "part_of_speech": "名詞",
+      "definition_sc": "前方、将来；先前或先做；行动所及的对象、地点。意思随搭配变化。",
+      "definition_tc": "前方、將來；先前或先做；行動所及的對象、地點。意思隨搭配變化。",
+      "pitch": "",
+      "sentence": "少し先に、小さな図書館があります。",
+      "sentence_furigana": "少[すこ]し 先[さき]に、 小[ちい]さな 図書館[としょかん]があります。",
+      "sentence_sc": "再往前一点有一座小图书馆。",
+      "sentence_tc": "再往前一點有一座小圖書館。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-a070c2ed16ec9ac944c9434b"
+      ]
+    },
+    {
+      "lemma": "先着順",
+      "reading": "センチャクジュン",
+      "headword": "先着順",
+      "reading_hiragana": "せんちゃくじゅん",
+      "part_of_speech": "名詞",
+      "definition_sc": "按到达或申请的先后顺序；先到先得。",
+      "definition_tc": "按到達或申請的先後順序；先到先得。",
+      "pitch": "",
+      "sentence": "参加申し込みは先着順で受け付けます。",
+      "sentence_furigana": "参加[さんか] 申[もう]し 込[こ]みは 先着順[せんちゃくじゅん]で 受[う]け 付[つ]けます。",
+      "sentence_sc": "参加申请按报名先后顺序受理。",
+      "sentence_tc": "參加申請按報名先後順序受理。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-d25872b32a15628a0a97e65a"
+      ]
+    },
+    {
+      "lemma": "全体的",
+      "reading": "ゼンタイテキ",
+      "headword": "全体的",
+      "reading_hiragana": "ぜんたいてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "整体的；从总体来看、涉及全体的。",
+      "definition_tc": "整體的；從總體來看、涉及全體的。",
+      "pitch": "",
+      "sentence": "細かい数字より先に、全体的な傾向を確認した。",
+      "sentence_furigana": "細[こま]かい 数字[すうじ]より 先[さき]に、 全体的[ぜんたいてき]な 傾向[けいこう]を 確認[かくにん]した。",
+      "sentence_sc": "先确认了整体趋势，再看具体数字。",
+      "sentence_tc": "先確認了整體趨勢，再看具體數字。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-6638b425ba283175b175c467"
+      ]
+    },
+    {
+      "lemma": "共同体",
+      "reading": "キョウドウタイ",
+      "headword": "共同体",
+      "reading_hiragana": "きょうどうたい",
+      "part_of_speech": "名詞",
+      "definition_sc": "共同体；因共同生活、利益或目标而形成的群体。",
+      "definition_tc": "共同體；因共同生活、利益或目標而形成的群體。",
+      "pitch": "",
+      "sentence": "この地域では、共同体の一員として祭りの準備に参加する。",
+      "sentence_furigana": "この 地域[ちいき]では、 共同体[きょうどうたい]の 一員[いちいん]として 祭[まつ]りの 準備[じゅんび]に 参加[さんか]する。",
+      "sentence_sc": "在这个地区，人们作为共同体的一员参与节庆准备。",
+      "sentence_tc": "在這個地區，人們作為共同體的一員參與節慶準備。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-d151f4a6af763df23a67ff26"
+      ]
+    },
+    {
+      "lemma": "出せる",
+      "reading": "ダセル",
+      "headword": "出せる",
+      "reading_hiragana": "だせる",
+      "part_of_speech": "動詞（出すの可能形）",
+      "definition_sc": "能拿出、发出或提出；能产生。是「出す」的可能形式。",
+      "definition_tc": "能拿出、發出或提出；能產生。是「出す」的可能形式。",
+      "pitch": "",
+      "sentence": "練習を続けて、大きな声が出せるようになった。",
+      "sentence_furigana": "練習[れんしゅう]を 続[つづ]けて、 大[おお]きな 声[こえ]が 出[だ]せるようになった。",
+      "sentence_sc": "坚持练习后，能够发出响亮的声音了。",
+      "sentence_tc": "持續練習後，能夠發出響亮的聲音了。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-d8382dcf39609646e60eb773"
+      ]
+    },
+    {
+      "lemma": "分布",
+      "reading": "ブンプ",
+      "headword": "分布",
+      "reading_hiragana": "ぶんぷ",
+      "part_of_speech": "名詞・自動詞（する）",
+      "definition_sc": "分布；散布在某个范围内的状态。",
+      "definition_tc": "分布；散布在某個範圍內的狀態。",
+      "pitch": "",
+      "sentence": "この植物がどの地域に分布しているかを調べた。",
+      "sentence_furigana": "この 植物[しょくぶつ]が どの 地域[ちいき]に 分布[ぶんぷ]しているかを 調[しら]べた。",
+      "sentence_sc": "调查了这种植物分布在哪些地区。",
+      "sentence_tc": "調查了這種植物分布在哪些地區。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-738096a3d7d9a86f613bd641"
+      ]
+    },
+    {
+      "lemma": "判断力",
+      "reading": "ハンダンリョク",
+      "headword": "判断力",
+      "reading_hiragana": "はんだんりょく",
+      "part_of_speech": "名詞",
+      "definition_sc": "判断力；理解情况并作出适当判断的能力。",
+      "definition_tc": "判斷力；理解情況並作出適當判斷的能力。",
+      "pitch": "",
+      "sentence": "多くの事例を比較して、判断力を養う。",
+      "sentence_furigana": "多[おお]くの 事例[じれい]を 比較[ひかく]して、 判断力[はんだんりょく]を 養[やしな]う。",
+      "sentence_sc": "通过比较许多案例来培养判断力。",
+      "sentence_tc": "透過比較許多案例來培養判斷力。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-0254c7ef7b28addaa33f8b52"
+      ]
+    },
+    {
+      "lemma": "利用者",
+      "reading": "リヨウシャ",
+      "headword": "利用者",
+      "reading_hiragana": "りようしゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "使用设施、服务或设备的人；用户。",
+      "definition_tc": "使用設施、服務或設備的人；使用者。",
+      "pitch": "",
+      "sentence": "図書館は利用者の意見を参考に開館時間を変えた。",
+      "sentence_furigana": "図書館[としょかん]は 利用者[りようしゃ]の 意見[いけん]を 参考[さんこう]に 開館時間[かいかんじかん]を 変[か]えた。",
+      "sentence_sc": "图书馆参考使用者的意见调整了开放时间。",
+      "sentence_tc": "圖書館參考使用者的意見調整了開放時間。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-4289c5627818e7c02dc9fe17"
+      ]
+    },
+    {
+      "lemma": "効果的",
+      "reading": "コウカテキ",
+      "headword": "効果的",
+      "reading_hiragana": "こうかてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "有效的；能够产生预期效果的。",
+      "definition_tc": "有效的；能夠產生預期效果的。",
+      "pitch": "",
+      "sentence": "図を使うと、研究の結果を効果的に伝えられる。",
+      "sentence_furigana": "図[ず]を 使[つか]うと、 研究[けんきゅう]の 結果[けっか]を 効果的[こうかてき]に 伝[つた]えられる。",
+      "sentence_sc": "使用图示可以有效地传达研究结果。",
+      "sentence_tc": "使用圖示可以有效地傳達研究結果。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-3883ce93ecbd5e577fa53ee0"
+      ]
+    },
+    {
+      "lemma": "効率性",
+      "reading": "コウリツセイ",
+      "headword": "効率性",
+      "reading_hiragana": "こうりつせい",
+      "part_of_speech": "名詞",
+      "definition_sc": "效率；以投入的时间、劳动等取得成果的有效程度。",
+      "definition_tc": "效率；以投入的時間、勞動等取得成果的有效程度。",
+      "pitch": "",
+      "sentence": "作業の効率性と安全性を両方とも大切にする。",
+      "sentence_furigana": "作業[さぎょう]の 効率性[こうりつせい]と 安全性[あんぜんせい]を 両方[りょうほう]とも 大切[たいせつ]にする。",
+      "sentence_sc": "同时重视工作的效率与安全性。",
+      "sentence_tc": "同時重視工作的效率與安全性。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-266cbaa257afd8661e039565"
+      ]
+    },
+    {
+      "lemma": "効率的",
+      "reading": "コウリツテキ",
+      "headword": "効率的",
+      "reading_hiragana": "こうりつてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "高效率的；以较少时间、精力等取得较好成果的。",
+      "definition_tc": "高效率的；以較少時間、精力等取得較好成果的。",
+      "pitch": "",
+      "sentence": "作業の順番を決めると、効率的に進められる。",
+      "sentence_furigana": "作業[さぎょう]の 順番[じゅんばん]を 決[き]めると、 効率的[こうりつてき]に 進[すす]められる。",
+      "sentence_sc": "确定作业顺序后，就能高效地推进。",
+      "sentence_tc": "確定作業順序後，就能有效率地推進。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-d57781962e9ddf4f6785d492"
+      ]
+    },
+    {
+      "lemma": "危険性",
+      "reading": "キケンセイ",
+      "headword": "危険性",
+      "reading_hiragana": "きけんせい",
+      "part_of_speech": "名詞",
+      "definition_sc": "危险性；发生损害或事故的可能性。",
+      "definition_tc": "危險性；發生損害或事故的可能性。",
+      "pitch": "",
+      "sentence": "新しい設備を使う前に、危険性を確かめる。",
+      "sentence_furigana": "新[あたら]しい 設備[せつび]を 使[つか]う 前[まえ]に、 危険性[きけんせい]を 確[たし]かめる。",
+      "sentence_sc": "使用新设备前先确认潜在危险。",
+      "sentence_tc": "使用新設備前先確認潛在危險。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-c86668bd2ef115afd147115a"
+      ]
+    },
+    {
+      "lemma": "参加者",
+      "reading": "サンカシャ",
+      "headword": "参加者",
+      "reading_hiragana": "さんかしゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "参加活动、会议等的人。",
+      "definition_tc": "參加活動、會議等的人。",
+      "pitch": "",
+      "sentence": "参加者は受付で名札を受け取ってください。",
+      "sentence_furigana": "参加者[さんかしゃ]は 受付[うけつけ]で 名札[なふだ]を 受[う]け 取[と]ってください。",
+      "sentence_sc": "请参加者在接待处领取姓名牌。",
+      "sentence_tc": "請參加者在接待處領取姓名牌。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-37355e193574e23171a8b357"
+      ]
+    },
+    {
+      "lemma": "参加費",
+      "reading": "サンカヒ",
+      "headword": "参加費",
+      "reading_hiragana": "さんかひ",
+      "part_of_speech": "名詞",
+      "definition_sc": "参加费；参加活动时需要支付的费用。",
+      "definition_tc": "參加費；參加活動時需要支付的費用。",
+      "pitch": "",
+      "sentence": "参加費には、昼食代が含まれている。",
+      "sentence_furigana": "参加費[さんかひ]には、 昼食代[ちゅうしょくだい]が 含[ふく]まれている。",
+      "sentence_sc": "参加费中包含午餐费。",
+      "sentence_tc": "參加費中包含午餐費。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-6c8ff6b39b38c5196b432c1c"
+      ]
+    },
+    {
+      "lemma": "古く",
+      "reading": "フルク",
+      "headword": "古く",
+      "reading_hiragana": "ふるく",
+      "part_of_speech": "副詞",
+      "definition_sc": "很早以前；古时候。常用「古くから」表示自古以来。",
+      "definition_tc": "很早以前；古時候。常用「古くから」表示自古以來。",
+      "pitch": "",
+      "sentence": "この地域では、古くから同じ祭りが続いている。",
+      "sentence_furigana": "この 地域[ちいき]では、 古[ふる]くから 同[おな]じ 祭[まつ]りが 続[つづ]いている。",
+      "sentence_sc": "这个地区自古以来一直延续着同一个节庆活动。",
+      "sentence_tc": "這個地區自古以來一直延續著同一個節慶活動。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-a93fd849ba36354bb950fbc1"
+      ]
+    },
+    {
+      "lemma": "司会者",
+      "reading": "シカイシャ",
+      "headword": "司会者",
+      "reading_hiragana": "しかいしゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "主持人；负责会议或活动流程的人。",
+      "definition_tc": "主持人；負責會議或活動流程的人。",
+      "pitch": "",
+      "sentence": "司会者が、次の発表者を紹介した。",
+      "sentence_furigana": "司会者[しかいしゃ]が、 次[つぎ]の 発表者[はっぴょうしゃ]を 紹介[しょうかい]した。",
+      "sentence_sc": "主持人介绍了下一位报告者。",
+      "sentence_tc": "主持人介紹了下一位報告者。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-4985d17ec7f9e3c23ed5c641"
+      ]
+    },
+    {
+      "lemma": "否",
+      "reading": "イナ",
+      "headword": "否",
+      "reading_hiragana": "いな",
+      "part_of_speech": "名詞・副詞",
+      "definition_sc": "否；不。「～か否か」表示是否；表示赞成与反对的「否」也读「ひ」。",
+      "definition_tc": "否；不。「～か否か」表示是否；表示贊成與反對的「否」也讀「ひ」。",
+      "pitch": "",
+      "sentence": "参加するか否かを、明日までに知らせてください。",
+      "sentence_furigana": "参加[さんか]するか 否[いな]かを、 明日[あした]までに 知[し]らせてください。",
+      "sentence_sc": "请在明天之前告知是否参加。",
+      "sentence_tc": "請在明天之前告知是否參加。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-3427c882ce436ae299001dfc"
+      ],
+      "sentence_tts": "参加するかいなかを、明日までに知らせてください。",
+      "sentence_tts_note": "否[いな]をヒと読むため、当該一字だけを仮名化。"
+    },
+    {
+      "lemma": "否定的",
+      "reading": "ヒテイテキ",
+      "headword": "否定的",
+      "reading_hiragana": "ひていてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "否定的；不认可、不赞同或持负面看法的。",
+      "definition_tc": "否定的；不認可、不贊同或持負面看法的。",
+      "pitch": "",
+      "sentence": "新しい提案に否定的な意見も出た。",
+      "sentence_furigana": "新[あたら]しい 提案[ていあん]に 否定的[ひていてき]な 意見[いけん]も 出[で]た。",
+      "sentence_sc": "也有人对新提案提出了否定意见。",
+      "sentence_tc": "也有人對新提案提出了否定意見。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-fa1cef095b3ea618d2e8331f"
+      ]
+    },
+    {
+      "lemma": "周期的",
+      "reading": "シュウキテキ",
+      "headword": "周期的",
+      "reading_hiragana": "しゅうきてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "周期性的；每隔一定时间反复出现的。",
+      "definition_tc": "週期性的；每隔一定時間反覆出現的。",
+      "pitch": "",
+      "sentence": "観測した数値は、周期的に変化していた。",
+      "sentence_furigana": "観測[かんそく]した 数値[すうち]は、 周期的[しゅうきてき]に 変化[へんか]していた。",
+      "sentence_sc": "观测到的数值呈周期性变化。",
+      "sentence_tc": "觀測到的數值呈週期性變化。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-8ce09eb9391405c9ad78e286"
+      ]
+    },
+    {
+      "lemma": "問題点",
+      "reading": "モンダイテン",
+      "headword": "問題点",
+      "reading_hiragana": "もんだいてん",
+      "part_of_speech": "名詞",
+      "definition_sc": "问题所在；需要解决或改进的地方。",
+      "definition_tc": "問題所在；需要解決或改進的地方。",
+      "pitch": "",
+      "sentence": "計画の問題点を整理してから、改善案を出した。",
+      "sentence_furigana": "計画[けいかく]の 問題点[もんだいてん]を 整理[せいり]してから、 改善案[かいぜんあん]を 出[だ]した。",
+      "sentence_sc": "梳理计划中的问题后，提出了改进方案。",
+      "sentence_tc": "梳理計畫中的問題後，提出了改進方案。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-a6cac9c8e18f5af6341149f9"
+      ]
+    },
+    {
+      "lemma": "器官",
+      "reading": "キカン",
+      "headword": "器官",
+      "reading_hiragana": "きかん",
+      "part_of_speech": "名詞",
+      "definition_sc": "器官；生物体中承担某种特定功能的部分。",
+      "definition_tc": "器官；生物體中承擔某種特定功能的部分。",
+      "pitch": "",
+      "sentence": "授業で、魚の感覚器官について学んだ。",
+      "sentence_furigana": "授業[じゅぎょう]で、 魚[さかな]の 感覚[かんかく] 器官[きかん]について 学[まな]んだ。",
+      "sentence_sc": "在课堂上学习了鱼的感觉器官。",
+      "sentence_tc": "在課堂上學習了魚的感覺器官。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-adcdf7225b79aa0ba9c6623f"
+      ]
+    },
+    {
+      "lemma": "基本的",
+      "reading": "キホンテキ",
+      "headword": "基本的",
+      "reading_hiragana": "きほんてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "基本的；根本的。也用于表示原则上、大体上。",
+      "definition_tc": "基本的；根本的。也用於表示原則上、大體上。",
+      "pitch": "",
+      "sentence": "まず、実験の基本的な手順を確認しましょう。",
+      "sentence_furigana": "まず、 実験[じっけん]の 基本的[きほんてき]な 手順[てじゅん]を 確認[かくにん]しましょう。",
+      "sentence_sc": "先确认一下实验的基本步骤吧。",
+      "sentence_tc": "先確認一下實驗的基本步驟吧。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-63ba2f11f6e686d741a19df8"
+      ]
+    },
+    {
+      "lemma": "多数決",
+      "reading": "タスウケツ",
+      "headword": "多数決",
+      "reading_hiragana": "たすうけつ",
+      "part_of_speech": "名詞",
+      "definition_sc": "多数决定；根据较多人的意见或票数作出决定的方法。",
+      "definition_tc": "多數決；根據較多人的意見或票數作出決定的方法。",
+      "pitch": "",
+      "sentence": "十分に話し合ってから、多数決で方針を決めた。",
+      "sentence_furigana": "十分[じゅうぶん]に 話[はな]し 合[あ]ってから、 多数決[たすうけつ]で 方針[ほうしん]を 決[き]めた。",
+      "sentence_sc": "充分讨论后，通过多数表决确定了方针。",
+      "sentence_tc": "充分討論後，透過多數決確定了方針。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-253a4cb5fae407be15902180"
+      ]
+    },
+    {
+      "lemma": "多様化",
+      "reading": "タヨウカ",
+      "headword": "多様化",
+      "reading_hiragana": "たようか",
+      "part_of_speech": "名詞・自動詞（する）",
+      "definition_sc": "多样化；种类、形式或选择变得更加丰富。",
+      "definition_tc": "多樣化；種類、形式或選擇變得更加豐富。",
+      "pitch": "",
+      "sentence": "働き方の多様化に合わせて、制度を見直す必要がある。",
+      "sentence_furigana": "働[はたら]き 方[かた]の 多様化[たようか]に 合[あ]わせて、 制度[せいど]を 見直[みなお]す 必要[ひつよう]がある。",
+      "sentence_sc": "有必要配合工作方式的多样化重新审视制度。",
+      "sentence_tc": "有必要配合工作方式的多樣化重新檢視制度。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-14e039a00a5837b71c3110a1"
+      ]
+    },
+    {
+      "lemma": "多様性",
+      "reading": "タヨウセイ",
+      "headword": "多様性",
+      "reading_hiragana": "たようせい",
+      "part_of_speech": "名詞",
+      "definition_sc": "多样性；存在多种不同类型、性质或特点。",
+      "definition_tc": "多樣性；存在多種不同類型、性質或特點。",
+      "pitch": "",
+      "sentence": "授業では、言語や文化の多様性について考えた。",
+      "sentence_furigana": "授業[じゅぎょう]では、 言語[げんご]や 文化[ぶんか]の 多様性[たようせい]について 考[かんが]えた。",
+      "sentence_sc": "课堂上思考了语言和文化的多样性。",
+      "sentence_tc": "課堂上思考了語言和文化的多樣性。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-0a63a1a6f386b151fa5a07a9"
+      ]
+    },
+    {
+      "lemma": "大きさ",
+      "reading": "オオキサ",
+      "headword": "大きさ",
+      "reading_hiragana": "おおきさ",
+      "part_of_speech": "名詞",
+      "definition_sc": "大小；尺寸、规模或程度。",
+      "definition_tc": "大小；尺寸、規模或程度。",
+      "pitch": "",
+      "sentence": "用途に合わせて、箱の大きさを選んだ。",
+      "sentence_furigana": "用途[ようと]に 合[あ]わせて、 箱[はこ]の 大[おお]きさを 選[えら]んだ。",
+      "sentence_sc": "根据用途选择了箱子的大小。",
+      "sentence_tc": "根據用途選擇了箱子的大小。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-b381b873d5082837b1fe1608"
+      ]
+    },
+    {
+      "lemma": "委員会",
+      "reading": "イインカイ",
+      "headword": "委員会",
+      "reading_hiragana": "いいんかい",
+      "part_of_speech": "名詞",
+      "definition_sc": "委员会；为讨论或处理特定事务而成立的组织。",
+      "definition_tc": "委員會；為討論或處理特定事務而成立的組織。",
+      "pitch": "",
+      "sentence": "委員会で、新しい計画について話し合った。",
+      "sentence_furigana": "委員会[いいんかい]で、 新[あたら]しい 計画[けいかく]について 話[はな]し 合[あ]った。",
+      "sentence_sc": "在委员会上讨论了新的计划。",
+      "sentence_tc": "在委員會上討論了新的計畫。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-9e1cf903d4b5a5cff82f9dd3"
+      ]
+    },
+    {
+      "lemma": "学生証",
+      "reading": "ガクセイショウ",
+      "headword": "学生証",
+      "reading_hiragana": "がくせいしょう",
+      "part_of_speech": "名詞",
+      "definition_sc": "学生证；证明学生身份的证件。",
+      "definition_tc": "學生證；證明學生身分的證件。",
+      "pitch": "",
+      "sentence": "本を借りるときは、学生証を提示してください。",
+      "sentence_furigana": "本[ほん]を 借[か]りるときは、 学生証[がくせいしょう]を 提示[ていじ]してください。",
+      "sentence_sc": "借书时请出示学生证。",
+      "sentence_tc": "借書時請出示學生證。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-ef87d20df6fcee7d5b0e92a7"
+      ]
+    },
+    {
+      "lemma": "学籍",
+      "reading": "ガクセキ",
+      "headword": "学籍",
+      "reading_hiragana": "がくせき",
+      "part_of_speech": "名詞",
+      "definition_sc": "学籍；学生在学校的登记身份或在籍记录。",
+      "definition_tc": "學籍；學生在學校的登記身分或在籍紀錄。",
+      "pitch": "",
+      "sentence": "申込用紙に氏名と学籍番号を記入してください。",
+      "sentence_furigana": "申込用紙[もうしこみようし]に 氏名[しめい]と 学籍番号[がくせきばんごう]を 記入[きにゅう]してください。",
+      "sentence_sc": "请在报名表上填写姓名和学号。",
+      "sentence_tc": "請在報名表上填寫姓名和學號。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-294939c073058202b08bad1f"
+      ]
+    },
+    {
+      "lemma": "学習者",
+      "reading": "ガクシュウシャ",
+      "headword": "学習者",
+      "reading_hiragana": "がくしゅうしゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "学习者；正在学习某种知识或技能的人。",
+      "definition_tc": "學習者；正在學習某種知識或技能的人。",
+      "pitch": "",
+      "sentence": "学習者の目的に合わせて、教材を選ぶ。",
+      "sentence_furigana": "学習者[がくしゅうしゃ]の 目的[もくてき]に 合[あ]わせて、 教材[きょうざい]を 選[えら]ぶ。",
+      "sentence_sc": "根据学习者的目的选择教材。",
+      "sentence_tc": "根據學習者的目的選擇教材。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-a90bc706b2a7da6754774351"
+      ]
+    },
+    {
+      "lemma": "守れる",
+      "reading": "マモレル",
+      "headword": "守れる",
+      "reading_hiragana": "まもれる",
+      "part_of_speech": "動詞（守るの可能形）",
+      "definition_sc": "能够保护、守护或遵守。是「守る」的可能形式。",
+      "definition_tc": "能夠保護、守護或遵守。是「守る」的可能形式。",
+      "pitch": "",
+      "sentence": "互いに協力すれば、地域の自然を守れる。",
+      "sentence_furigana": "互[たが]いに 協力[きょうりょく]すれば、 地域[ちいき]の 自然[しぜん]を 守[まも]れる。",
+      "sentence_sc": "如果相互合作，就能保护当地的自然环境。",
+      "sentence_tc": "如果相互合作，就能保護當地的自然環境。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-9bee715b1c5ff458402d2b21"
+      ]
+    },
+    {
+      "lemma": "安全性",
+      "reading": "アンゼンセイ",
+      "headword": "安全性",
+      "reading_hiragana": "あんぜんせい",
+      "part_of_speech": "名詞",
+      "definition_sc": "安全性；不会造成危险或损害的性质、程度。",
+      "definition_tc": "安全性；不會造成危險或損害的性質、程度。",
+      "pitch": "",
+      "sentence": "新しい材料の安全性を実験で確かめた。",
+      "sentence_furigana": "新[あたら]しい 材料[ざいりょう]の 安全性[あんぜんせい]を 実験[じっけん]で 確[たし]かめた。",
+      "sentence_sc": "通过实验确认了新材料的安全性。",
+      "sentence_tc": "透過實驗確認了新材料的安全性。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-b23015134439cef5943f17ad"
+      ]
+    },
+    {
+      "lemma": "安心感",
+      "reading": "アンシンカン",
+      "headword": "安心感",
+      "reading_hiragana": "あんしんかん",
+      "part_of_speech": "名詞",
+      "definition_sc": "安心感；感到安稳、放心的心情。",
+      "definition_tc": "安心感；感到安穩、放心的心情。",
+      "pitch": "",
+      "sentence": "いつでも相談できる人がいると、安心感が生まれる。",
+      "sentence_furigana": "いつでも 相談[そうだん]できる 人[ひと]がいると、 安心感[あんしんかん]が 生[う]まれる。",
+      "sentence_sc": "身边有随时可以商量的人，就会产生安心感。",
+      "sentence_tc": "身邊有隨時可以商量的人，就會產生安心感。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-af2c7f1f182651c64ddf390d"
+      ]
+    },
+    {
+      "lemma": "定期的",
+      "reading": "テイキテキ",
+      "headword": "定期的",
+      "reading_hiragana": "ていきてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "定期的；按照一定时间间隔反复进行的。",
+      "definition_tc": "定期的；按照一定時間間隔反覆進行的。",
+      "pitch": "",
+      "sentence": "機械の状態を定期的に点検している。",
+      "sentence_furigana": "機械[きかい]の 状態[じょうたい]を 定期的[ていきてき]に 点検[てんけん]している。",
+      "sentence_sc": "正在定期检查机器的状况。",
+      "sentence_tc": "正在定期檢查機器的狀況。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-1ae63eafe75332e5cb756875"
+      ]
+    },
+    {
+      "lemma": "実",
+      "reading": "ジツ",
+      "headword": "実",
+      "reading_hiragana": "じつ",
+      "part_of_speech": "名詞",
+      "definition_sc": "真实；实际情况。実は表示「其实、实际上」。",
+      "definition_tc": "真實；實際情況。実は表示「其實、實際上」。",
+      "pitch": "",
+      "sentence": "実は、この研究にはまだ課題が残っている。",
+      "sentence_furigana": "実[じつ]は、この 研究[けんきゅう]にはまだ 課題[かだい]が 残[のこ]っている。",
+      "sentence_sc": "其实，这项研究仍有尚未解决的问题。",
+      "sentence_tc": "其實，這項研究仍有尚未解決的問題。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-d5b88dbf896c4a43dfb36737"
+      ]
+    },
+    {
+      "lemma": "対象者",
+      "reading": "タイショウシャ",
+      "headword": "対象者",
+      "reading_hiragana": "たいしょうしゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "对象人员；调查、服务、活动等所针对的人。",
+      "definition_tc": "對象人員；調查、服務、活動等所針對的人。",
+      "pitch": "",
+      "sentence": "調査の対象者に、目的を説明した。",
+      "sentence_furigana": "調査[ちょうさ]の 対象者[たいしょうしゃ]に、 目的[もくてき]を 説明[せつめい]した。",
+      "sentence_sc": "向调查对象说明了调查目的。",
+      "sentence_tc": "向調查對象說明了調查目的。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-e45ca4cdb8798a747788ee09"
+      ]
+    },
+    {
+      "lemma": "専門的",
+      "reading": "センモンテキ",
+      "headword": "専門的",
+      "reading_hiragana": "せんもんてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "专业的；属于特定学术或技术领域的。",
+      "definition_tc": "專業的；屬於特定學術或技術領域的。",
+      "pitch": "",
+      "sentence": "この調査には、環境に関する専門的な知識が必要だ。",
+      "sentence_furigana": "この 調査[ちょうさ]には、 環境[かんきょう]に 関[かん]する 専門的[せんもんてき]な 知識[ちしき]が 必要[ひつよう]だ。",
+      "sentence_sc": "这项调查需要环境方面的专业知识。",
+      "sentence_tc": "這項調查需要環境方面的專業知識。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-f11c2773a7901fc652e562c7"
+      ]
+    },
+    {
+      "lemma": "将来的",
+      "reading": "ショウライテキ",
+      "headword": "将来的",
+      "reading_hiragana": "しょうらいてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "将来的；着眼于今后或未来的。",
+      "definition_tc": "將來的；著眼於今後或未來的。",
+      "pitch": "",
+      "sentence": "この経験は将来的に仕事で役立つだろう。",
+      "sentence_furigana": "この 経験[けいけん]は 将来的[しょうらいてき]に 仕事[しごと]で 役立[やくだ]つだろう。",
+      "sentence_sc": "这段经历将来应该会在工作中派上用场。",
+      "sentence_tc": "這段經歷將來應該會在工作中派上用場。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-1826783d1e45ddd11555e3ab"
+      ]
+    },
+    {
+      "lemma": "展示物",
+      "reading": "テンジブツ",
+      "headword": "展示物",
+      "reading_hiragana": "てんじぶつ",
+      "part_of_speech": "名詞",
+      "definition_sc": "展品；陈列出来供人观看的物品。",
+      "definition_tc": "展品；陳列出來供人觀看的物品。",
+      "pitch": "",
+      "sentence": "展示物に触れずに、案内に従って見学してください。",
+      "sentence_furigana": "展示物[てんじぶつ]に 触[ふ]れずに、 案内[あんない]に 従[したが]って 見学[けんがく]してください。",
+      "sentence_sc": "请勿触摸展品，并按照指引参观。",
+      "sentence_tc": "請勿觸摸展品，並按照指引參觀。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-1b435ab5e24667661f2f7625"
+      ]
+    },
+    {
+      "lemma": "属する",
+      "reading": "ゾクスル",
+      "headword": "属する",
+      "reading_hiragana": "ぞくする",
+      "part_of_speech": "動詞（サ行変格）",
+      "definition_sc": "属于；隶属于某个类别、群体或组织。",
+      "definition_tc": "屬於；隸屬於某個類別、群體或組織。",
+      "pitch": "",
+      "sentence": "この資料がどの分類に属するかを考えた。",
+      "sentence_furigana": "この 資料[しりょう]が どの 分類[ぶんるい]に 属[ぞく]するかを 考[かんが]えた。",
+      "sentence_sc": "思考了这份资料属于哪个类别。",
+      "sentence_tc": "思考了這份資料屬於哪個類別。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-ea64c3e294ef48d4acca7273"
+      ]
+    },
+    {
+      "lemma": "市街地",
+      "reading": "シガイチ",
+      "headword": "市街地",
+      "reading_hiragana": "しがいち",
+      "part_of_speech": "名詞",
+      "definition_sc": "市区；住宅、商店等建筑集中分布的地区。",
+      "definition_tc": "市區；住宅、商店等建築集中分布的地區。",
+      "pitch": "",
+      "sentence": "駅から市街地へは、バスで行くことができる。",
+      "sentence_furigana": "駅[えき]から 市街地[しがいち]へは、 バスで 行[い]くことができる。",
+      "sentence_sc": "从车站可以乘公交车前往市区。",
+      "sentence_tc": "從車站可以搭公車前往市區。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-a3f557a54689a061afb9da4b"
+      ]
+    },
+    {
+      "lemma": "希望者",
+      "reading": "キボウシャ",
+      "headword": "希望者",
+      "reading_hiragana": "きぼうしゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "有意愿的人；希望参加、申请或获得某物的人。",
+      "definition_tc": "有意願的人；希望參加、申請或獲得某物的人。",
+      "pitch": "",
+      "sentence": "見学の希望者は、金曜日までに申し込んでください。",
+      "sentence_furigana": "見学[けんがく]の 希望者[きぼうしゃ]は、 金曜日[きんようび]までに 申[もう]し 込[こ]んでください。",
+      "sentence_sc": "希望参观的人请在星期五之前报名。",
+      "sentence_tc": "希望參觀的人請在星期五之前報名。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-64db4d22ffb2fcb5ab7fbc4c"
+      ]
+    },
+    {
+      "lemma": "常",
+      "reading": "ツネ",
+      "headword": "常",
+      "reading_hiragana": "つね",
+      "part_of_speech": "名詞",
+      "definition_sc": "平常；通常的情况。常に表示始终、经常。",
+      "definition_tc": "平常；通常的情況。常に表示始終、經常。",
+      "pitch": "",
+      "sentence": "研究では、常に新しい情報を確かめる必要がある。",
+      "sentence_furigana": "研究[けんきゅう]では、 常[つね]に 新[あたら]しい 情報[じょうほう]を 確[たし]かめる 必要[ひつよう]がある。",
+      "sentence_sc": "研究中需要不断确认新信息。",
+      "sentence_tc": "研究中需要不斷確認新資訊。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-200cd394b0379eaeb80a8710"
+      ]
+    },
+    {
+      "lemma": "序で",
+      "reading": "ツイデ",
+      "headword": "ついで",
+      "reading_hiragana": "ついで",
+      "part_of_speech": "名詞",
+      "definition_sc": "顺便；借做某事的机会同时做另一件事。常用「〜のついでに・〜するついでに」。",
+      "definition_tc": "順便；借做某事的機會同時做另一件事。常用「〜のついでに・〜するついでに」。",
+      "pitch": "",
+      "sentence": "買い物に行くついでに、図書館に本を返した。",
+      "sentence_furigana": "買[か]い 物[もの]に 行[い]くついでに、 図書館[としょかん]に 本[ほん]を 返[かえ]した。",
+      "sentence_sc": "去购物时，我顺便到图书馆还了书。",
+      "sentence_tc": "去購物時，我順便到圖書館還了書。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-53e32b029ce55162f287d6d9"
+      ]
+    },
+    {
+      "lemma": "建築家",
+      "reading": "ケンチクカ",
+      "headword": "建築家",
+      "reading_hiragana": "けんちくか",
+      "part_of_speech": "名詞",
+      "definition_sc": "建筑师；从事建筑设计等专业工作的人。",
+      "definition_tc": "建築師；從事建築設計等專業工作的人。",
+      "pitch": "",
+      "sentence": "建築家は、地域の風景に合う図書館を設計した。",
+      "sentence_furigana": "建築家[けんちくか]は、 地域[ちいき]の 風景[ふうけい]に 合[あ]う 図書館[としょかん]を 設計[せっけい]した。",
+      "sentence_sc": "建筑师设计了一座与当地风景协调的图书馆。",
+      "sentence_tc": "建築師設計了一座與當地風景協調的圖書館。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-095a6829173f8ba216210f2e"
+      ]
+    },
+    {
+      "lemma": "引き",
+      "reading": "ヒキ",
+      "headword": "～引き",
+      "reading_hiragana": "びき",
+      "part_of_speech": "接尾語",
+      "definition_sc": "（接在金额、比例等后，通常读びき）减价、打折。",
+      "definition_tc": "（接在金額、比例等後，通常讀びき）減價、打折。",
+      "pitch": "",
+      "sentence": "学生証を見せると、料金が一割引きになる。",
+      "sentence_furigana": "学生証[がくせいしょう]を 見[み]せると、 料金[りょうきん]が 一割引[いちわりび]きになる。",
+      "sentence_sc": "出示学生证后，费用可以打九折。",
+      "sentence_tc": "出示學生證後，費用可以打九折。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-7abd12c42ddf4b6c49948eca"
+      ]
+    },
+    {
+      "lemma": "強さ",
+      "reading": "ツヨサ",
+      "headword": "強さ",
+      "reading_hiragana": "つよさ",
+      "part_of_speech": "名詞",
+      "definition_sc": "强度；力量、程度等的强弱。",
+      "definition_tc": "強度；力量、程度等的強弱。",
+      "pitch": "",
+      "sentence": "風の強さを測り、結果を表にまとめた。",
+      "sentence_furigana": "風[かぜ]の 強[つよ]さを 測[はか]り、 結果[けっか]を 表[ひょう]にまとめた。",
+      "sentence_sc": "测量了风的强度，并把结果整理成表格。",
+      "sentence_tc": "測量了風的強度，並把結果整理成表格。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-10736176451a25c8a6bf1b25"
+      ]
+    },
+    {
+      "lemma": "徐々",
+      "reading": "ジョジョ",
+      "headword": "徐々",
+      "reading_hiragana": "じょじょ",
+      "part_of_speech": "名詞・副詞",
+      "definition_sc": "逐渐；慢慢地。常用「徐々に」。",
+      "definition_tc": "逐漸；慢慢地。常用「徐々に」。",
+      "pitch": "",
+      "sentence": "新しい制度は、徐々に地域へ広がっている。",
+      "sentence_furigana": "新[あたら]しい 制度[せいど]は、 徐々[じょじょ]に 地域[ちいき]へ 広[ひろ]がっている。",
+      "sentence_sc": "新制度正逐渐推广到当地。",
+      "sentence_tc": "新制度正逐漸推廣到當地。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-20918974ccc114f9aca5a02a"
+      ]
+    },
+    {
+      "lemma": "御勧め",
+      "reading": "オススメ",
+      "headword": "おすすめ",
+      "reading_hiragana": "おすすめ",
+      "part_of_speech": "名詞",
+      "definition_sc": "推荐；值得向别人介绍的人、事物或选择。",
+      "definition_tc": "推薦；值得向別人介紹的人、事物或選擇。",
+      "pitch": "",
+      "sentence": "この町でおすすめの店を教えてください。",
+      "sentence_furigana": "この 町[まち]で おすすめの 店[みせ]を 教[おし]えてください。",
+      "sentence_sc": "请告诉我这个城镇有哪些值得推荐的店。",
+      "sentence_tc": "請告訴我這個城鎮有哪些值得推薦的店。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-560edfa4569d0ef01b50104d"
+      ]
+    },
+    {
+      "lemma": "御客",
+      "reading": "オキャク",
+      "headword": "お客",
+      "reading_hiragana": "おきゃく",
+      "part_of_speech": "名詞",
+      "definition_sc": "客人；顾客。对「客」的礼貌说法。",
+      "definition_tc": "客人；顧客。對「客」的禮貌說法。",
+      "pitch": "",
+      "sentence": "店員は、お客の質問に丁寧に答えた。",
+      "sentence_furigana": "店員[てんいん]は、お 客[きゃく]の 質問[しつもん]に 丁寧[ていねい]に 答[こた]えた。",
+      "sentence_sc": "店员耐心地回答了顾客的问题。",
+      "sentence_tc": "店員耐心地回答了顧客的問題。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-7cee588bd2a27d9611043eec"
+      ]
+    },
+    {
+      "lemma": "御客様",
+      "reading": "オキャクサマ",
+      "headword": "お客様",
+      "reading_hiragana": "おきゃくさま",
+      "part_of_speech": "名詞",
+      "definition_sc": "顾客、客人；对「客」的尊敬说法。",
+      "definition_tc": "顧客、客人；對「客」的尊敬說法。",
+      "pitch": "",
+      "sentence": "お客様の希望を聞いてから、商品を紹介する。",
+      "sentence_furigana": "お 客様[きゃくさま]の 希望[きぼう]を 聞[き]いてから、 商品[しょうひん]を 紹介[しょうかい]する。",
+      "sentence_sc": "先听取顾客的需求，再介绍商品。",
+      "sentence_tc": "先聽取顧客的需求，再介紹商品。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-4cb576c32cdcd00e5bdfa232"
+      ]
+    },
+    {
+      "lemma": "御店",
+      "reading": "オミセ",
+      "headword": "お店",
+      "reading_hiragana": "おみせ",
+      "part_of_speech": "名詞",
+      "definition_sc": "店铺；商店。店的礼貌说法。",
+      "definition_tc": "店鋪；商店。店的禮貌說法。",
+      "pitch": "",
+      "sentence": "駅の近くに、新しいお店が増えている。",
+      "sentence_furigana": "駅[えき]の 近[ちか]くに、 新[あたら]しいお 店[みせ]が 増[ふ]えている。",
+      "sentence_sc": "车站附近的新店越来越多。",
+      "sentence_tc": "車站附近的新店越來越多。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-7b5aff6baad6aa387473fb01"
+      ]
+    },
+    {
+      "lemma": "御菓子",
+      "reading": "オカシ",
+      "headword": "お菓子",
+      "reading_hiragana": "おかし",
+      "part_of_speech": "名詞",
+      "definition_sc": "点心；糖果、糕点等零食。",
+      "definition_tc": "點心；糖果、糕點等零食。",
+      "pitch": "",
+      "sentence": "このお菓子には、地域で取れた果物が使われている。",
+      "sentence_furigana": "このお 菓子[かし]には、 地域[ちいき]で 取[と]れた 果物[くだもの]が 使[つか]われている。",
+      "sentence_sc": "这种点心使用了当地出产的水果。",
+      "sentence_tc": "這種點心使用了當地出產的水果。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-c57597a5538833b5720abe90"
+      ]
+    },
+    {
+      "lemma": "心理学",
+      "reading": "シンリガク",
+      "headword": "心理学",
+      "reading_hiragana": "しんりがく",
+      "part_of_speech": "名詞",
+      "definition_sc": "研究人的心理活动及其规律的学科。",
+      "definition_tc": "研究人的心理活動及其規律的學科。",
+      "pitch": "",
+      "sentence": "心理学の授業で、記憶の仕組みを学んだ。",
+      "sentence_furigana": "心理学[しんりがく]の 授業[じゅぎょう]で、 記憶[きおく]の 仕組[しく]みを 学[まな]んだ。",
+      "sentence_sc": "在心理学课上学习了记忆的机制。",
+      "sentence_tc": "在心理學課上學習了記憶的機制。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-6bcfc2a49649fdddacc7b42e"
+      ]
+    },
+    {
+      "lemma": "心理的",
+      "reading": "シンリテキ",
+      "headword": "心理的",
+      "reading_hiragana": "しんりてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "心理上的；与内心感受、意识等有关的。",
+      "definition_tc": "心理上的；與內心感受、意識等有關的。",
+      "pitch": "",
+      "sentence": "初めての発表は、心理的な負担が大きかった。",
+      "sentence_furigana": "初[はじ]めての 発表[はっぴょう]は、 心理的[しんりてき]な 負担[ふたん]が 大[おお]きかった。",
+      "sentence_sc": "第一次作报告，心理负担很大。",
+      "sentence_tc": "第一次作報告，心理負擔很大。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-a973fab2d9a80232d1d92c24"
+      ]
+    },
+    {
+      "lemma": "必要性",
+      "reading": "ヒツヨウセイ",
+      "headword": "必要性",
+      "reading_hiragana": "ひつようせい",
+      "part_of_speech": "名詞",
+      "definition_sc": "必要性；需要做某事的理由或程度。",
+      "definition_tc": "必要性；需要做某事的理由或程度。",
+      "pitch": "",
+      "sentence": "調査の結果から、新しい制度の必要性が分かった。",
+      "sentence_furigana": "調査[ちょうさ]の 結果[けっか]から、 新[あたら]しい 制度[せいど]の 必要性[ひつようせい]が 分[わ]かった。",
+      "sentence_sc": "调查结果表明有必要建立新制度。",
+      "sentence_tc": "調查結果表明有必要建立新制度。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-fd7b294ea1af3ed9342c8bcc"
+      ]
+    },
+    {
+      "lemma": "思い",
+      "reading": "オモイ",
+      "headword": "思い",
+      "reading_hiragana": "おもい",
+      "part_of_speech": "名詞",
+      "definition_sc": "想法；心情；愿望；某种感受。",
+      "definition_tc": "想法；心情；願望；某種感受。",
+      "pitch": "",
+      "sentence": "利用者の思いを聞いて、計画を見直した。",
+      "sentence_furigana": "利用者[りようしゃ]の 思[おも]いを 聞[き]いて、 計画[けいかく]を 見直[みなお]した。",
+      "sentence_sc": "听取使用者的想法后，重新审视了计划。",
+      "sentence_tc": "聽取使用者的想法後，重新審視了計畫。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-d4143d51424875cb76b71d94"
+      ]
+    },
+    {
+      "lemma": "或いは",
+      "reading": "アルイワ",
+      "headword": "あるいは",
+      "reading_hiragana": "あるいは",
+      "part_of_speech": "接続詞",
+      "definition_sc": "或者；也许。用于列举选择或提出另一种可能性。",
+      "definition_tc": "或者；也許。用於列舉選擇或提出另一種可能性。",
+      "pitch": "",
+      "sentence": "質問は、電話あるいはメールで受け付けます。",
+      "sentence_furigana": "質問[しつもん]は、 電話[でんわ]あるいはメールで 受[う]け 付[つ]けます。",
+      "sentence_sc": "可以通过电话或邮件提出问题。",
+      "sentence_tc": "可以透過電話或郵件提出問題。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-076c2fc0ca20d1bc7ac46095"
+      ]
+    },
+    {
+      "lemma": "批判的",
+      "reading": "ヒハンテキ",
+      "headword": "批判的",
+      "reading_hiragana": "ひはんてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "批判的；指出或审视问题的。也指不盲目接受，而是依据理由进行检验的态度。",
+      "definition_tc": "批判的；指出或審視問題的。也指不盲目接受，而是依據理由進行檢驗的態度。",
+      "pitch": "",
+      "sentence": "記事の内容を批判的に読み、根拠を確かめた。",
+      "sentence_furigana": "記事[きじ]の 内容[ないよう]を 批判的[ひはんてき]に 読[よ]み、 根拠[こんきょ]を 確[たし]かめた。",
+      "sentence_sc": "我以审慎分析的态度阅读报道，核实了其依据。",
+      "sentence_tc": "我以審慎分析的態度閱讀報導，核實了其依據。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-e2fca66b65e93456d866c2e4"
+      ]
+    },
+    {
+      "lemma": "技術的",
+      "reading": "ギジュツテキ",
+      "headword": "技術的",
+      "reading_hiragana": "ぎじゅつてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "技术上的；与专门技能、方法或操作有关的。",
+      "definition_tc": "技術上的；與專門技能、方法或操作有關的。",
+      "pitch": "",
+      "sentence": "技術的な問題を解決するため、専門家に相談した。",
+      "sentence_furigana": "技術的[ぎじゅつてき]な 問題[もんだい]を 解決[かいけつ]するため、 専門家[せんもんか]に 相談[そうだん]した。",
+      "sentence_sc": "为了解决技术问题，咨询了专家。",
+      "sentence_tc": "為了解決技術問題，諮詢了專家。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-3a0b86ea3f335e4bb2ae8682"
+      ]
+    },
+    {
+      "lemma": "担当者",
+      "reading": "タントウシャ",
+      "headword": "担当者",
+      "reading_hiragana": "たんとうしゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "负责人；具体负责某项工作或事务的人。",
+      "definition_tc": "負責人；具體負責某項工作或事務的人。",
+      "pitch": "",
+      "sentence": "手続きについて不明な点は、担当者に確認してください。",
+      "sentence_furigana": "手続[てつづ]きについて 不明[ふめい]な 点[てん]は、 担当者[たんとうしゃ]に 確認[かくにん]してください。",
+      "sentence_sc": "有关手续不清楚的地方，请向负责人确认。",
+      "sentence_tc": "有關手續不清楚的地方，請向負責人確認。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-f25467645879f1bb38ed51f7"
+      ]
+    },
+    {
+      "lemma": "捉える",
+      "reading": "トラエル",
+      "headword": "捉える",
+      "reading_hiragana": "とらえる",
+      "part_of_speech": "他動詞・一段",
+      "definition_sc": "捕捉、把握；理解或看待事物。",
+      "definition_tc": "捕捉、把握；理解或看待事物。",
+      "pitch": "",
+      "sentence": "調査を通して、利用者のニーズを捉える。",
+      "sentence_furigana": "調査[ちょうさ]を 通[とお]して、 利用者[りようしゃ]のニーズを 捉[とら]える。",
+      "sentence_sc": "通过调查把握使用者的需求。",
+      "sentence_tc": "透過調查掌握使用者的需求。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-70b5ee30e3b875c13b99474c"
+      ]
+    },
+    {
+      "lemma": "探し",
+      "reading": "サガシ",
+      "headword": "探し",
+      "reading_hiragana": "さがし",
+      "part_of_speech": "名詞",
+      "definition_sc": "寻找。「資料探し・仕事探し」等形式表示寻找某物的活动。",
+      "definition_tc": "尋找。「資料探し・仕事探し」等形式表示尋找某物的活動。",
+      "pitch": "",
+      "sentence": "レポートを書く前に、図書館で資料探しをした。",
+      "sentence_furigana": "レポートを 書[か]く 前[まえ]に、 図書館[としょかん]で 資料探[しりょうさが]しをした。",
+      "sentence_sc": "写报告之前，我在图书馆查找了资料。",
+      "sentence_tc": "寫報告之前，我在圖書館查找了資料。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-a1661077db72fd6c8a1f40e2"
+      ]
+    },
+    {
+      "lemma": "探し方",
+      "reading": "サガシカタ",
+      "headword": "探し方",
+      "reading_hiragana": "さがしかた",
+      "part_of_speech": "名詞",
+      "definition_sc": "寻找的方法；查找的方式。",
+      "definition_tc": "尋找的方法；查找的方式。",
+      "pitch": "",
+      "sentence": "図書館で、論文の探し方を教わった。",
+      "sentence_furigana": "図書館[としょかん]で、 論文[ろんぶん]の 探[さが]し 方[かた]を 教[おそ]わった。",
+      "sentence_sc": "在图书馆学到了查找论文的方法。",
+      "sentence_tc": "在圖書館學到了查找論文的方法。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-141fda668a309b4e0f5d65b7"
+      ]
+    },
+    {
+      "lemma": "教職員",
+      "reading": "キョウショクイン",
+      "headword": "教職員",
+      "reading_hiragana": "きょうしょくいん",
+      "part_of_speech": "名詞",
+      "definition_sc": "教职员工；学校中的教师和其他工作人员。",
+      "definition_tc": "教職員；學校中的教師和其他工作人員。",
+      "pitch": "",
+      "sentence": "学生と教職員が協力して、大学祭を準備した。",
+      "sentence_furigana": "学生[がくせい]と 教職員[きょうしょくいん]が 協力[きょうりょく]して、 大学祭[だいがくさい]を 準備[じゅんび]した。",
+      "sentence_sc": "学生和教职员工合作筹备了大学庆典。",
+      "sentence_tc": "學生和教職員合作籌備了大學慶典。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-d1bdd8432b16738ba0f8ab6c"
+      ]
+    },
+    {
+      "lemma": "教育学",
+      "reading": "キョウイクガク",
+      "headword": "教育学",
+      "reading_hiragana": "きょういくがく",
+      "part_of_speech": "名詞",
+      "definition_sc": "教育学；研究教育现象、目的和方法的学科。",
+      "definition_tc": "教育學；研究教育現象、目的和方法的學科。",
+      "pitch": "",
+      "sentence": "教育学を学び、子どもの学び方を研究したい。",
+      "sentence_furigana": "教育学[きょういくがく]を 学[まな]び、 子[こ]どもの 学[まな]び 方[かた]を 研究[けんきゅう]したい。",
+      "sentence_sc": "我想学习教育学，研究儿童的学习方式。",
+      "sentence_tc": "我想學習教育學，研究兒童的學習方式。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-fd3f574db7b47e9d350cda76"
+      ]
+    },
+    {
+      "lemma": "数多く",
+      "reading": "カズオオク",
+      "headword": "数多く",
+      "reading_hiragana": "かずおおく",
+      "part_of_speech": "副詞",
+      "definition_sc": "很多；大量地。",
+      "definition_tc": "很多；大量地。",
+      "pitch": "",
+      "sentence": "この町には、古い建物が数多く残っている。",
+      "sentence_furigana": "この 町[まち]には、 古[ふる]い 建物[たてもの]が 数多[かずおお]く 残[のこ]っている。",
+      "sentence_sc": "这座城市保留着许多老建筑。",
+      "sentence_tc": "這座城市保留著許多老建築。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-6195ba6b688e2f431d729802"
+      ]
+    },
+    {
+      "lemma": "日常的",
+      "reading": "ニチジョウテキ",
+      "headword": "日常的",
+      "reading_hiragana": "にちじょうてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "日常的；平时经常发生或进行的。",
+      "definition_tc": "日常的；平時經常發生或進行的。",
+      "pitch": "",
+      "sentence": "この表現は、日常的な会話でよく使われる。",
+      "sentence_furigana": "この 表現[ひょうげん]は、 日常的[にちじょうてき]な 会話[かいわ]で よく 使[つか]われる。",
+      "sentence_sc": "这个表达经常用于日常会话。",
+      "sentence_tc": "這個表達經常用於日常會話。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-960b582dece627e6d6e44876"
+      ]
+    },
+    {
+      "lemma": "明るさ",
+      "reading": "アカルサ",
+      "headword": "明るさ",
+      "reading_hiragana": "あかるさ",
+      "part_of_speech": "名詞",
+      "definition_sc": "明亮程度；亮度。也可表示性格、气氛的开朗程度。",
+      "definition_tc": "明亮程度；亮度。也可表示性格、氣氛的開朗程度。",
+      "pitch": "",
+      "sentence": "部屋の明るさに合わせて、画面を調整した。",
+      "sentence_furigana": "部屋[へや]の 明[あか]るさに 合[あ]わせて、 画面[がめん]を 調整[ちょうせい]した。",
+      "sentence_sc": "根据房间的明亮程度调整了屏幕。",
+      "sentence_tc": "根據房間的明亮程度調整了螢幕。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-f388cb8217c1903308576035"
+      ]
+    },
+    {
+      "lemma": "書き写す",
+      "reading": "カキウツス",
+      "headword": "書き写す",
+      "reading_hiragana": "かきうつす",
+      "part_of_speech": "動詞（五段）",
+      "definition_sc": "抄写；照着原来的文字写下来。",
+      "definition_tc": "抄寫；照著原來的文字寫下來。",
+      "pitch": "",
+      "sentence": "重要な用語をノートに書き写す。",
+      "sentence_furigana": "重要[じゅうよう]な 用語[ようご]を ノートに 書[か]き 写[うつ]す。",
+      "sentence_sc": "把重要的术语抄写到笔记本上。",
+      "sentence_tc": "把重要的術語抄寫到筆記本上。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-ed27e5e516588ff431fc32db"
+      ]
+    },
+    {
+      "lemma": "書き出す",
+      "reading": "カキダス",
+      "headword": "書き出す",
+      "reading_hiragana": "かきだす",
+      "part_of_speech": "動詞",
+      "definition_sc": "写出来、列出；开始写。",
+      "definition_tc": "寫出來、列出；開始寫。",
+      "pitch": "",
+      "sentence": "調査を始める前に、疑問を書き出した。",
+      "sentence_furigana": "調査[ちょうさ]を 始[はじ]める 前[まえ]に、 疑問[ぎもん]を 書[か]き 出[だ]した。",
+      "sentence_sc": "开始调查前，把疑问逐一写了出来。",
+      "sentence_tc": "開始調查前，把疑問逐一寫了出來。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-62e3d31df036e8ae9006215e"
+      ]
+    },
+    {
+      "lemma": "最終的",
+      "reading": "サイシュウテキ",
+      "headword": "最終的",
+      "reading_hiragana": "さいしゅうてき",
+      "part_of_speech": "形状詞",
+      "definition_sc": "最终的；最后得出的或决定的。",
+      "definition_tc": "最終的；最後得出的或決定的。",
+      "pitch": "",
+      "sentence": "話し合いの後、最終的な計画を決めた。",
+      "sentence_furigana": "話[はな]し 合[あ]いの 後[あと]、 最終的[さいしゅうてき]な 計画[けいかく]を 決[き]めた。",
+      "sentence_sc": "讨论之后确定了最终计划。",
+      "sentence_tc": "討論之後確定了最終計畫。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-8a55e777dded486b88e32d60"
+      ]
+    },
+    {
+      "lemma": "本学",
+      "reading": "ホンガク",
+      "headword": "本学",
+      "reading_hiragana": "ほんがく",
+      "part_of_speech": "名詞",
+      "definition_sc": "本校；本大学。大学在公告等场合对自身的称呼。",
+      "definition_tc": "本校；本大學。大學在公告等場合對自身的稱呼。",
+      "pitch": "",
+      "sentence": "本学の学生は、この施設を無料で利用できます。",
+      "sentence_furigana": "本学[ほんがく]の 学生[がくせい]は、この 施設[しせつ]を 無料[むりょう]で 利用[りよう]できます。",
+      "sentence_sc": "本校学生可以免费使用这项设施。",
+      "sentence_tc": "本校學生可以免費使用這項設施。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-f5573b28a5f54684b0c7d219"
+      ]
+    },
+    {
+      "lemma": "本質的",
+      "reading": "ホンシツテキ",
+      "headword": "本質的",
+      "reading_hiragana": "ほんしつてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "本质的；与事物根本性质有关的。",
+      "definition_tc": "本質的；與事物根本性質有關的。",
+      "pitch": "",
+      "sentence": "細かい点より、まず本質的な問題を考えたい。",
+      "sentence_furigana": "細[こま]かい 点[てん]より、まず 本質的[ほんしつてき]な 問題[もんだい]を 考[かんが]えたい。",
+      "sentence_sc": "比起细节，我想先思考根本问题。",
+      "sentence_tc": "比起細節，我想先思考根本問題。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-3b2c60a4d99b2a00130cc4b6"
+      ]
+    },
+    {
+      "lemma": "来場者",
+      "reading": "ライジョウシャ",
+      "headword": "来場者",
+      "reading_hiragana": "らいじょうしゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "到场者；来到会场或设施参观、参加活动的人。",
+      "definition_tc": "到場者；來到會場或設施參觀、參加活動的人。",
+      "pitch": "",
+      "sentence": "来場者に、展示についてのアンケートを配った。",
+      "sentence_furigana": "来場者[らいじょうしゃ]に、 展示[てんじ]についての アンケートを 配[くば]った。",
+      "sentence_sc": "向到场者发放了有关展览的问卷。",
+      "sentence_tc": "向到場者發放了有關展覽的問卷。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-572bb1a1628887715eaf3b71"
+      ]
+    },
+    {
+      "lemma": "林",
+      "reading": "ハヤシ",
+      "headword": "林",
+      "reading_hiragana": "はやし",
+      "part_of_speech": "名詞",
+      "definition_sc": "树林；树木成片生长的地方。",
+      "definition_tc": "樹林；樹木成片生長的地方。",
+      "pitch": "",
+      "sentence": "大学の近くの林で、鳥の種類を調べた。",
+      "sentence_furigana": "大学[だいがく]の 近[ちか]くの 林[はやし]で、 鳥[とり]の 種類[しゅるい]を 調[しら]べた。",
+      "sentence_sc": "在大学附近的树林里调查了鸟类。",
+      "sentence_tc": "在大學附近的樹林裡調查了鳥類。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-bf99d61e6e0a883a4eeb5a79"
+      ]
+    },
+    {
+      "lemma": "栄養分",
+      "reading": "エイヨウブン",
+      "headword": "栄養分",
+      "reading_hiragana": "えいようぶん",
+      "part_of_speech": "名詞",
+      "definition_sc": "营养成分；生物生存和生长所需要的物质成分。",
+      "definition_tc": "營養成分；生物生存和生長所需要的物質成分。",
+      "pitch": "",
+      "sentence": "土に含まれる栄養分を調べた。",
+      "sentence_furigana": "土[つち]に 含[ふく]まれる 栄養分[えいようぶん]を 調[しら]べた。",
+      "sentence_sc": "调查了土壤中含有的营养成分。",
+      "sentence_tc": "調查了土壤中含有的營養成分。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-aac9844f2fd5411a69c32f6a"
+      ]
+    },
+    {
+      "lemma": "構う",
+      "reading": "カマウ",
+      "headword": "構う",
+      "reading_hiragana": "かまう",
+      "part_of_speech": "自動詞・他動詞・五段",
+      "definition_sc": "介意、在意；理会、照顾。「〜ても構わない」表示做某事也没关系。",
+      "definition_tc": "介意、在意；理會、照顧。「〜ても構わない」表示做某事也沒關係。",
+      "pitch": "",
+      "sentence": "この資料は、必要な部分だけコピーしても構わない。",
+      "sentence_furigana": "この 資料[しりょう]は、 必要[ひつよう]な 部分[ぶぶん]だけコピーしても 構[かま]わない。",
+      "sentence_sc": "这份资料只复印需要的部分也可以。",
+      "sentence_tc": "這份資料只影印需要的部分也可以。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-9bca1e8176aed3ad12316d2f"
+      ]
+    },
+    {
+      "lemma": "横軸",
+      "reading": "ヨコジク",
+      "headword": "横軸",
+      "reading_hiragana": "よこじく",
+      "part_of_speech": "名詞",
+      "definition_sc": "横轴；图表或坐标中水平方向的轴。",
+      "definition_tc": "橫軸；圖表或座標中水平方向的軸。",
+      "pitch": "",
+      "sentence": "このグラフの横軸は時間を表している。",
+      "sentence_furigana": "この グラフの 横軸[よこじく]は 時間[じかん]を 表[あらわ]している。",
+      "sentence_sc": "这张图的横轴表示时间。",
+      "sentence_tc": "這張圖的橫軸表示時間。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-738395abd817a59a8257cb48"
+      ]
+    },
+    {
+      "lemma": "歴史的",
+      "reading": "レキシテキ",
+      "headword": "歴史的",
+      "reading_hiragana": "れきしてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "历史的；与历史有关的。也指具有重大历史意义的。",
+      "definition_tc": "歷史的；與歷史有關的。也指具有重大歷史意義的。",
+      "pitch": "",
+      "sentence": "この地域には、歴史的な建物が多く残っている。",
+      "sentence_furigana": "この 地域[ちいき]には、 歴史的[れきしてき]な 建物[たてもの]が 多[おお]く 残[のこ]っている。",
+      "sentence_sc": "这个地区保留着许多历史建筑。",
+      "sentence_tc": "這個地區保留著許多歷史建築。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-06b2b99a40bc3771ed423e50"
+      ]
+    },
+    {
+      "lemma": "比率",
+      "reading": "ヒリツ",
+      "headword": "比率",
+      "reading_hiragana": "ひりつ",
+      "part_of_speech": "名詞",
+      "definition_sc": "比率；两个数量相比较所得的比例。",
+      "definition_tc": "比率；兩個數量相比較所得的比例。",
+      "pitch": "",
+      "sentence": "全体に占める留学生の比率を計算した。",
+      "sentence_furigana": "全体[ぜんたい]に 占[し]める 留学生[りゅうがくせい]の 比率[ひりつ]を 計算[けいさん]した。",
+      "sentence_sc": "计算了留学生占全体学生的比例。",
+      "sentence_tc": "計算了留學生占全體學生的比例。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-d675067d9a615bcfce4e1828"
+      ]
+    },
+    {
+      "lemma": "水遣り",
+      "reading": "ミズヤリ",
+      "headword": "水やり",
+      "reading_hiragana": "みずやり",
+      "part_of_speech": "名詞",
+      "definition_sc": "给植物浇水。",
+      "definition_tc": "給植物澆水。",
+      "pitch": "",
+      "sentence": "旅行中の水やりを友人に頼んだ。",
+      "sentence_furigana": "旅行中[りょこうちゅう]の 水[みず]やりを 友人[ゆうじん]に 頼[たの]んだ。",
+      "sentence_sc": "我拜托朋友在旅行期间帮忙给植物浇水。",
+      "sentence_tc": "我拜託朋友在旅行期間幫忙給植物澆水。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-9d07449f7c2c33cc8e942be4"
+      ]
+    },
+    {
+      "lemma": "法",
+      "reading": "ホウ",
+      "headword": "法",
+      "reading_hiragana": "ほう",
+      "part_of_speech": "名詞",
+      "definition_sc": "法律、规则；方法、做法。",
+      "definition_tc": "法律、規則；方法、做法。",
+      "pitch": "",
+      "sentence": "社会の変化に合わせて、法を見直す必要がある。",
+      "sentence_furigana": "社会[しゃかい]の 変化[へんか]に 合[あ]わせて、 法[ほう]を 見直[みなお]す 必要[ひつよう]がある。",
+      "sentence_sc": "需要根据社会的变化重新审视法律。",
+      "sentence_tc": "需要根據社會的變化重新審視法律。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-1b4dbf9ad34edcdda776373e"
+      ]
+    },
+    {
+      "lemma": "洪水",
+      "reading": "コウズイ",
+      "headword": "洪水",
+      "reading_hiragana": "こうずい",
+      "part_of_speech": "名詞",
+      "definition_sc": "洪水；河水等大量溢出、淹没土地的灾害。",
+      "definition_tc": "洪水；河水等大量溢出、淹沒土地的災害。",
+      "pitch": "",
+      "sentence": "大雨の後、洪水に備えて川の水位を調べた。",
+      "sentence_furigana": "大雨[おおあめ]の 後[あと]、 洪水[こうずい]に 備[そな]えて 川[かわ]の 水位[すいい]を 調[しら]べた。",
+      "sentence_sc": "大雨后为防备洪水，检查了河流水位。",
+      "sentence_tc": "大雨後為防備洪水，檢查了河流水位。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-9d29a52d521d24f9c5efb106"
+      ]
+    },
+    {
+      "lemma": "海藻",
+      "reading": "カイソウ",
+      "headword": "海藻",
+      "reading_hiragana": "かいそう",
+      "part_of_speech": "名詞",
+      "definition_sc": "海藻；生长在海中的藻类。",
+      "definition_tc": "海藻；生長在海中的藻類。",
+      "pitch": "",
+      "sentence": "海藻の種類と生える場所を調べた。",
+      "sentence_furigana": "海藻[かいそう]の 種類[しゅるい]と 生[は]える 場所[ばしょ]を 調[しら]べた。",
+      "sentence_sc": "调查了海藻的种类和生长地点。",
+      "sentence_tc": "調查了海藻的種類和生長地點。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-01f097dc27687bbaadbfe8d0"
+      ]
+    },
+    {
+      "lemma": "淡水",
+      "reading": "タンスイ",
+      "headword": "淡水",
+      "reading_hiragana": "たんすい",
+      "part_of_speech": "名詞",
+      "definition_sc": "淡水；含盐量很低的水，如河水、湖水。",
+      "definition_tc": "淡水；含鹽量很低的水，如河水、湖水。",
+      "pitch": "",
+      "sentence": "この魚は淡水にすんでいる。",
+      "sentence_furigana": "この 魚[さかな]は 淡水[たんすい]にすんでいる。",
+      "sentence_sc": "这种鱼生活在淡水中。",
+      "sentence_tc": "這種魚生活在淡水中。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-a848e359a378a89265744051"
+      ]
+    },
+    {
+      "lemma": "演習",
+      "reading": "エンシュウ",
+      "headword": "演習",
+      "reading_hiragana": "えんしゅう",
+      "part_of_speech": "名詞・他動詞（する）",
+      "definition_sc": "演习；通过实际练习加深理解、训练应用能力，也指相应课程。",
+      "definition_tc": "演習；透過實際練習加深理解、訓練應用能力，也指相應課程。",
+      "pitch": "",
+      "sentence": "統計の演習で、集めたデータを分析した。",
+      "sentence_furigana": "統計[とうけい]の 演習[えんしゅう]で、 集[あつ]めた データを 分析[ぶんせき]した。",
+      "sentence_sc": "在统计学练习课上分析了收集的数据。",
+      "sentence_tc": "在統計學練習課上分析了收集的資料。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-80f0c9745f87e632512acff5"
+      ]
+    },
+    {
+      "lemma": "潮",
+      "reading": "シオ",
+      "headword": "潮",
+      "reading_hiragana": "しお",
+      "part_of_speech": "名詞",
+      "definition_sc": "潮水；海水的涨落或流动。",
+      "definition_tc": "潮水；海水的漲落或流動。",
+      "pitch": "",
+      "sentence": "潮が引くと、岩の間に小さな生き物が見える。",
+      "sentence_furigana": "潮[しお]が 引[ひ]くと、 岩[いわ]の 間[あいだ]に 小[ちい]さな 生[い]き 物[もの]が 見[み]える。",
+      "sentence_sc": "退潮后，可以看见岩石间的小生物。",
+      "sentence_tc": "退潮後，可以看見岩石間的小生物。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-c2bcdb65ac7667a592dd1e89"
+      ]
+    },
+    {
+      "lemma": "点線",
+      "reading": "テンセン",
+      "headword": "点線",
+      "reading_hiragana": "てんせん",
+      "part_of_speech": "名詞",
+      "definition_sc": "虚线；由点或短线段组成的线。",
+      "definition_tc": "虛線；由點或短線段組成的線。",
+      "pitch": "",
+      "sentence": "地図の点線は、歩いて通れる道を示している。",
+      "sentence_furigana": "地図[ちず]の 点線[てんせん]は、 歩[ある]いて 通[とお]れる 道[みち]を 示[しめ]している。",
+      "sentence_sc": "地图上的虚线表示可以步行通过的道路。",
+      "sentence_tc": "地圖上的虛線表示可以步行通過的道路。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-cba0265c40bfffc0a7c751f2"
+      ]
+    },
+    {
+      "lemma": "物理的",
+      "reading": "ブツリテキ",
+      "headword": "物理的",
+      "reading_hiragana": "ぶつりてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "物理的；与物质、空间等客观条件有关的。",
+      "definition_tc": "物理的；與物質、空間等客觀條件有關的。",
+      "pitch": "",
+      "sentence": "この大きな机を狭い入口から運び入れるのは物理的に難しい。",
+      "sentence_furigana": "この 大[おお]きな 机[つくえ]を 狭[せま]い 入口[いりぐち]から 運[はこ]び 入[い]れるのは 物理的[ぶつりてき]に 難[むずか]しい。",
+      "sentence_sc": "从狭窄的入口搬进这张大桌子，在客观条件上很困难。",
+      "sentence_tc": "從狹窄的入口搬進這張大桌子，在客觀條件上很困難。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-49b718439a74b9d99dfc482c"
+      ]
+    },
+    {
+      "lemma": "猪",
+      "reading": "イノシシ",
+      "headword": "イノシシ",
+      "reading_hiragana": "いのしし",
+      "part_of_speech": "名詞",
+      "definition_sc": "野猪。",
+      "definition_tc": "野豬。",
+      "pitch": "",
+      "sentence": "畑にイノシシが入らないよう、柵を設置した。",
+      "sentence_furigana": "畑[はたけ]に イノシシが 入[はい]らないよう、 柵[さく]を 設置[せっち]した。",
+      "sentence_sc": "为了防止野猪进入田地，设置了围栏。",
+      "sentence_tc": "為了防止野豬進入田地，設置了圍欄。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-30ed2f736285b473a6438dab"
+      ],
+      "sentence_tts": "畑にイノシシが入らないよう、さくを設置した。",
+      "sentence_tts_note": "柵[さく]をシガラミと読むため、当該一字だけを仮名化。"
+    },
+    {
+      "lemma": "現実的",
+      "reading": "ゲンジツテキ",
+      "headword": "現実的",
+      "reading_hiragana": "げんじつてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "现实的；符合实际情况、具有可行性的。",
+      "definition_tc": "現實的；符合實際情況、具有可行性的。",
+      "pitch": "",
+      "sentence": "予算に合う、現実的な計画を立てよう。",
+      "sentence_furigana": "予算[よさん]に 合[あ]う、 現実的[げんじつてき]な 計画[けいかく]を 立[た]てよう。",
+      "sentence_sc": "制订一个符合预算的可行计划吧。",
+      "sentence_tc": "制訂一個符合預算的可行計畫吧。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-2db48776c4b4fd276fce8f9d"
+      ]
+    },
+    {
+      "lemma": "生まれ付く",
+      "reading": "ウマレツク",
+      "headword": "生まれつき",
+      "reading_hiragana": "うまれつき",
+      "part_of_speech": "副詞・名詞",
+      "definition_sc": "天生；与生俱来。",
+      "definition_tc": "天生；與生俱來。",
+      "pitch": "",
+      "sentence": "彼女は生まれつき髪の色が明るい。",
+      "sentence_furigana": "彼女[かのじょ]は 生[う]まれつき 髪[かみ]の 色[いろ]が 明[あか]るい。",
+      "sentence_sc": "她的发色天生较浅。",
+      "sentence_tc": "她的髮色天生較淺。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。候选统计沿用词典归一化键「生まれ付く」，卡面按实际语境显示「生まれつき」。",
+      "candidate_ids": [
+        "EJU-C-bc56420ed95bb7540efd8673"
+      ]
+    },
+    {
+      "lemma": "生息地",
+      "reading": "セイソクチ",
+      "headword": "生息地",
+      "reading_hiragana": "せいそくち",
+      "part_of_speech": "名詞",
+      "definition_sc": "栖息地；野生动物生活的地方。",
+      "definition_tc": "棲息地；野生動物生活的地方。",
+      "pitch": "",
+      "sentence": "鳥の生息地を守るため、湿地の環境を調査した。",
+      "sentence_furigana": "鳥[とり]の 生息地[せいそくち]を 守[まも]るため、 湿地[しっち]の 環境[かんきょう]を 調査[ちょうさ]した。",
+      "sentence_sc": "为了保护鸟类的栖息地，我们调查了湿地环境。",
+      "sentence_tc": "為了保護鳥類的棲息地，我們調查了濕地環境。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-39f4dc377fc223a8b634a987"
+      ]
+    },
+    {
+      "lemma": "生態系",
+      "reading": "セイタイケイ",
+      "headword": "生態系",
+      "reading_hiragana": "せいたいけい",
+      "part_of_speech": "名詞",
+      "definition_sc": "生态系统；生物及其生活环境相互联系形成的整体。",
+      "definition_tc": "生態系統；生物及其生活環境相互聯繫形成的整體。",
+      "pitch": "",
+      "sentence": "川の生態系を守る方法について話し合った。",
+      "sentence_furigana": "川[かわ]の 生態系[せいたいけい]を 守[まも]る 方法[ほうほう]について 話[はな]し 合[あ]った。",
+      "sentence_sc": "讨论了保护河流生态系统的方法。",
+      "sentence_tc": "討論了保護河流生態系統的方法。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-40698917bf93903603ffaa5d"
+      ]
+    },
+    {
+      "lemma": "生物学",
+      "reading": "セイブツガク",
+      "headword": "生物学",
+      "reading_hiragana": "せいぶつがく",
+      "part_of_speech": "名詞",
+      "definition_sc": "研究生命现象、生物及其相互关系的学科。",
+      "definition_tc": "研究生命現象、生物及其相互關係的學科。",
+      "pitch": "",
+      "sentence": "生物学の実験で、植物の成長を観察した。",
+      "sentence_furigana": "生物学[せいぶつがく]の 実験[じっけん]で、 植物[しょくぶつ]の 成長[せいちょう]を 観察[かんさつ]した。",
+      "sentence_sc": "在生物学实验中观察了植物的生长。",
+      "sentence_tc": "在生物學實驗中觀察了植物的生長。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-4bddecb70ad5286b48b4ac95"
+      ]
+    },
+    {
+      "lemma": "生産性",
+      "reading": "セイサンセイ",
+      "headword": "生産性",
+      "reading_hiragana": "せいさんせい",
+      "part_of_speech": "名詞",
+      "definition_sc": "生产率；相对于投入的劳动、资源等所获得的产出。",
+      "definition_tc": "生產率；相對於投入的勞動、資源等所獲得的產出。",
+      "pitch": "",
+      "sentence": "作業の手順を見直し、生産性を高めた。",
+      "sentence_furigana": "作業[さぎょう]の 手順[てじゅん]を 見直[みなお]し、 生産性[せいさんせい]を 高[たか]めた。",
+      "sentence_sc": "重新调整了工作步骤，提高了生产率。",
+      "sentence_tc": "重新調整了工作步驟，提高了生產率。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-17f4800f401e395154d99e96"
+      ]
+    },
+    {
+      "lemma": "生産量",
+      "reading": "セイサンリョウ",
+      "headword": "生産量",
+      "reading_hiragana": "せいさんりょう",
+      "part_of_speech": "名詞",
+      "definition_sc": "生产量；在一定时期内生产出的产品数量。",
+      "definition_tc": "生產量；在一定時期內生產出的產品數量。",
+      "pitch": "",
+      "sentence": "この工場は、設備を更新して生産量を増やした。",
+      "sentence_furigana": "この 工場[こうじょう]は、 設備[せつび]を 更新[こうしん]して 生産量[せいさんりょう]を 増[ふ]やした。",
+      "sentence_sc": "这家工厂更新了设备，提高了产量。",
+      "sentence_tc": "這家工廠更新了設備，提高了產量。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-9b23091e2aea73a2f3b8e245"
+      ]
+    },
+    {
+      "lemma": "生長",
+      "reading": "セイチョウ",
+      "headword": "生長",
+      "reading_hiragana": "せいちょう",
+      "part_of_speech": "名詞・自動詞（する）",
+      "definition_sc": "生长；生物体长大、发育，常用于植物。",
+      "definition_tc": "生長；生物體長大、發育，常用於植物。",
+      "pitch": "",
+      "sentence": "温度を変えて、植物の生長を比較した。",
+      "sentence_furigana": "温度[おんど]を 変[か]えて、 植物[しょくぶつ]の 生長[せいちょう]を 比較[ひかく]した。",
+      "sentence_sc": "改变温度后，比较了植物的生长情况。",
+      "sentence_tc": "改變溫度後，比較了植物的生長情況。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-492ba081d02d5ee247bb9a64"
+      ]
+    },
+    {
+      "lemma": "異文化",
+      "reading": "イブンカ",
+      "headword": "異文化",
+      "reading_hiragana": "いぶんか",
+      "part_of_speech": "名詞",
+      "definition_sc": "不同文化；与自己熟悉的文化不同的文化。",
+      "definition_tc": "不同文化；與自己熟悉的文化不同的文化。",
+      "pitch": "",
+      "sentence": "異文化を理解するには、相手の話をよく聞くことが大切だ。",
+      "sentence_furigana": "異文化[いぶんか]を 理解[りかい]するには、 相手[あいて]の 話[はなし]を よく 聞[き]くことが 大切[たいせつ]だ。",
+      "sentence_sc": "要理解不同文化，认真倾听对方很重要。",
+      "sentence_tc": "要理解不同文化，認真傾聽對方很重要。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-358152bd99ae78855f6dd138"
+      ]
+    },
+    {
+      "lemma": "発する",
+      "reading": "ハッスル",
+      "headword": "発する",
+      "reading_hiragana": "はっする",
+      "part_of_speech": "動詞",
+      "definition_sc": "发出声音、光、气味等；发表话语；开始、产生。",
+      "definition_tc": "發出聲音、光、氣味等；發表話語；開始、產生。",
+      "pitch": "",
+      "sentence": "装置は、異常があると警告の音を発する。",
+      "sentence_furigana": "装置[そうち]は、 異常[いじょう]があると 警告[けいこく]の 音[おと]を 発[はっ]する。",
+      "sentence_sc": "设备出现异常时会发出警报声。",
+      "sentence_tc": "設備出現異常時會發出警報聲。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-a3b9c44b79e6915fcf8f0d41"
+      ]
+    },
+    {
+      "lemma": "眠れる",
+      "reading": "ネムレル",
+      "headword": "眠れる",
+      "reading_hiragana": "ねむれる",
+      "part_of_speech": "動詞（眠るの可能形）",
+      "definition_sc": "能睡着；能够入睡。是「眠る」的可能形式。",
+      "definition_tc": "能睡著；能夠入睡。是「眠る」的可能形式。",
+      "pitch": "",
+      "sentence": "静かな部屋に移ったら、よく眠れるようになった。",
+      "sentence_furigana": "静[しず]かな 部屋[へや]に 移[うつ]ったら、 よく 眠[ねむ]れるようになった。",
+      "sentence_sc": "搬到安静的房间后，就能睡好了。",
+      "sentence_tc": "搬到安靜的房間後，就能睡好了。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-54ce313ce8db16b7e3679987"
+      ]
+    },
+    {
+      "lemma": "短時間",
+      "reading": "タンジカン",
+      "headword": "短時間",
+      "reading_hiragana": "たんじかん",
+      "part_of_speech": "名詞",
+      "definition_sc": "短时间；持续时间很短。",
+      "definition_tc": "短時間；持續時間很短。",
+      "pitch": "",
+      "sentence": "短時間で内容が伝わるように、発表を工夫した。",
+      "sentence_furigana": "短時間[たんじかん]で 内容[ないよう]が 伝[つた]わるように、 発表[はっぴょう]を 工夫[くふう]した。",
+      "sentence_sc": "为了在短时间内讲清内容，对报告作了调整。",
+      "sentence_tc": "為了在短時間內講清內容，對報告作了調整。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-9609030b21079e28d861f622"
+      ]
+    },
+    {
+      "lemma": "短期的",
+      "reading": "タンキテキ",
+      "headword": "短期的",
+      "reading_hiragana": "たんきてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "短期的；只涉及较短时间的。",
+      "definition_tc": "短期的；只涉及較短時間的。",
+      "pitch": "",
+      "sentence": "短期的な利益だけで、計画を判断しない。",
+      "sentence_furigana": "短期的[たんきてき]な 利益[りえき]だけで、 計画[けいかく]を 判断[はんだん]しない。",
+      "sentence_sc": "不只根据短期利益来判断计划。",
+      "sentence_tc": "不只根據短期利益來判斷計畫。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-86d3d01e0f5d6b12d5dd89d1"
+      ]
+    },
+    {
+      "lemma": "社会的",
+      "reading": "シャカイテキ",
+      "headword": "社会的",
+      "reading_hiragana": "しゃかいてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "社会的；与社会生活、关系或影响有关的。",
+      "definition_tc": "社會的；與社會生活、關係或影響有關的。",
+      "pitch": "",
+      "sentence": "公共交通の整備には大きな社会的意義がある。",
+      "sentence_furigana": "公共交通[こうきょうこうつう]の 整備[せいび]には 大[おお]きな 社会的[しゃかいてき] 意義[いぎ]がある。",
+      "sentence_sc": "完善公共交通具有重要的社会意义。",
+      "sentence_tc": "完善公共交通具有重要的社會意義。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-b73f3f35c0833e7c60269eb1"
+      ]
+    },
+    {
+      "lemma": "私自身",
+      "reading": "ワタシジシン",
+      "headword": "私自身",
+      "reading_hiragana": "わたしじしん",
+      "part_of_speech": "名詞",
+      "definition_sc": "我自己；我本人。用来强调第一人称。",
+      "definition_tc": "我自己；我本人。用來強調第一人稱。",
+      "pitch": "",
+      "sentence": "その問題について、私自身も考えを変えた。",
+      "sentence_furigana": "その 問題[もんだい]について、 私自身[わたしじしん]も 考[かんが]えを 変[か]えた。",
+      "sentence_sc": "对于那个问题，我本人也改变了看法。",
+      "sentence_tc": "對於那個問題，我本人也改變了看法。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-b4bd98b8588b97c5d244d489"
+      ]
+    },
+    {
+      "lemma": "科学的",
+      "reading": "カガクテキ",
+      "headword": "科学的",
+      "reading_hiragana": "かがくてき",
+      "part_of_speech": "形状詞",
+      "definition_sc": "科学的；基于观察、实验或合理证据的。",
+      "definition_tc": "科學的；基於觀察、實驗或合理證據的。",
+      "pitch": "",
+      "sentence": "説明をする前に、科学的な根拠を確認した。",
+      "sentence_furigana": "説明[せつめい]をする 前[まえ]に、 科学的[かがくてき]な 根拠[こんきょ]を 確認[かくにん]した。",
+      "sentence_sc": "作说明之前确认了科学依据。",
+      "sentence_tc": "作說明之前確認了科學依據。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-35740ff36ae47657ccd6ad0b"
+      ]
+    },
+    {
+      "lemma": "章",
+      "reading": "ショウ",
+      "headword": "章",
+      "reading_hiragana": "しょう",
+      "part_of_speech": "名詞",
+      "definition_sc": "章；书籍、论文等的较大篇章单位。",
+      "definition_tc": "章；書籍、論文等的較大篇章單位。",
+      "pitch": "",
+      "sentence": "この章では、調査の方法を説明している。",
+      "sentence_furigana": "この 章[しょう]では、 調査[ちょうさ]の 方法[ほうほう]を 説明[せつめい]している。",
+      "sentence_sc": "这一章说明了调查方法。",
+      "sentence_tc": "這一章說明了調查方法。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-5d2d27086c054ba9c67cd2fe"
+      ]
+    },
+    {
+      "lemma": "籠もる",
+      "reading": "コモル",
+      "headword": "こもる",
+      "reading_hiragana": "こもる",
+      "part_of_speech": "自動詞・五段",
+      "definition_sc": "待在里面不出去；声音或空气闷在内部；蕴含感情。可写作「籠もる」。",
+      "definition_tc": "待在裡面不出去；聲音或空氣悶在內部；蘊含感情。可寫作「籠もる」。",
+      "pitch": "",
+      "sentence": "友人から、心のこもった手紙が届いた。",
+      "sentence_furigana": "友人[ゆうじん]から、 心[こころ]のこもった 手紙[てがみ]が 届[とど]いた。",
+      "sentence_sc": "收到了朋友充满真情的来信。",
+      "sentence_tc": "收到了朋友充滿真情的來信。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-ceda2d4ee0d084e7ec19d5cc"
+      ]
+    },
+    {
+      "lemma": "糞",
+      "reading": "フン",
+      "headword": "糞",
+      "reading_hiragana": "ふん",
+      "part_of_speech": "名詞",
+      "definition_sc": "粪便；动物排出的消化残余物。",
+      "definition_tc": "糞便；動物排出的消化殘餘物。",
+      "pitch": "",
+      "sentence": "研究者は動物の糞を調べ、食べ物を推定した。",
+      "sentence_furigana": "研究者[けんきゅうしゃ]は 動物[どうぶつ]の 糞[ふん]を 調[しら]べ、 食[た]べ 物[もの]を 推定[すいてい]した。",
+      "sentence_sc": "研究人员分析了动物的粪便，推测它们的食物。",
+      "sentence_tc": "研究人員分析了動物的糞便，推測牠們的食物。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-7c22d0458094da8dcfd35cc8"
+      ],
+      "sentence_tts": "研究者は動物のふんを調べ、食べ物を推定した。",
+      "sentence_tts_note": "糞[ふん]をクソと読むため、当該一字だけを仮名化。"
+    },
+    {
+      "lemma": "系統",
+      "reading": "ケイトウ",
+      "headword": "系統",
+      "reading_hiragana": "けいとう",
+      "part_of_speech": "名詞",
+      "definition_sc": "系统、体系；在来源或发展上有共同联系的系列、谱系。",
+      "definition_tc": "系統、體系；在來源或發展上有共同聯繫的系列、譜系。",
+      "pitch": "",
+      "sentence": "研究では、この植物がどの系統に属するかを調べる。",
+      "sentence_furigana": "研究[けんきゅう]では、 この 植物[しょくぶつ]が どの 系統[けいとう]に 属[ぞく]するかを 調[しら]べる。",
+      "sentence_sc": "研究中要调查这种植物属于哪个谱系。",
+      "sentence_tc": "研究中要調查這種植物屬於哪個譜系。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-ba263b654f1f8693b5484000"
+      ]
+    },
+    {
+      "lemma": "経営学",
+      "reading": "ケイエイガク",
+      "headword": "経営学",
+      "reading_hiragana": "けいえいがく",
+      "part_of_speech": "名詞",
+      "definition_sc": "经营学；研究企业等组织的经营管理的学科。",
+      "definition_tc": "經營學；研究企業等組織的經營管理的學科。",
+      "pitch": "",
+      "sentence": "経営学の授業で、企業の販売戦略を比較した。",
+      "sentence_furigana": "経営学[けいえいがく]の 授業[じゅぎょう]で、 企業[きぎょう]の 販売戦略[はんばいせんりゃく]を 比較[ひかく]した。",
+      "sentence_sc": "在经营学课上比较了企业的销售策略。",
+      "sentence_tc": "在經營學課上比較了企業的銷售策略。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-ab21810c7678bb92be79432a"
+      ]
+    },
+    {
+      "lemma": "経営者",
+      "reading": "ケイエイシャ",
+      "headword": "経営者",
+      "reading_hiragana": "けいえいしゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "经营者；负责经营企业或店铺的人。",
+      "definition_tc": "經營者；負責經營企業或店鋪的人。",
+      "pitch": "",
+      "sentence": "店の経営者に、仕事で大切にしていることを聞いた。",
+      "sentence_furigana": "店[みせ]の 経営者[けいえいしゃ]に、 仕事[しごと]で 大切[たいせつ]にしていることを 聞[き]いた。",
+      "sentence_sc": "向店铺的经营者询问了工作中重视的事情。",
+      "sentence_tc": "向店鋪的經營者詢問了工作中重視的事情。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-3a6dd66ee502f03c79a18eb3"
+      ]
+    },
+    {
+      "lemma": "経済学",
+      "reading": "ケイザイガク",
+      "headword": "経済学",
+      "reading_hiragana": "けいざいがく",
+      "part_of_speech": "名詞",
+      "definition_sc": "经济学；研究生产、分配和消费等经济活动的学科。",
+      "definition_tc": "經濟學；研究生產、分配和消費等經濟活動的學科。",
+      "pitch": "",
+      "sentence": "経済学の授業で、価格が変化する理由を学んだ。",
+      "sentence_furigana": "経済学[けいざいがく]の 授業[じゅぎょう]で、 価格[かかく]が 変化[へんか]する 理由[りゆう]を 学[まな]んだ。",
+      "sentence_sc": "在经济学课上学习了价格变化的原因。",
+      "sentence_tc": "在經濟學課上學習了價格變化的原因。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-25339d35ce7b721131ea5384"
+      ]
+    },
+    {
+      "lemma": "結果的",
+      "reading": "ケッカテキ",
+      "headword": "結果的",
+      "reading_hiragana": "けっかてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "结果上的；从最终结果来看。常用「結果的に」。",
+      "definition_tc": "結果上的；從最終結果來看。常用「結果的に」。",
+      "pitch": "",
+      "sentence": "遠回りしたが、結果的に新しい店を見つけられた。",
+      "sentence_furigana": "遠回[とおまわ]りしたが、 結果的[けっかてき]に 新[あたら]しい 店[みせ]を 見[み]つけられた。",
+      "sentence_sc": "虽然绕了远路，结果却发现了一家新店。",
+      "sentence_tc": "雖然繞了遠路，結果卻發現了一家新店。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-6cb043e46ae70177789eb02b"
+      ]
+    },
+    {
+      "lemma": "継承",
+      "reading": "ケイショウ",
+      "headword": "継承",
+      "reading_hiragana": "けいしょう",
+      "part_of_speech": "名詞・サ変",
+      "definition_sc": "继承；接续并传承前人的技术、文化、地位等。",
+      "definition_tc": "繼承；接續並傳承前人的技術、文化、地位等。",
+      "pitch": "",
+      "sentence": "地域の伝統技術を次の世代に継承する。",
+      "sentence_furigana": "地域[ちいき]の 伝統技術[でんとうぎじゅつ]を 次[つぎ]の 世代[せだい]に 継承[けいしょう]する。",
+      "sentence_sc": "把地区的传统技艺传承给下一代。",
+      "sentence_tc": "把地區的傳統技藝傳承給下一代。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-f0845b8d363ed9bcecd3157a"
+      ]
+    },
+    {
+      "lemma": "縦軸",
+      "reading": "タテジク",
+      "headword": "縦軸",
+      "reading_hiragana": "たてじく",
+      "part_of_speech": "名詞",
+      "definition_sc": "纵轴；图表或坐标中垂直方向的轴。",
+      "definition_tc": "縱軸；圖表或座標中垂直方向的軸。",
+      "pitch": "",
+      "sentence": "縦軸の数値が何を表すかを確認した。",
+      "sentence_furigana": "縦軸[たてじく]の 数値[すうち]が 何[なに]を 表[あらわ]すかを 確認[かくにん]した。",
+      "sentence_sc": "确认了纵轴上的数值表示什么。",
+      "sentence_tc": "確認了縱軸上的數值表示什麼。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-bcb09df2acdd003c932226d9"
+      ]
+    },
+    {
+      "lemma": "聞き分ける",
+      "reading": "キキワケル",
+      "headword": "聞き分ける",
+      "reading_hiragana": "ききわける",
+      "part_of_speech": "動詞（一段）",
+      "definition_sc": "听辨；通过听声音区分不同的人、事物或声音。",
+      "definition_tc": "聽辨；透過聽聲音區分不同的人、事物或聲音。",
+      "pitch": "",
+      "sentence": "鳥の鳴き声を聞き分ける練習をした。",
+      "sentence_furigana": "鳥[とり]の 鳴[な]き 声[ごえ]を 聞[き]き 分[わ]ける 練習[れんしゅう]をした。",
+      "sentence_sc": "练习了分辨鸟鸣声。",
+      "sentence_tc": "練習了分辨鳥鳴聲。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-0d3e68be997b0e4bcb99a02d"
+      ]
+    },
+    {
+      "lemma": "肯定的",
+      "reading": "コウテイテキ",
+      "headword": "肯定的",
+      "reading_hiragana": "こうていてき",
+      "part_of_speech": "形容動詞",
+      "definition_sc": "肯定的；认可、赞同或积极评价的。",
+      "definition_tc": "肯定的；認可、贊同或積極評價的。",
+      "pitch": "",
+      "sentence": "新しい計画に対して、肯定的な意見が多かった。",
+      "sentence_furigana": "新[あたら]しい 計画[けいかく]に 対[たい]して、 肯定的[こうていてき]な 意見[いけん]が 多[おお]かった。",
+      "sentence_sc": "对于新计划，肯定的意见较多。",
+      "sentence_tc": "對於新計畫，肯定的意見較多。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-cb1456c8012a3c2829cc7510"
+      ]
+    },
+    {
+      "lemma": "脳波",
+      "reading": "ノウハ",
+      "headword": "脳波",
+      "reading_hiragana": "のうは",
+      "part_of_speech": "名詞",
+      "definition_sc": "脑电波；大脑活动所产生的电活动变化。",
+      "definition_tc": "腦電波；大腦活動所產生的電活動變化。",
+      "pitch": "",
+      "sentence": "実験では、眠っている間の脳波を記録した。",
+      "sentence_furigana": "実験[じっけん]では、 眠[ねむ]っている 間[あいだ]の 脳波[のうは]を 記録[きろく]した。",
+      "sentence_sc": "实验中记录了睡眠期间的脑电波。",
+      "sentence_tc": "實驗中記錄了睡眠期間的腦電波。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-f6386e687e418c7bd50dd906"
+      ]
+    },
+    {
+      "lemma": "自治体",
+      "reading": "ジチタイ",
+      "headword": "自治体",
+      "reading_hiragana": "じちたい",
+      "part_of_speech": "名詞",
+      "definition_sc": "地方自治团体；依法管理地方公共事务的地方政府组织。",
+      "definition_tc": "地方自治團體；依法管理地方公共事務的地方政府組織。",
+      "pitch": "",
+      "sentence": "この自治体は、住民の意見を聞く会を開いている。",
+      "sentence_furigana": "この 自治体[じちたい]は、 住民[じゅうみん]の 意見[いけん]を 聞[き]く 会[かい]を 開[ひら]いている。",
+      "sentence_sc": "这个地方政府正在举办听取居民意见的会议。",
+      "sentence_tc": "這個地方政府正在舉辦聽取居民意見的會議。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-6ea2ac5e44e92598035aaa9e"
+      ]
+    },
+    {
+      "lemma": "若しくは",
+      "reading": "モシクワ",
+      "headword": "もしくは",
+      "reading_hiragana": "もしくは",
+      "part_of_speech": "接続詞",
+      "definition_sc": "或者；用于列举可选择的事项，语气较正式。",
+      "definition_tc": "或者；用於列舉可選擇的事項，語氣較正式。",
+      "pitch": "",
+      "sentence": "申込書は、郵送もしくは窓口で提出してください。",
+      "sentence_furigana": "申込書[もうしこみしょ]は、 郵送[ゆうそう]もしくは 窓口[まどぐち]で 提出[ていしゅつ]してください。",
+      "sentence_sc": "请通过邮寄或到窗口提交申请书。",
+      "sentence_tc": "請透過郵寄或到窗口提交申請書。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。候选统计读音键沿用词典发音「モシクワ」，卡面按规范假名拼写「もしくは」。",
+      "candidate_ids": [
+        "EJU-C-ad79cfea67bdd1f06735ef67"
+      ]
+    },
+    {
+      "lemma": "苦痛",
+      "reading": "クツウ",
+      "headword": "苦痛",
+      "reading_hiragana": "くつう",
+      "part_of_speech": "名詞",
+      "definition_sc": "痛苦；身体或精神上难以忍受的感觉。",
+      "definition_tc": "痛苦；身體或精神上難以忍受的感覺。",
+      "pitch": "",
+      "sentence": "苦手な作業を長時間続けるのは、私には苦痛だった。",
+      "sentence_furigana": "苦手[にがて]な 作業[さぎょう]を 長時間[ちょうじかん] 続[つづ]けるのは、 私[わたし]には 苦痛[くつう]だった。",
+      "sentence_sc": "长时间持续做不擅长的工作，对我来说很痛苦。",
+      "sentence_tc": "長時間持續做不擅長的工作，對我來說很痛苦。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-ba7fcfb96b991f3ca81d7653"
+      ]
+    },
+    {
+      "lemma": "茶",
+      "reading": "チャ",
+      "headword": "茶",
+      "reading_hiragana": "ちゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "茶；用茶叶等冲泡的饮料。",
+      "definition_tc": "茶；用茶葉等沖泡的飲料。",
+      "pitch": "",
+      "sentence": "茶の種類によって、香りや色が異なる。",
+      "sentence_furigana": "茶[ちゃ]の 種類[しゅるい]によって、 香[かお]りや 色[いろ]が 異[こと]なる。",
+      "sentence_sc": "茶的种类不同，香气和颜色也不同。",
+      "sentence_tc": "茶的種類不同，香氣和顏色也不同。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-c7c4013816888879dae5f36e"
+      ]
+    },
+    {
+      "lemma": "行ける",
+      "reading": "イケル",
+      "headword": "行ける",
+      "reading_hiragana": "いける",
+      "part_of_speech": "動詞（行くの可能形）",
+      "definition_sc": "能去；有条件或能力前往。是「行く」的可能形式。",
+      "definition_tc": "能去；有條件或能力前往。是「行く」的可能形式。",
+      "pitch": "",
+      "sentence": "日曜日なら、一緒に展覧会へ行ける。",
+      "sentence_furigana": "日曜日[にちようび]なら、 一緒[いっしょ]に 展覧会[てんらんかい]へ 行[い]ける。",
+      "sentence_sc": "如果是星期日，就能一起去看展览。",
+      "sentence_tc": "如果是星期日，就能一起去看展覽。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-8020b5084c0600ebd11f0ac1"
+      ]
+    },
+    {
+      "lemma": "見聞き",
+      "reading": "ミキキ",
+      "headword": "見聞き",
+      "reading_hiragana": "みきき",
+      "part_of_speech": "名詞・サ変",
+      "definition_sc": "看见和听见；通过视听获得见闻。",
+      "definition_tc": "看見和聽見；透過視聽獲得見聞。",
+      "pitch": "",
+      "sentence": "現地で見聞きしたことを、忘れないうちに記録した。",
+      "sentence_furigana": "現地[げんち]で 見聞[みき]きしたことを、 忘[わす]れないうちに 記録[きろく]した。",
+      "sentence_sc": "趁还没忘记，我记录了在当地的所见所闻。",
+      "sentence_tc": "趁還沒忘記，我記錄了在當地的所見所聞。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-373df8225474b686afa71100"
+      ]
+    },
+    {
+      "lemma": "観光客",
+      "reading": "カンコウキャク",
+      "headword": "観光客",
+      "reading_hiragana": "かんこうきゃく",
+      "part_of_speech": "名詞",
+      "definition_sc": "游客；为了游览观光而到访的人。",
+      "definition_tc": "遊客；為了遊覽觀光而到訪的人。",
+      "pitch": "",
+      "sentence": "案内所では、観光客に地域の地図を配っている。",
+      "sentence_furigana": "案内所[あんないじょ]では、 観光客[かんこうきゃく]に 地域[ちいき]の 地図[ちず]を 配[くば]っている。",
+      "sentence_sc": "游客服务处正在向游客发放当地地图。",
+      "sentence_tc": "遊客服務處正在向遊客發放當地地圖。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-f8d36d46ce7d20751c1223db"
+      ]
+    },
+    {
+      "lemma": "言える",
+      "reading": "イエル",
+      "headword": "言える",
+      "reading_hiragana": "いえる",
+      "part_of_speech": "動詞",
+      "definition_sc": "能够说；可以认为。言う的可能形，常用「〜と言える」作判断。",
+      "definition_tc": "能夠說；可以認為。言う的可能形，常用「〜と言える」作判斷。",
+      "pitch": "",
+      "sentence": "この結果だけで、計画が成功したと言えるだろうか。",
+      "sentence_furigana": "この 結果[けっか]だけで、 計画[けいかく]が 成功[せいこう]したと 言[い]えるだろうか。",
+      "sentence_sc": "仅凭这一结果，能说计划成功了吗？",
+      "sentence_tc": "僅憑這一結果，能說計畫成功了嗎？",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-37b510c9c6c47ef8342021ae",
+        "EJU-C-e913e14128ffd31ae10881e0"
+      ]
+    },
+    {
+      "lemma": "証明書",
+      "reading": "ショウメイショ",
+      "headword": "証明書",
+      "reading_hiragana": "しょうめいしょ",
+      "part_of_speech": "名詞",
+      "definition_sc": "证明书；证明某种事实、资格或身份的文件。",
+      "definition_tc": "證明書；證明某種事實、資格或身分的文件。",
+      "pitch": "",
+      "sentence": "申請には、在学証明書が必要です。",
+      "sentence_furigana": "申請[しんせい]には、 在学[ざいがく] 証明書[しょうめいしょ]が 必要[ひつよう]です。",
+      "sentence_sc": "申请时需要在学证明。",
+      "sentence_tc": "申請時需要在學證明。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-7f9950105333e9daaae63ca5"
+      ]
+    },
+    {
+      "lemma": "話し方",
+      "reading": "ハナシカタ",
+      "headword": "話し方",
+      "reading_hiragana": "はなしかた",
+      "part_of_speech": "名詞",
+      "definition_sc": "说话方式；表达的方式、语气或技巧。",
+      "definition_tc": "說話方式；表達的方式、語氣或技巧。",
+      "pitch": "",
+      "sentence": "相手に合わせて話し方を工夫すると、説明が伝わりやすい。",
+      "sentence_furigana": "相手[あいて]に 合[あ]わせて 話[はな]し 方[かた]を 工夫[くふう]すると、 説明[せつめい]が 伝[つた]わりやすい。",
+      "sentence_sc": "根据对方调整说话方式，说明就更容易被理解。",
+      "sentence_tc": "根據對方調整說話方式，說明就更容易被理解。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-3e871eaa33017ecef7198683"
+      ]
+    },
+    {
+      "lemma": "講演会",
+      "reading": "コウエンカイ",
+      "headword": "講演会",
+      "reading_hiragana": "こうえんかい",
+      "part_of_speech": "名詞",
+      "definition_sc": "演讲会；请讲者就特定主题发表演讲的活动。",
+      "definition_tc": "演講會；請講者就特定主題發表演講的活動。",
+      "pitch": "",
+      "sentence": "環境問題についての講演会が、大学で開かれる。",
+      "sentence_furigana": "環境問題[かんきょうもんだい]についての 講演会[こうえんかい]が、 大学[だいがく]で 開[ひら]かれる。",
+      "sentence_sc": "大学将举办一场关于环境问题的演讲会。",
+      "sentence_tc": "大學將舉辦一場關於環境問題的演講會。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-a0c11619cf29bbef66086db3"
+      ]
+    },
+    {
+      "lemma": "買える",
+      "reading": "カエル",
+      "headword": "買える",
+      "reading_hiragana": "かえる",
+      "part_of_speech": "動詞（買うの可能形）",
+      "definition_sc": "能买到；有能力或条件购买。是「買う」的可能形式。",
+      "definition_tc": "能買到；有能力或條件購買。是「買う」的可能形式。",
+      "pitch": "",
+      "sentence": "この切符は、駅の窓口でも買える。",
+      "sentence_furigana": "この 切符[きっぷ]は、 駅[えき]の 窓口[まどぐち]でも 買[か]える。",
+      "sentence_sc": "这张车票在车站窗口也能买到。",
+      "sentence_tc": "這張車票在車站窗口也能買到。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-0b6efd21156e4e9fd54a7895"
+      ]
+    },
+    {
+      "lemma": "貸し出し",
+      "reading": "カシダシ",
+      "headword": "貸し出し",
+      "reading_hiragana": "かしだし",
+      "part_of_speech": "名詞",
+      "definition_sc": "借出、出借；把书籍、设备等交给他人暂时使用。",
+      "definition_tc": "借出、出借；把書籍、設備等交給他人暫時使用。",
+      "pitch": "",
+      "sentence": "本の貸し出しは、閉館の三十分前に終わる。",
+      "sentence_furigana": "本[ほん]の 貸[か]し 出[だ]しは、 閉館[へいかん]の 三十分前[さんじゅっぷんまえ]に 終[お]わる。",
+      "sentence_sc": "图书借出服务在闭馆前三十分钟结束。",
+      "sentence_tc": "圖書借出服務在閉館前三十分鐘結束。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-b0f7ea512924a1c39f113235"
+      ]
+    },
+    {
+      "lemma": "農作物",
+      "reading": "ノウサクモツ",
+      "headword": "農作物",
+      "reading_hiragana": "のうさくもつ",
+      "part_of_speech": "名詞",
+      "definition_sc": "农作物；通过农业种植而生产的植物及其收获物。",
+      "definition_tc": "農作物；透過農業種植而生產的植物及其收穫物。",
+      "pitch": "",
+      "sentence": "大雨から農作物を守るために、畑の排水を改善した。",
+      "sentence_furigana": "大雨[おおあめ]から 農作物[のうさくもつ]を 守[まも]るために、 畑[はたけ]の 排水[はいすい]を 改善[かいぜん]した。",
+      "sentence_sc": "为了保护农作物免受大雨影响，改善了农田的排水。",
+      "sentence_tc": "為了保護農作物免受大雨影響，改善了農田的排水。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-500231d2db0d9925bbf4e004"
+      ]
+    },
+    {
+      "lemma": "速さ",
+      "reading": "ハヤサ",
+      "headword": "速さ",
+      "reading_hiragana": "はやさ",
+      "part_of_speech": "名詞",
+      "definition_sc": "速度；移动、变化或进行得快慢的程度。",
+      "definition_tc": "速度；移動、變化或進行得快慢的程度。",
+      "pitch": "",
+      "sentence": "水の流れる速さを測った。",
+      "sentence_furigana": "水[みず]の 流[なが]れる 速[はや]さを 測[はか]った。",
+      "sentence_sc": "测量了水流的速度。",
+      "sentence_tc": "測量了水流的速度。",
+      "source_note": "本项目根据 EJU 过去问出现证据编写释义、原创日语例句、简繁译文及注音；例句并非真题原句；音调未核实，留空。",
+      "candidate_ids": [
+        "EJU-C-557aab05f50ef2f9c1934c52"
+      ]
+    },
+    {
+      "lemma": "遊び",
+      "reading": "アソビ",
+      "headword": "遊び",
+      "reading_hiragana": "あそび",
+      "part_of_speech": "名詞",
+      "definition_sc": "游戏；玩耍；娱乐活动。",
+      "definition_tc": "遊戲；玩耍；娛樂活動。",
+      "pitch": "",
+      "sentence": "子どもは、遊びを通して多くのことを学ぶ。",
+      "sentence_furigana": "子[こ]どもは、 遊[あそ]びを 通[とお]して 多[おお]くのことを 学[まな]ぶ。",
+      "sentence_sc": "孩子通过游戏学习许多东西。",
+      "sentence_tc": "孩子透過遊戲學習許多東西。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-0e0d173002d312c8bcf9e005"
+      ]
+    },
+    {
+      "lemma": "適する",
+      "reading": "テキスル",
+      "headword": "適する",
+      "reading_hiragana": "てきする",
+      "part_of_speech": "動詞",
+      "definition_sc": "适合；适宜。",
+      "definition_tc": "適合；適宜。",
+      "pitch": "",
+      "sentence": "この方法は、広い範囲を調べるのに適している。",
+      "sentence_furigana": "この 方法[ほうほう]は、 広[ひろ]い 範囲[はんい]を 調[しら]べるのに 適[てき]している。",
+      "sentence_sc": "这个方法适合调查较大的范围。",
+      "sentence_tc": "這個方法適合調查較大的範圍。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-335ebf587100dba9c6e31add"
+      ]
+    },
+    {
+      "lemma": "重さ",
+      "reading": "オモサ",
+      "headword": "重さ",
+      "reading_hiragana": "おもさ",
+      "part_of_speech": "名詞",
+      "definition_sc": "重量；轻重的程度，也可指责任、意义等的分量。",
+      "definition_tc": "重量；輕重的程度，也可指責任、意義等的分量。",
+      "pitch": "",
+      "sentence": "荷物の重さを量ってから、発送した。",
+      "sentence_furigana": "荷物[にもつ]の 重[おも]さを 量[はか]ってから、 発送[はっそう]した。",
+      "sentence_sc": "称过包裹的重量后，把它寄出了。",
+      "sentence_tc": "秤過包裹的重量後，把它寄出了。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-e3a8e99079626a8aceb130be"
+      ]
+    },
+    {
+      "lemma": "長さ",
+      "reading": "ナガサ",
+      "headword": "長さ",
+      "reading_hiragana": "ながさ",
+      "part_of_speech": "名詞",
+      "definition_sc": "长度；空间或时间上的长短程度。",
+      "definition_tc": "長度；空間或時間上的長短程度。",
+      "pitch": "",
+      "sentence": "必要な長さを測ってから、木を切った。",
+      "sentence_furigana": "必要[ひつよう]な 長[なが]さを 測[はか]ってから、 木[き]を 切[き]った。",
+      "sentence_sc": "测量所需长度后，把木材切好了。",
+      "sentence_tc": "測量所需長度後，把木材切好了。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-0c469438e7045e7909479cf6"
+      ]
+    },
+    {
+      "lemma": "長期的",
+      "reading": "チョウキテキ",
+      "headword": "長期的",
+      "reading_hiragana": "ちょうきてき",
+      "part_of_speech": "形状詞",
+      "definition_sc": "长期的；从较长时期考虑的。",
+      "definition_tc": "長期的；從較長時期考慮的。",
+      "pitch": "",
+      "sentence": "長期的な視点から、森林を守る方法を考える。",
+      "sentence_furigana": "長期的[ちょうきてき]な 視点[してん]から、 森林[しんりん]を 守[まも]る 方法[ほうほう]を 考[かんが]える。",
+      "sentence_sc": "从长期角度思考保护森林的方法。",
+      "sentence_tc": "從長期角度思考保護森林的方法。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-4d3c2b4e897f76a5192af3bc"
+      ]
+    },
+    {
+      "lemma": "長期間",
+      "reading": "チョウキカン",
+      "headword": "長期間",
+      "reading_hiragana": "ちょうきかん",
+      "part_of_speech": "名詞",
+      "definition_sc": "长时间；较长的一段期间。",
+      "definition_tc": "長時間；較長的一段期間。",
+      "pitch": "",
+      "sentence": "この研究では、同じ場所を長期間観察する。",
+      "sentence_furigana": "この 研究[けんきゅう]では、 同[おな]じ 場所[ばしょ]を 長期間[ちょうきかん] 観察[かんさつ]する。",
+      "sentence_sc": "这项研究会对同一地点进行长期观察。",
+      "sentence_tc": "這項研究會對同一地點進行長期觀察。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-80d3bb8dd0160ea0f3304a32"
+      ]
+    },
+    {
+      "lemma": "関係者",
+      "reading": "カンケイシャ",
+      "headword": "関係者",
+      "reading_hiragana": "かんけいしゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "相关人员；与某件事、某项工作有关系的人。",
+      "definition_tc": "相關人員；與某件事、某項工作有關係的人。",
+      "pitch": "",
+      "sentence": "会議の前に、関係者に資料を送った。",
+      "sentence_furigana": "会議[かいぎ]の 前[まえ]に、 関係者[かんけいしゃ]に 資料[しりょう]を 送[おく]った。",
+      "sentence_sc": "会议前把资料发给了相关人员。",
+      "sentence_tc": "會議前把資料發給了相關人員。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-7baae2c735d226d5fcbd73aa"
+      ]
+    },
+    {
+      "lemma": "障害物",
+      "reading": "ショウガイブツ",
+      "headword": "障害物",
+      "reading_hiragana": "しょうがいぶつ",
+      "part_of_speech": "名詞",
+      "definition_sc": "障碍物；妨碍通行或活动的物体。",
+      "definition_tc": "障礙物；妨礙通行或活動的物體。",
+      "pitch": "",
+      "sentence": "ロボットは障害物を避けながら進んだ。",
+      "sentence_furigana": "ロボットは 障害物[しょうがいぶつ]を 避[さ]けながら 進[すす]んだ。",
+      "sentence_sc": "机器人一边避开障碍物一边前进。",
+      "sentence_tc": "機器人一邊避開障礙物一邊前進。",
+      "source_note": "本项目依据官方公开及项目已收录 EJU 过去问的合并语料编写中文释义、日语例句及译文；例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-5618b9b6f722cceb7bc859f8"
+      ]
+    },
+    {
+      "lemma": "頃",
+      "reading": "コロ",
+      "headword": "頃",
+      "reading_hiragana": "ころ",
+      "part_of_speech": "名詞",
+      "definition_sc": "时候；某个时期；大约的时间。",
+      "definition_tc": "時候；某個時期；大約的時間。",
+      "pitch": "",
+      "sentence": "子どもの頃、よく川で魚を観察した。",
+      "sentence_furigana": "子[こ]どもの 頃[ころ]、よく 川[かわ]で 魚[さかな]を 観察[かんさつ]した。",
+      "sentence_sc": "小时候经常在河边观察鱼。",
+      "sentence_tc": "小時候經常在河邊觀察魚。",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-efeed1e5c3f63df906d7275d"
+      ]
+    },
+    {
+      "lemma": "風",
+      "reading": "フウ",
+      "headword": "風",
+      "reading_hiragana": "ふう",
+      "part_of_speech": "名詞",
+      "definition_sc": "样子、方式；某种风格。常用「〜という風に」。",
+      "definition_tc": "樣子、方式；某種風格。常用「〜という風に」。",
+      "pitch": "",
+      "sentence": "どんな風に説明すれば、伝わりやすいだろうか。",
+      "sentence_furigana": "どんな 風[ふう]に 説明[せつめい]すれば、 伝[つた]わりやすいだろうか。",
+      "sentence_sc": "怎样说明才更容易让人理解呢？",
+      "sentence_tc": "怎樣說明才更容易讓人理解呢？",
+      "source_note": "本项目依据EJU过去问编写的原创教学释义、例句及译文；例句不是试题原句；音调未经核实，留空。",
+      "candidate_ids": [
+        "EJU-C-8d3dc406fd58e868eb0988df"
+      ],
+      "sentence_tts": "どんなふうに説明すれば、伝わりやすいだろうか。",
+      "sentence_tts_note": "風[ふう]をカゼと読むため、当該一字だけを仮名化。"
+    },
+    {
+      "lemma": "食害",
+      "reading": "ショクガイ",
+      "headword": "食害",
+      "reading_hiragana": "しょくがい",
+      "part_of_speech": "名詞・他動詞（する）",
+      "definition_sc": "摄食危害；植物、农作物等被动物或害虫取食而遭受的损害。",
+      "definition_tc": "攝食危害；植物、農作物等被動物或害蟲取食而遭受的損害。",
+      "pitch": "",
+      "sentence": "シカによる食害を防ぐため、畑の周りに柵を設置した。",
+      "sentence_furigana": "シカによる 食害[しょくがい]を 防[ふせ]ぐため、 畑[はたけ]の 周[まわ]りに 柵[さく]を 設置[せっち]した。",
+      "sentence_sc": "为了防止鹿啃食农作物，在田地周围设置了围栏。",
+      "sentence_tc": "為了防止鹿啃食農作物，在田地周圍設置了圍欄。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-c1db83879e903a21f8bbe2e3"
+      ],
+      "sentence_tts": "シカによる食害を防ぐため、畑の周りにさくを設置した。",
+      "sentence_tts_note": "柵[さく]をシガラミと読むため、当該一字だけを仮名化。"
+    },
+    {
+      "lemma": "飲み水",
+      "reading": "ノミミズ",
+      "headword": "飲み水",
+      "reading_hiragana": "のみみず",
+      "part_of_speech": "名詞",
+      "definition_sc": "饮用水；供人饮用的水。",
+      "definition_tc": "飲用水；供人飲用的水。",
+      "pitch": "",
+      "sentence": "遠足には、十分な飲み水を持って行こう。",
+      "sentence_furigana": "遠足[えんそく]には、 十分[じゅうぶん]な 飲[の]み 水[みず]を 持[も]って 行[い]こう。",
+      "sentence_sc": "郊游时带上足够的饮用水吧。",
+      "sentence_tc": "郊遊時帶上足夠的飲用水吧。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-402c16117493ca5d28a95fa1"
+      ]
+    },
+    {
+      "lemma": "高さ",
+      "reading": "タカサ",
+      "headword": "高さ",
+      "reading_hiragana": "たかさ",
+      "part_of_speech": "名詞",
+      "definition_sc": "高度；高低的程度，也可指价格、水平等的高低。",
+      "definition_tc": "高度；高低的程度，也可指價格、水準等的高低。",
+      "pitch": "",
+      "sentence": "いすの高さを机に合わせて調整した。",
+      "sentence_furigana": "いすの 高[たか]さを 机[つくえ]に 合[あ]わせて 調整[ちょうせい]した。",
+      "sentence_sc": "根据桌子调整了椅子的高度。",
+      "sentence_tc": "根據桌子調整了椅子的高度。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-ac9b6330f8188988f3adbeec"
+      ]
+    },
+    {
+      "lemma": "高齢者",
+      "reading": "コウレイシャ",
+      "headword": "高齢者",
+      "reading_hiragana": "こうれいしゃ",
+      "part_of_speech": "名詞",
+      "definition_sc": "老年人；年龄较大的人。",
+      "definition_tc": "老年人；年齡較大的人。",
+      "pitch": "",
+      "sentence": "この施設では、高齢者が安心して運動できる。",
+      "sentence_furigana": "この 施設[しせつ]では、 高齢者[こうれいしゃ]が 安心[あんしん]して 運動[うんどう]できる。",
+      "sentence_sc": "在这个设施里，老年人可以安心运动。",
+      "sentence_tc": "在這個設施裡，老年人可以安心運動。",
+      "source_note": "本项目编写中文释义、日语例句及译文；选词有官方公开 EJU 真题语料依据，例句为原创，并非真题原句；音调未标注。",
+      "candidate_ids": [
+        "EJU-C-908719de33cb1d607a2b30bb"
+      ]
+    }
+  ]
+}

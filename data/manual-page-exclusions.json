@@ -1,0 +1,895 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-09",
+  "page_numbering": "1-based PDF page number, not printed Japanese page label",
+  "scope": "45 frozen JASSO PDFs covering 15 sessions. Additional exclusions complement structural cleaning; they do not identify every automatically excluded page. Apply only when pdf_sha256 matches the source document.",
+  "exclusions": [
+    {
+      "source_id": "jp-2011-1/booklet",
+      "page": 2,
+      "reason": "section_instructions",
+      "review_basis": "Full extracted page describes how to answer that test section; OCR-damaged heading or page-number prefix bypasses the exact heading rule. No scored passage is present.",
+      "pdf_sha256": "27d0667b2faf01f72f9247370adcf5960c409ae9d867d563446f4f04d758cf19",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 87.76
+    },
+    {
+      "source_id": "jp-2011-1/booklet",
+      "page": 4,
+      "reason": "section_instructions",
+      "review_basis": "Full extracted page describes how to answer that test section; OCR-damaged heading or page-number prefix bypasses the exact heading rule. No scored passage is present.",
+      "pdf_sha256": "27d0667b2faf01f72f9247370adcf5960c409ae9d867d563446f4f04d758cf19",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 85.15
+    },
+    {
+      "source_id": "jp-2011-1/booklet",
+      "page": 8,
+      "reason": "section_instructions",
+      "review_basis": "Full extracted page describes how to answer that test section; OCR-damaged heading or page-number prefix bypasses the exact heading rule. No scored passage is present.",
+      "pdf_sha256": "27d0667b2faf01f72f9247370adcf5960c409ae9d867d563446f4f04d758cf19",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 87.83
+    },
+    {
+      "source_id": "jp-2011-1/booklet",
+      "page": 12,
+      "reason": "section_instructions",
+      "review_basis": "Full extracted page describes how to answer that test section; OCR-damaged heading or page-number prefix bypasses the exact heading rule. No scored passage is present.",
+      "pdf_sha256": "27d0667b2faf01f72f9247370adcf5960c409ae9d867d563446f4f04d758cf19",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 90.41
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 6,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 92.84
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 10,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 92.59
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 11,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.32
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 12,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 90.38
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 13,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 90.09
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 14,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 90.14
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 15,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 90.09
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 17,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 90.09
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 18,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 90.09
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 19,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 88.13
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 20,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 90.13
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 21,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 88.48
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 22,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 88.67
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 23,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 90.53
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 26,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 88.47
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 27,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.29
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 31,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.71
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 32,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.4
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 33,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 91.81
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 35,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 91.72
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 36,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.76
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 37,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.66
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 39,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.47
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 40,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 92.94
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 41,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 92.2
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 43,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.52
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 45,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.76
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 46,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 83.62
+    },
+    {
+      "source_id": "jp-2014-2/booklet",
+      "page": 47,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.2
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 6,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.13
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 12,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 90.89
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 17,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.31
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 20,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.77
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 21,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.41
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 22,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.46
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 23,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.15
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 29,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.28
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 32,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.31
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 33,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.77
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 35,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.09
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 36,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.44
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 39,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.47
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 41,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.89
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 42,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.58
+    },
+    {
+      "source_id": "jp-2017-1/booklet",
+      "page": 43,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "86a2b9a07707f1ea1f6ca00405d8648f5bad307315bcb68a0d01db77547d8913",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.46
+    },
+    {
+      "source_id": "jp-2017-1/listeningReading",
+      "page": 5,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "3cfdae76a402d1f0d2cc9e8fb157c042afdafc6777edd2d6d8fa20efd753b0a4",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 6,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.13
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 9,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 13,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 14,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 16,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 20,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 21,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 22,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.65
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 25,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 26,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 29,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 30,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.42
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 35,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 37,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 39,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 41,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 42,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 43,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": null
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 46,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.74
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 48,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.89
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 49,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 61.73
+    },
+    {
+      "source_id": "jp-2017-2/booklet",
+      "page": 50,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.46
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 1,
+      "reason": "cover_instructions",
+      "review_basis": "Exam cover and general test instructions; OCR damaged the 問題冊子 heading so the automatic two-condition cover rule did not match.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 81.79
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 2,
+      "reason": "blank_scan_noise",
+      "review_basis": "Non-content scanned blank page with copyright footer; OCR hallucinated isolated Japanese characters. Page confidence is below 65.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 0.0
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 3,
+      "reason": "section_instructions",
+      "review_basis": "Full extracted page describes how to answer that test section; OCR-damaged heading or page-number prefix bypasses the exact heading rule. No scored passage is present.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 88.75
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 6,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 91.76
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 7,
+      "reason": "section_instructions",
+      "review_basis": "Full extracted page describes how to answer that test section; OCR-damaged heading or page-number prefix bypasses the exact heading rule. No scored passage is present.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 86.77
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 8,
+      "reason": "blank_scan_noise",
+      "review_basis": "Non-content scanned blank page with copyright footer; OCR hallucinated isolated Japanese characters. Page confidence is below 65. The rendered PDF page was visually checked: it contains scanning texture and a copyright footer only.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "visual_pdf_page_and_extracted_text",
+      "ocr_confidence": 5.62
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 9,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 92.46
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 11,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.09
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 13,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 89.9
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 15,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.92
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 18,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 86.86
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 21,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 91.81
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 22,
+      "reason": "section_instructions",
+      "review_basis": "Full extracted page describes how to answer that test section; OCR-damaged heading or page-number prefix bypasses the exact heading rule. No scored passage is present.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 79.35
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 24,
+      "reason": "unscored_practice",
+      "review_basis": "The standard listening-reading computer-screen practice example; the heading is OCR-damaged. This is an unscored repeated example, not an exam item.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 86.03
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 25,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.79
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 27,
+      "reason": "rights_placeholder",
+      "review_basis": "Full extracted page contains a publication-permission placeholder and question/page labels, without the withheld passage. Variants include としては and OCR differences in the publication sentence.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 89.95
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 28,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 91.32
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 29,
+      "reason": "section_instructions",
+      "review_basis": "Full extracted page describes how to answer that test section; OCR-damaged heading or page-number prefix bypasses the exact heading rule. No scored passage is present.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 85.54
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 30,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 94.33
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 31,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 88.21
+    },
+    {
+      "source_id": "jp-2018-1/booklet",
+      "page": 32,
+      "reason": "blank_or_memo",
+      "review_basis": "Full extracted page contains only blank-page/memo wording, page number, and/or copyright footer. Japanese 一 in an OCR page-number prefix can survive automatic cleaning.",
+      "pdf_sha256": "ed520ff7362a7f9708ab038e4f4019c09f6207702c84cafdcd5c9aa82bbd8956",
+      "review_method": "extracted_page_text_and_source_structure",
+      "ocr_confidence": 93.73
+    }
+  ],
+  "prefix_trims": [
+    {
+      "source_id": "jp-2017-1/listeningReading",
+      "page": 1,
+      "pdf_sha256": "3cfdae76a402d1f0d2cc9e8fb157c042afdafc6777edd2d6d8fa20efd753b0a4",
+      "keep_from_regex": "(?m)^\\s*1\\s*番",
+      "reason": "unscored_practice_prefix",
+      "review_basis": "The beginning of this script page is the repeated computer-screen practice example; the same page continues with scored question 1. Keep the first formal question and everything after it. Boundary was verified against this exact extracted page and frozen PDF hash."
+    },
+    {
+      "source_id": "jp-2017-2/listeningReading",
+      "page": 1,
+      "pdf_sha256": "2b81f9ceaafb1810629005640981714b229f4d2a200315c47eb25f9d4596ec0e",
+      "keep_from_regex": "(?m)^\\s*1\\s*番",
+      "reason": "unscored_practice_prefix",
+      "review_basis": "The beginning of this script page is the repeated computer-screen practice example; the same page continues with scored question 1. Keep the first formal question and everything after it. Boundary was verified against this exact extracted page and frozen PDF hash."
+    },
+    {
+      "source_id": "jp-2018-1/listeningReading",
+      "page": 1,
+      "pdf_sha256": "8e6ef308e96b7fe0cda6756004c1a32134c40125ea1b7c65a01d2fa3ebb0321f",
+      "keep_from_regex": "(?m)^\\s*4\\s*番",
+      "reason": "unscored_practice_prefix",
+      "review_basis": "The beginning of this script page is the repeated computer-screen practice example; the same page continues with scored question 4. Keep the first formal question and everything after it. Boundary was verified against this exact extracted page and frozen PDF hash."
+    },
+    {
+      "source_id": "jp-2017-1/listening",
+      "page": 1,
+      "pdf_sha256": "f300a5725dc52c2e4895cba1902cf2b38bf828227f29481b343b1d9523647cb6",
+      "keep_from_regex": "(?m)^\\s*13\\s*番",
+      "reason": "unscored_practice_prefix",
+      "review_basis": "The first part is the repeated meeting-place listening practice dialogue. Scored question 13 starts on the same page; keep that question and everything after it. This exact boundary was verified against the final extracted page and frozen PDF hash."
+    },
+    {
+      "source_id": "jp-2017-2/listening",
+      "page": 1,
+      "pdf_sha256": "a617ac0fc2d2536115222058534f72a6233313d1d762ac00fd5440ceb12c0b86",
+      "keep_from_regex": "(?m)^\\s*13\\s*番",
+      "reason": "unscored_practice_prefix",
+      "review_basis": "The first part is the repeated meeting-place listening practice dialogue. Scored question 13 starts on the same page; keep that question and everything after it. This exact boundary was verified against the final extracted page and frozen PDF hash."
+    },
+    {
+      "source_id": "jp-2018-1/listening",
+      "page": 1,
+      "pdf_sha256": "8786a64669d7519c6234069ecf245e2c01fed993d53466c58cce827fd050a125",
+      "keep_from_regex": "(?m)^\\s*13\\s*番",
+      "reason": "unscored_practice_prefix",
+      "review_basis": "The first part is the repeated meeting-place listening practice dialogue. Scored question 13 starts on the same page; keep that question and everything after it. This exact boundary was verified against the final extracted page and frozen PDF hash."
+    }
+  ]
+}

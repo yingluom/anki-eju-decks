@@ -1,0 +1,105 @@
+{
+  "status": "passed",
+  "release": "v26.12.10",
+  "verified_at": "2026-12-09T23:17:50.085945+00:00",
+  "anki_version": "26.09.5",
+  "python_version": "3.12.16",
+  "package": "anki-eju-decks-bidirectional.apkg",
+  "sha256": "dce3f81a60316b269e24c5f4936b373142960d93c330d982accdf66a76897f2d",
+  "bytes": 120162617,
+  "upstream_commit": "bfcaf2f3829b6aef38bf4eff967f974bf32b2dc2",
+  "reverse": true,
+  "model_id": 171654850448497,
+  "field_count": 42,
+  "notes": 2576,
+  "cards": 5152,
+  "media": {
+    "files": 7047,
+    "bytes": 134420522,
+    "git_blob_sha_verified": true,
+    "upstream_files": 6664,
+    "project_tts_files": 383,
+    "project_tts_sha256_verified": true,
+    "upstream_commit": "bfcaf2f3829b6aef38bf4eff967f974bf32b2dc2",
+    "missing": [],
+    "unused": []
+  },
+  "native_rendering": {
+    "cards_checked": 5152,
+    "front_av_references": 0,
+    "back_av_references": 14876,
+    "source_details_preserved": true
+  },
+  "decks": [
+    {
+      "name": "EJU 高频词::01 高频",
+      "source_id": 187139648198788,
+      "imported_id": 1796858270711,
+      "notes": 948
+    },
+    {
+      "name": "EJU 高频词::02 中频",
+      "source_id": 257120692753183,
+      "imported_id": 1796858270713,
+      "notes": 637
+    },
+    {
+      "name": "EJU 高频词::03 低频",
+      "source_id": 243717978139366,
+      "imported_id": 1796858270712,
+      "notes": 991
+    }
+  ],
+  "empty_cards": 0,
+  "duplicate_import": {
+    "notes": 2576,
+    "cards": 5152
+  },
+  "database_integrity": "ok",
+  "upgrade_fixture": {
+    "passed": true,
+    "notes": 2,
+    "cards": 4,
+    "updated_notes": 1,
+    "retired_notes_retained": 1,
+    "native_templates_rendered": [
+      0,
+      1
+    ],
+    "empty_cards": 0,
+    "real_review_log_entries_preserved": 1,
+    "default_if_newer_content_update": true,
+    "default_if_newer_template_update": true,
+    "legacy_jlpt_tags_removed": true,
+    "independently_rebuilt_packages": true,
+    "fixed_field_and_template_ids": true,
+    "scheduling_unchanged": true,
+    "existing_card_ids_preserved": true,
+    "existing_cards_automatically_regrouped": false,
+    "omitted_notes_automatically_deleted": false,
+    "migration_note": "Existing cards retain their old subdecks and omitted notes remain. Apply the documented tag-based migration when upgrading an old installation.",
+    "fixture_isolated_from_release": true,
+    "render_files": [
+      "jp-front.anki.html",
+      "jp-back.anki.html",
+      "cn-front.anki.html",
+      "cn-back.anki.html"
+    ]
+  },
+  "offline_dependencies": {
+    "core_external_script_or_stylesheet_dependencies": 0,
+    "local_fonts": [
+      "_SourceHanSerifCN-Medium.otf",
+      "_SourceHanSerifJP-Medium.otf",
+      "_SourceHanSerifTW-Medium.otf"
+    ],
+    "online_tts_disabled_by_default": true,
+    "optional_network_features": [
+      "GitHub release checks",
+      "dictionary links",
+      "user-enabled online TTS"
+    ],
+    "scope": "Static dependency audit and local media verification. JavaScript, audio playback, and mobile WebViews require separate UI testing."
+  },
+  "ui_test_scope": "Anki core imports and native template rendering passed. No claim of native desktop/mobile GUI or JavaScript playback testing is made by this report."
+}

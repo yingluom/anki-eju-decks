@@ -1,0 +1,76 @@
+{
+  "adjustments": [
+    {
+      "id": "refadj-b29d2daad316ce2d",
+      "candidate_id": "EJU-C-2651b4d52a17e87b5f91a856",
+      "source_id": "jp-2014-2/booklet",
+      "locator": "p.24",
+      "surface": "おい",
+      "remove_count": 1,
+      "expected_ref_count": 1,
+      "expected_surface_count": 1,
+      "reason": "「その点においては」のおいてが、改行と浮動注音により独立动词おくとして残留；此定位仅1次，排除语法组成部分，保留其他置く用例。",
+      "evidence_sha256": "d9ab5458dc9cb79720ee7a2c31c3fa4957c17a0e299b5b46188d484d6b38471a"
+    },
+    {
+      "id": "refadj-52b57a0e88c02eaa",
+      "candidate_id": "EJU-C-f192e1c65d5eb4f5bd7b3714",
+      "source_id": "jp-2013-1/booklet",
+      "locator": "p.8",
+      "surface": "づくり",
+      "remove_count": 1,
+      "expected_ref_count": 1,
+      "expected_surface_count": 5,
+      "reason": "唯一用例位于书目来源标题中的都市づくり，属于来源说明；同回listening p.2的真实正文用例保留。",
+      "evidence_sha256": "cf5be31c85c72ba750dc8e669b45a56079ff545ec75c4e5657ec485e0ed52479"
+    },
+    {
+      "id": "refadj-70fa4c8866a0ff36",
+      "candidate_id": "EJU-C-3427c882ce436ae299001dfc",
+      "source_id": "jp-2011-2/listening",
+      "locator": "p.5",
+      "surface": "いな",
+      "remove_count": 1,
+      "expected_ref_count": 1,
+      "expected_surface_count": 1,
+      "reason": "みたいな跨空行分断后，いな被分析为否；此定位仅1次，不是表示否定的词。",
+      "evidence_sha256": "426c3c3200f3fc40fef5b8f8e976e8fe5c25717b0b4a1398e095d35941b3cc55"
+    },
+    {
+      "id": "refadj-02abdfd86eec47a3",
+      "candidate_id": "EJU-C-3de0e0070132805d969882cb",
+      "source_id": "jp-2014-2/listening",
+      "locator": "p.5",
+      "surface": "しょう",
+      "remove_count": 1,
+      "expected_ref_count": 1,
+      "expected_surface_count": 4,
+      "reason": "でしょう跨空行分断后产生孤立しょう；此定位仅1次，不是完整表达しょうがない的证据。",
+      "evidence_sha256": "92c488efd600d705fd75a586ba973fcc582a9a43490378d73c7a4e396f0164d0"
+    },
+    {
+      "id": "refadj-774dda92183ba186",
+      "candidate_id": "EJU-C-7c22d0458094da8dcfd35cc8",
+      "source_id": "jp-2017-2/booklet",
+      "locator": "p.27",
+      "surface": "ふん",
+      "remove_count": 1,
+      "expected_ref_count": 2,
+      "expected_surface_count": 2,
+      "reason": "段中浮动注音ふん重复了同页糞的读音。该定位共2次，其中保留正文汉字糞1次，仅扣除明确的假名注音1次。",
+      "evidence_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9"
+    },
+    {
+      "id": "refadj-c32b278c1de64095",
+      "candidate_id": "EJU-C-7c22d0458094da8dcfd35cc8",
+      "source_id": "jp-2017-2/booklet",
+      "locator": "p.28",
+      "surface": "ふん",
+      "remove_count": 1,
+      "expected_ref_count": 2,
+      "expected_surface_count": 2,
+      "reason": "题号前单独一行的ふん为浮动注音。该定位共2次，仅扣除这1次，保留正文糞1次；本候选全语料ふん共2次，分别已见于p.27和p.28。",
+      "evidence_sha256": "871d2271ea93f9bd9f2087d7eb0f2031ea4a1ef697817ee9b15acdb8f540f3c9"
+    }
+  ]
+}

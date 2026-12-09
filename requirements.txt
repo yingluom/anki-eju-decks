@@ -1,0 +1,5 @@
+anki==26.9.5
+SudachiPy==0.6.11
+SudachiDict-core==20251022
+beautifulsoup4==4.14.3
+pypdf==6.4.2

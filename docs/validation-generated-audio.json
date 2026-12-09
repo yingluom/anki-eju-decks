@@ -1,0 +1,21 @@
+{
+  "files": 383,
+  "bytes": 17269248,
+  "git_blob_sha_verified": true,
+  "upstream_files": 0,
+  "project_tts_files": 383,
+  "project_tts_sha256_verified": true,
+  "upstream_commit": "bfcaf2f3829b6aef38bf4eff967f974bf32b2dc2",
+  "notes": 192,
+  "bundles": 18,
+  "bundle_bytes": 17328630,
+  "largest_bundle_bytes": 1044706,
+  "raw_mp3_source_absent": true,
+  "network_download_disabled": true,
+  "all_bundled_media_reconstructed": true,
+  "manifest_input_sha256_matches": true,
+  "local_reading_overrides": 8,
+  "human_audio_pronunciation_review": false,
+  "duration_min_seconds": 0.912,
+  "duration_max_seconds": 6.048
+}

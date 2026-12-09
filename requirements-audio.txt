@@ -1,0 +1,5 @@
+# Optional preparation tools for project-authored supplemental audio.
+# Release builds copy checked-in MP3s and do not install or run TTS.
+pyopenjtalk==0.4.1
+numpy==2.2.6
+tqdm==4.70.1

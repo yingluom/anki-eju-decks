@@ -1,0 +1,108 @@
+<!-- Card2 [中-日] 背面 -->
+<!-- 开启方法：正反面 #Alt2 改为 ^Alt2 -->
+
+{{#Alt2}}
+
+{{FrontSide}}
+
+<div class="VocabAudio !hidden">{{VocabAudio}}</div>
+
+<main id="BackSide" class="CardSide">
+
+  <ul class="SentenceList">
+    {{#SentKanji1}}
+    <li class="Sentence">
+      <div class="SentGroup">
+        <h3 class="SentFurigana LabelIndent" lang="ja">
+          {{#SentFurigana1}}{{furigana:SentFurigana1}}{{/SentFurigana1}}
+          {{^SentFurigana1}}{{furigana:SentKanji1}}{{/SentFurigana1}}
+        </h3>
+        <h3 class="SentDef LabelIndent">{{SentDefSC1}}</h3>
+      </div>
+      <div class="SentAudio">{{SentAudio1}}</div>
+    </li>
+    {{/SentKanji1}}
+
+    {{#SentKanji2}}
+    <li class="Sentence">
+      <div class="SentGroup">
+        <h3 class="SentFurigana LabelIndent" lang="ja">
+          {{#SentFurigana2}}{{furigana:SentFurigana2}}{{/SentFurigana2}}
+          {{^SentFurigana2}}{{furigana:SentKanji2}}{{/SentFurigana2}}
+        </h3>
+        <h3 class="SentDef LabelIndent">{{SentDefSC2}}</h3>
+      </div>
+      <div class="SentAudio">{{SentAudio2}}</div>
+    </li>
+    {{/SentKanji2}}
+
+    {{#SentKanji3}}
+    <li class="Sentence">
+      <div class="SentGroup">
+        <h3 class="SentFurigana LabelIndent" lang="ja">
+          {{#SentFurigana3}}{{furigana:SentFurigana3}}{{/SentFurigana3}}
+          {{^SentFurigana3}}{{furigana:SentKanji3}}{{/SentFurigana3}}
+        </h3>
+        <h3 class="SentDef LabelIndent">{{SentDefSC3}}</h3>
+      </div>
+      <div class="SentAudio">{{SentAudio3}}</div>
+    </li>
+    {{/SentKanji3}}
+
+    {{#SentKanji4}}
+    <li class="Sentence">
+      <div class="SentGroup">
+        <h3 class="SentFurigana LabelIndent" lang="ja">
+          {{#SentFurigana4}}{{furigana:SentFurigana4}}{{/SentFurigana4}}
+          {{^SentFurigana4}}{{furigana:SentKanji4}}{{/SentFurigana4}}
+        </h3>
+        <h3 class="SentDef LabelIndent">{{SentDefSC4}}</h3>
+      </div>
+      <div class="SentAudio">{{SentAudio4}}</div>
+    </li>
+    {{/SentKanji4}}
+
+  </ul>
+
+  <!-- EJU: source evidence start -->
+  {{#EjuSources}}
+  <details class="EjuEvidence">
+    <summary lang="ja">EJU 出典・統計</summary>
+    <p class="EjuStats" lang="ja">
+      EJU 過去問 {{EjuExamCount}} / {{EjuCorpusSize}} 回・出現 {{EjuTokenCount}} 回
+      {{#EjuRank}}・順位 {{EjuRank}}{{/EjuRank}}
+    </p>
+    <div class="EjuSources">{{EjuSources}}</div>
+    {{#UpstreamNoteID}}
+    <p class="EjuAttribution" lang="ja">
+      語義・例文・音声・テンプレート：
+      <a href="https://github.com/5mdld/anki-jlpt-decks/tree/bfcaf2f3829b6aef38bf4eff967f974bf32b2dc2" target="_blank" rel="noopener noreferrer">egg rolls / anki-jlpt-decks</a>（改編）
+    </p>
+    <p class="EjuOrigin" lang="ja">元ノート ID：<code>{{UpstreamNoteID}}</code></p>
+    {{/UpstreamNoteID}}
+    {{^UpstreamNoteID}}
+    <p class="EjuAttribution" lang="ja">語義・例文：anki-eju-decks オリジナル教材。音声：Open JTalk / Mei による合成音声。テンプレート：egg rolls（改編）。</p>
+    {{/UpstreamNoteID}}
+  </details>
+  {{/EjuSources}}
+  <!-- EJU: source evidence end -->
+</main>
+
+<script>
+  showHint()
+  toggleBlur()
+  setEdgeTTS()
+  autoCopyWord()
+  highlightWords()
+  audioStylePatch()
+  hideFrontElements()
+  typeof onShownHook !== 'undefined' ? onShownHook.push(forcePlayback) : forcePlayback()
+
+  // 安卓平台需要重复正面调用的方法
+  if (isAndroid()) {
+    setupCard()
+    hideFurigana()
+  }
+</script>
+
+{{/Alt2}}
