@@ -4202,6 +4202,65 @@
           "locator": "p.5"
         }
       ]
+    },
+    {
+      "candidate_id": "EJU-C-bc56420ed95bb7540efd8673",
+      "upstream_note_id": "0c73cb4a-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "「生まれつき」与上游同词条为同一词，合并至已核实音调与例句的上游卡片。",
+      "evidence": [
+        {
+          "source_id": "jp-2013-2/booklet",
+          "locator": "p.7",
+          "exam_id": "jp-2013-2"
+        },
+        {
+          "source_id": "jp-2015-2/listening",
+          "locator": "p.7",
+          "exam_id": "jp-2015-2"
+        },
+        {
+          "source_id": "jp-2022-2/repository",
+          "locator": "reading/r-12/option-3",
+          "exam_id": "jp-2022-2"
+        },
+        {
+          "source_id": "jp-2022-2/repository",
+          "locator": "reading/r-12/option-4",
+          "exam_id": "jp-2022-2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "EJU-C-23b7ee8d5fde356d5dd0f080",
+      "upstream_note_id": "0c01534e-2ed7-11ef-a183-99ad05e145f0",
+      "reason": "「とれる／取れる」为同一动词一段活用及可能用法，合并至上游「取れる」词条以避免重复卡片。",
+      "evidence": [
+        {
+          "source_id": "jp-2016-2/listening",
+          "locator": "p.1",
+          "exam_id": "jp-2016-2"
+        },
+        {
+          "source_id": "jp-2017-1/booklet",
+          "locator": "p.28",
+          "exam_id": "jp-2017-1"
+        },
+        {
+          "source_id": "jp-2017-1/listeningReading",
+          "locator": "p.2",
+          "exam_id": "jp-2017-1"
+        },
+        {
+          "source_id": "jp-2022-1/repository",
+          "locator": "listening/l-16/script-5",
+          "exam_id": "jp-2022-1"
+        },
+        {
+          "source_id": "jp-2023-1/repository",
+          "locator": "reading/r-22/option-3",
+          "exam_id": "jp-2023-1"
+        }
+      ]
     }
   ]
 }

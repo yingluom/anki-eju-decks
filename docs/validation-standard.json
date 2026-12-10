@@ -1,59 +1,59 @@
 {
   "status": "passed",
-  "release": "v26.12.10",
-  "verified_at": "2026-12-09T23:17:50.613894+00:00",
+  "release": "v26.12.10.1",
+  "verified_at": "2026-12-10T09:57:58.946971+00:00",
   "anki_version": "26.09.5",
-  "python_version": "3.12.16",
+  "python_version": "3.14.7",
   "package": "anki-eju-decks.apkg",
-  "sha256": "c25d9f990df8948c15aaa7c222563c8d009ea5816aaadd569af12a0c7e603fb1",
-  "bytes": 120131930,
+  "sha256": "2a83a69724f49f9d7d93e352b724fddc57889a34b5c8de53d3e7305b36e251d2",
+  "bytes": 107942064,
   "upstream_commit": "bfcaf2f3829b6aef38bf4eff967f974bf32b2dc2",
   "reverse": false,
   "model_id": 171654850448497,
   "field_count": 42,
-  "notes": 2576,
-  "cards": 2576,
+  "notes": 2574,
+  "cards": 2574,
   "media": {
-    "files": 7047,
-    "bytes": 134420522,
+    "files": 7043,
+    "bytes": 122149994,
     "git_blob_sha_verified": true,
     "upstream_files": 6664,
-    "project_tts_files": 383,
+    "project_tts_files": 379,
     "project_tts_sha256_verified": true,
     "upstream_commit": "bfcaf2f3829b6aef38bf4eff967f974bf32b2dc2",
     "missing": [],
     "unused": []
   },
   "native_rendering": {
-    "cards_checked": 2576,
+    "cards_checked": 2574,
     "front_av_references": 0,
-    "back_av_references": 7438,
+    "back_av_references": 7434,
     "source_details_preserved": true
   },
   "decks": [
     {
       "name": "EJU 高频词::01 高频",
       "source_id": 187139648198788,
-      "imported_id": 1796858271016,
+      "imported_id": 1796896679279,
       "notes": 948
     },
     {
       "name": "EJU 高频词::02 中频",
       "source_id": 257120692753183,
-      "imported_id": 1796858271018,
-      "notes": 637
+      "imported_id": 1796896679281,
+      "notes": 639
     },
     {
       "name": "EJU 高频词::03 低频",
       "source_id": 243717978139366,
-      "imported_id": 1796858271017,
-      "notes": 991
+      "imported_id": 1796896679280,
+      "notes": 987
     }
   ],
   "empty_cards": 0,
   "duplicate_import": {
-    "notes": 2576,
-    "cards": 2576
+    "notes": 2574,
+    "cards": 2574
   },
   "database_integrity": "ok",
   "upgrade_fixture": {

@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "verified_at": "2026-12-09T23:17:21.914215+00:00",
+  "verified_at": "2026-12-10T10:00:13.099448+00:00",
   "primary_sessions": 23,
   "official_sessions": 15,
   "repository_sessions": 8,
@@ -8,17 +8,17 @@
   "corpus_candidates": 9401,
   "eligible_candidates": 2730,
   "included_candidates": 2609,
-  "notes": 2576,
+  "notes": 2574,
   "pending_candidates": 0,
   "editorially_excluded": 121,
   "groups": {
     "EJU 高频词::01 高频": 948,
-    "EJU 高频词::02 中频": 637,
-    "EJU 高频词::03 低频": 991
+    "EJU 高频词::02 中频": 639,
+    "EJU 高频词::03 低频": 987
   },
   "teaching_sources": {
     "egg_rolls": 2384,
-    "project_authored": 192
+    "project_authored": 190
   },
   "reference_adjustments": 6,
   "checks": [
@@ -36,18 +36,18 @@
   ],
   "scope": "Published artifact consistency. Original PDF bytes, OCR and lexical senses are not revalidated by this check.",
   "artifact_sha256": {
-    "data/selection-rules.json": "2e25de71debc8d5d27df7fd0565f4e4a9995546cc98c702c63b2f27b04f42fb7",
-    "data/corpus-summary.json": "361c2b2bced3bcbb52687f10fd1c30c1b6db11b0e5909f45853df0b7b043fbf6",
-    "data/corpus-inventory.json.gz": "73bd395988cee55b6a277f2f85535d52a3449f21e87e52e715252aecd879cfbf",
-    "deck-source/notes.json.gz": "e5c3a3a18f6e6f1b994a637245a1472328f8b6b77b15ee241c6f3f29a9a469d7",
-    "data/provenance.json.gz": "6cb290718f3ffc5d78b18232b7ccd003340626500d85d19b5efb15cd85e0ae9e",
-    "data/official-provenance.json.gz": "ade2ac180f0d0d83203151ad0498413e47e9e258f2e2bbd37c79e39c819152cf",
-    "data/repository-provenance.json.gz": "d44766fdffe41b9e03580cea98063e97e812b6bf760245147d669ddbf0e3e6ef",
+    "data/selection-rules.json": "45c4bbb45320806b07b15bb67975372a2876215980f85caf083878a70ba6755a",
+    "data/corpus-summary.json": "a2b22f10159937eddc08c12beaba2500ccf3a03e63277f577e99eb61d6a9d259",
+    "data/corpus-inventory.json.gz": "e7cbccca783137ec58114ecd3a8b03f0751b345886991e4a3c24d6ffce89a153",
+    "deck-source/notes.json.gz": "7b55071fc58da9094f33b4b0b0ec6e92872577c90935211fa85aa14155b76d61",
+    "data/provenance.json.gz": "e9bb61e88653c212974d0a2aea4b6afa6e619766a43bd8a0884d2d28d6a71c58",
+    "data/official-provenance.json.gz": "bdff4726aed13d68f1a3004b1663ab36b4db0f461b437e89e3dca586a067597b",
+    "data/repository-provenance.json.gz": "e694c792c6f4ac27d50d7422c0b8880c1e0b7287bfd6edd81211b7e309ddaab1",
     "data/sources.json": "cca2b7c5f11f63816b6e9b3d00a42549ad140fdb8e92d1539abb3c0b20b6bc52",
     "data/unmatched-review.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "data/editorial-decisions.json": "52bc612ed5ff236e0137b7103558379ae8c086b4509acd60909c8b6ee7ae8077",
+    "data/editorial-decisions.json": "6539c545d3900ba544c732c1982bec54f39137d388384df04c983377ee154e70",
     "data/reference-adjustments.json": "9d82e41ba68d98df649ded425e5e4ff21486357648de32b5b538cdccc5f34730",
-    "data/frequency.csv": "a74419df1f3a8fcf60b0ed80d196ba7c427f608234db5ced7ace2d67c9a821b8",
+    "data/frequency.csv": "3577c840af3368a7feb83e627d53a50317754edc50b530fe03582d478ec904f7",
     "data/occurrence-exclusions.json": "6fa82937cbcfd4d17a2f7688ff25c98517afdd2ca4ac8a2f5cbb9c4267f3c053"
   }
 }

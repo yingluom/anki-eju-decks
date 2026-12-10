@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "project": "anki-eju-decks",
-  "release": "v26.12.10",
+  "release": "v26.12.10.1",
   "release_date": "2026-12-10",
   "guid_namespace": "anki-eju-decks:note:v1:",
   "model": {
     "id": 171654850448497,
     "name": "EJU 高频词 · egg rolls 模板 v1",
-    "sort_field": "EjuRank"
+    "sort_field": "Sort"
   },
   "deck": {
     "id": 31204378801590,
@@ -139,5 +139,5 @@
     "EjuRank": 60367987659483,
     "EjuSources": 82779151922850
   },
-  "release_timestamp": "2026-12-10T08:04:07+09:00"
+  "release_timestamp": "2026-12-10T20:00:00+09:00"
 }

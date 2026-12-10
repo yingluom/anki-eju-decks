@@ -201,6 +201,7 @@ class Lexicon:
         self.tok = dictionary.Dictionary().create()
         self.root = {"next": {}, "end": defaultdict(list)}
         self.rows, self.meta = {}, {}
+        self.onomatopoeia = set()
         self.stop = set(rules["excluded_function_words"])
         self.badpos = set(rules["excluded_pos"])
         self.rejected = Counter()
@@ -211,6 +212,8 @@ class Lexicon:
                 fields = dict(zip(FIELD_NAMES, cells[2:38]))
                 uid, word = fields["NoteID"], headword(fields["VocabKanji"])
                 self.rows[uid] = fields
+                if any(part == "オノマトペ" for tag in cells[38].split() for part in tag.split("::")):
+                    self.onomatopoeia.add(uid)
                 ts = list(self.tok.tokenize(word, tokenizer.Tokenizer.SplitMode.A))
                 # For katakana entries the upstream display field is often
                 # etymology (e.g. エネルギー -> '(ド) Energie'), not a reading.

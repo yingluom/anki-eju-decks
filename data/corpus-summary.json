@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "v26.12.10",
+  "version": "v26.12.10.1",
   "candidate_basis": "eju_corpus_first",
   "corpus_policy": "combined_eju_past_papers",
   "upstream_commit": "bfcaf2f3829b6aef38bf4eff967f974bf32b2dc2",
@@ -38,21 +38,21 @@
   "text_units": 2551,
   "raw_candidates": 9401,
   "eligible_candidates": 2730,
-  "selected_notes": 2576,
+  "selected_notes": 2574,
   "covered_candidates": 2609,
   "pending_candidates": 0,
   "editorially_excluded": 121,
   "selected_by_group": {
     "EJU 高频词::01 高频": 948,
-    "EJU 高频词::02 中频": 637,
-    "EJU 高频词::03 低频": 991
+    "EJU 高频词::02 中频": 639,
+    "EJU 高频词::03 低频": 987
   },
   "teaching_sources": {
     "egg_rolls": 2384,
-    "project_authored": 192
+    "project_authored": 190
   },
-  "media_files": 7047,
-  "media_bytes": 134420522,
+  "media_files": 7043,
+  "media_bytes": 122149994,
   "cleaning": {
     "official_text_units_from_reviewed_snapshot": 335,
     "json_kept": 2244,

@@ -81,7 +81,7 @@
     <p class="EjuOrigin" lang="ja">元ノート ID：<code>{{UpstreamNoteID}}</code></p>
     {{/UpstreamNoteID}}
     {{^UpstreamNoteID}}
-    <p class="EjuAttribution" lang="ja">語義・例文：anki-eju-decks オリジナル教材。音声：Open JTalk / Mei による合成音声。テンプレート：egg rolls（改編）。</p>
+    <p class="EjuAttribution" lang="ja">語義・例文：anki-eju-decks オリジナル教材。音声：Microsoft Edge Neural TTS（オフライン合成）。テンプレート：egg rolls（改編）。</p>
     {{/UpstreamNoteID}}
   </details>
   {{/EjuSources}}
@@ -91,9 +91,13 @@
 <script>
   showHint()
   toggleBlur()
+  setLang()
+  setType()
+  markWords()
   setEdgeTTS()
   autoCopyWord()
   highlightWords()
+  removeSpaces()
   audioStylePatch()
   hideFrontElements()
   typeof onShownHook !== 'undefined' ? onShownHook.push(forcePlayback) : forcePlayback()

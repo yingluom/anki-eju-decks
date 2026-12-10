@@ -11,7 +11,10 @@
 
   <!-- EJU: frequency summary start -->
   {{#EjuExamCount}}
-  <p class="EjuSummary" lang="ja">EJU 過去問 {{EjuExamCount}} / {{EjuCorpusSize}} 回</p>
+  <div class="EjuSummary">
+    <span class="EjuSummaryText">EJU 过去问 {{EjuExamCount}} / {{EjuCorpusSize}} 回</span>
+    <span class="EjuSections" lang="ja"></span>
+  </div>
   {{/EjuExamCount}}
   <!-- EJU: frequency summary end -->
 
@@ -161,6 +164,38 @@
       feedbackContent: {
         'zh-Hans': '反馈内容',
         'zh-Hant': '反饋內容',
+      },
+      freqHigh: {
+        'zh-Hans': '高频',
+        'zh-Hant': '高頻',
+      },
+      freqMid: {
+        'zh-Hans': '中频',
+        'zh-Hant': '中頻',
+      },
+      freqLow: {
+        'zh-Hans': '低频',
+        'zh-Hant': '低頻',
+      },
+      ejuSummaryPrefix: {
+        'zh-Hans': 'EJU 过去问',
+        'zh-Hant': 'EJU 過去問',
+      },
+      ejuSummarySuffix: {
+        'zh-Hans': '回',
+        'zh-Hant': '回',
+      },
+      ejuEvidenceSummary: {
+        'zh-Hans': 'EJU 出处与统计',
+        'zh-Hant': 'EJU 出處與統計',
+      },
+      ejuStatsPattern: {
+        'zh-Hans': 'EJU 过去问 {exam} / {corpus} 回 · 出现 {token} 次',
+        'zh-Hant': 'EJU 過去問 {exam} / {corpus} 回 · 出現 {token} 次',
+      },
+      ejuRankSuffix: {
+        'zh-Hans': ' · 排名第 {rank}',
+        'zh-Hant': ' · 排名第 {rank}',
       }
     }
     const lang = CONFIG().settings.lang
@@ -290,7 +325,7 @@
       const scheme = CONFIG().dictOptions[dict]
       if (!scheme) {
         searchBtn.title = getTranslation('dictionaryTip')
-        searchBtn.href = 'https://github.com/yingluom/anki-eju-decks/blob/main/README.md#卡片设置'
+        searchBtn.href = 'https://github.com/yingluom/anki-eju-decks/blob/main/README.md#修改跳转的链接'
         return
       }
       searchBtn.removeAttribute('title')
@@ -353,6 +388,8 @@
   function getTags(tags = '{{Tags}}') {
     const ignoreTags = ['$', '^']
     const deleteTags = ['del', 'delete', 'remove', 'outdated']
+    const sectionOrder = ['読解', '聴読解', '聴解', '記述']
+    const hiddenTags = new Set(['过去问', '原创教材', '合成', '基础词', ...sectionOrder])
 
     const rawTags = tags.split(/\s+/)
       .map(tag => tag.split('::').pop())
@@ -360,29 +397,67 @@
       .map(tag => tag.split('-').pop())
       .filter(tag => tag && !ignoreTags.some(prefix => tag.startsWith(prefix)))
 
-    const deleted = rawTags.filter(tag => deleteTags.includes(tag))
-    const normal = rawTags.filter(tag => !deleteTags.includes(tag))
+    const sections = sectionOrder.filter(sec => rawTags.includes(sec))
+    const visibleRaw = rawTags.filter(tag => !hiddenTags.has(tag))
+    const deleted = visibleRaw.filter(tag => deleteTags.includes(tag))
+    const normal = visibleRaw.filter(tag => !deleteTags.includes(tag))
+
+    const freqMap = {
+      '高频': getTranslation('freqHigh') || '高频',
+      '中频': getTranslation('freqMid') || '中频',
+      '低频': getTranslation('freqLow') || '低频',
+    }
+    const localized = normal.map(tag => freqMap[tag] || tag)
 
     const compareTags = (a, b) => {
-      const getPriority = s => s.startsWith('N') ? 0 : /^[a-zA-Z]/.test(s) ? 1 : 2
+      const freqList = ['高频', '中频', '低频', '高頻', '中頻', '低頻']
+      const lexicalList = ['カタカナ語', 'オノマトペ']
+      const getPriority = s => freqList.includes(s) ? 0 : lexicalList.includes(s) ? 1 : 2
       const pa = getPriority(a)
       const pb = getPriority(b)
       if (pa !== pb) return pa - pb
       return a.localeCompare(b)
     }
-    const sorted = [...normal].sort(compareTags)
+    const sorted = [...new Set(localized)].sort(compareTags)
 
     return {
       all: [...sorted, ...deleted],
       formatted: [...sorted, ...deleted].join('・'),
+      sections,
       isDeleted: deleted.length > 0,
-      isLoanword: sorted.includes?.('外'),
+      isLoanword: rawTags.includes('カタカナ語') || rawTags.includes('外'),
     }
   }
 
   function setLang() {
-    updateText('.Level', getTags().formatted)
+    const parsedTags = getTags()
+    updateText('.Level', parsedTags.formatted)
     updateText('.Feedback', getCurrentVersion() ? `${getCurrentVersion()}・${getTranslation('feedback')}` : getTranslation('feedback'))
+    const summaryTextEl = document.querySelector('.EjuSummaryText')
+    if (summaryTextEl && '{{EjuExamCount}}') {
+      summaryTextEl.textContent = `${getTranslation('ejuSummaryPrefix')} {{EjuExamCount}} / {{EjuCorpusSize}} ${getTranslation('ejuSummarySuffix')}`
+    }
+    const sectionsEl = document.querySelector('.EjuSections')
+    if (sectionsEl) {
+      sectionsEl.innerHTML = parsedTags.sections
+        .map(s => `<span class="EjuSectionBadge">${s}</span>`)
+        .join('')
+    }
+    const evidenceSummary = document.querySelector('#BackSide .EjuEvidence summary')
+    if (evidenceSummary) {
+      evidenceSummary.textContent = getTranslation('ejuEvidenceSummary')
+    }
+    const statsEl = document.querySelector('#BackSide .EjuStats')
+    if (statsEl && '{{EjuExamCount}}') {
+      let statsText = getTranslation('ejuStatsPattern')
+        .replace('{exam}', '{{EjuExamCount}}')
+        .replace('{corpus}', '{{EjuCorpusSize}}')
+        .replace('{token}', '{{EjuTokenCount}}')
+      if ('{{EjuRank}}') {
+        statsText += getTranslation('ejuRankSuffix').replace('{rank}', '{{EjuRank}}')
+      }
+      statsEl.textContent = statsText
+    }
     const lang = CONFIG().settings.lang
     if (lang === 'zh-Hant') {
       document.documentElement.lang = lang

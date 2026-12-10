@@ -53,7 +53,7 @@
 
 项目编写的释义、日语例句、简繁译文和注音用于教学。例句为原创，不是复制的真题原句。来源字段记录的是词在过去问中的出现证据，不能让学习者误以为卡片例句来自试题。
 
-新词音调未核实则留空，不根据汉字或语音合成结果猜测。本项目原创词条的单词和例句音频由 [generate_supplemental_audio.py](../scripts/generate_supplemental_audio.py) 在本地使用 Open JTalk / `pyopenjtalk` 与 Mei normal 声音合成，明确标记“合成”。单词输入为核对过的假名，例句输入为实际原创句子；生成清单保存输入、参数、声音文件和输出哈希。没有逐条真人听审时必须如实记录，不能将自动韵律当作核实过的音调。声音署名见 [HTS-Mei.txt](../licenses/HTS-Mei.txt) 与 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
+135 条已核实音调依据开源 BSD 许可的 NINJAL UniDic 2.1.2 单语素及明确规则复合词查证填入；易发生连浊或音拍回退的复合词保持留空，不根据汉字或语音合成结果猜测。本项目原创词条的单词和例句音频由 [generate_supplemental_audio.py](../scripts/generate_supplemental_audio.py) 使用 **Microsoft Edge Neural TTS**（`ja-JP-NanamiNeural` / `ja-JP-KeitaNeural`）离线预生成并经 FFmpeg 响度统一至 `-16 LUFS`（打包为 5 个 ZIP 分片），在模板及清单中明确标记“合成”。生成清单保存输入、参数、声音名称和输出哈希。声音许可与署名见 [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md)。
 
 ## 5. 来源与成卡覆盖审计
 

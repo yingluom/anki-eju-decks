@@ -1,6 +1,6 @@
 # 上游模板审计与改编记录
 
-恢复更新日期：2026-12-10。本文记录模板来源与兼容边界，不表示已经发布；实际构建结果见 [VERIFICATION.md](VERIFICATION.md)。
+恢复更新日期：2026-12-10（`v26.12.10.1`）。本文记录模板来源与兼容边界，实际构建结果见 [VERIFICATION.md](VERIFICATION.md)。
 
 ## 1. 固定模板来源
 
@@ -46,11 +46,11 @@ EJU 追加字段为 `UpstreamNoteID`、`EjuExamCount`、`EjuTokenCount`、`EjuCo
 - 保留四组句子、目标词高亮、类型提示、简繁字段、词性、词典跳转、可选复制及在线 TTS。
 - 沿用思源宋体、暗色主题、宽度断点和移动端适配；EJU 来源与统计样式放在专用区域。
 
-新词缺少核实音调时留空，不用合成韵律补填。简繁译文应分别存储，不以模板运行时自动转换替代。
+新词经 UniDic 2.1.2 明确核验后填写音调，未核实复合词留空，不用合成韵律补填。简繁译文应分别存储，并在模板正反面统一通过 `setLang()` 同步切换，不以运行时简繁转换替代。
 
 ## 4. EJU 改动与网络功能
 
-正面显示 EJU 出现回次摘要，背面增加可折叠来源和统计区域。来源类别必须如实显示，不能将项目转录署名为 JASSO 原始文件，也不能把原创教学例句说成真题原句。
+正面显示 EJU 出现回次摘要与板块徽章（`読解` / `聴読解` / `聴解` / `記述`），背面增加可折叠来源和统计区域（限高滚动，保持长词条可浏览），并在正反面均运行 `setLang()` / `setType()` / `markWords()` / `removeSpaces()` 以确保 Desktop / iOS / AnkiWeb / Android 行为一致。来源类别必须如实显示，不能将项目转录署名为 JASSO 原始文件，也不能把原创教学例句说成真题原句。
 
 更新检查、下载、反馈和设置帮助改为本项目仓库地址，状态名称使用 `ejuVersionCheck`、`ejuAudioKeydown`。日期版本比较支持修订号，按数值分段比较，例如 `v26.12.10.1`；这不是对旧模板 JavaScript 完全未改动的拷贝。
 
@@ -63,12 +63,12 @@ https://ms-ra-forwarder-for-ifreetime-five-steel.vercel.app/api/aiyue
 https://anki.0w0.live/api/aiyue
 ```
 
-在线 TTS 与本地 Open JTalk / Mei 生成是独立功能；播放本地合成 MP3 不需要开启上述服务。版本检查访问本项目 GitHub Releases API，缓存检查结果；失败不应阻止本地学习。
+在线 TTS 与本地预生成 Edge Neural MP3 是独立功能；播放本地合成 MP3 不需要开启上述服务。版本检查访问本项目 GitHub Releases API，缓存检查结果；失败不应阻止本地学习。
 
 ## 5. 字体、声音与测试边界
 
 保留三个字体文件：`_SourceHanSerifCN-Medium.otf`、`_SourceHanSerifJP-Medium.otf`、`_SourceHanSerifTW-Medium.otf`。字体单独使用 SIL Open Font License 1.1，见 [OFL-SourceHanSerif.txt](../licenses/OFL-SourceHanSerif.txt)。
 
-本项目原创词条音频使用 MMDAgent Project Team 发布的 HTS Voice “Mei”，原版权为 Nagoya Institute of Technology, Department of Computer Science，声音许可为 CC BY 3.0，见 [HTS-Mei.txt](../licenses/HTS-Mei.txt)。合成媒体与上游媒体分来源记录，不能当作官方考试录音或已人工核实音调。
+本项目原创词条音频自 `v26.12.10.1` 起使用 Microsoft Edge Neural TTS（`ja-JP-NanamiNeural` / `ja-JP-KeitaNeural`）离线预生成（`v26.12.10` 曾使用 MMDAgent Project Team 的 HTS Voice “Mei”，保留 [HTS-Mei.txt](../licenses/HTS-Mei.txt)）；音调核验依据 NINJAL UniDic 2.1.2（[BSD-UniDic.txt](../licenses/BSD-UniDic.txt)）。合成媒体与上游媒体分来源记录，不能当作官方考试录音。
 
 保留模板功能不等于所有设备都已实测。网页预览不能替代 AnkiMobile、AnkiDroid 等实机验证。构建应使用实际 Anki 导入检查笔记、卡片、媒体和更新行为；句子槽位顺序、模板脚本、字段转义和音频引用也需验证。结果以 [VERIFICATION.md](VERIFICATION.md) 为准，不沿用旧版本的差异行数或文件哈希证明新版本正确。

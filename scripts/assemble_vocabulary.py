@@ -79,9 +79,10 @@ def native_fields(entry, audio):
     fields = dict.fromkeys(FIELD_NAMES + EXTRA_FIELDS, '')
     fields.update(NoteID='EJU-' + native_id(entry['lemma'], entry['reading']),
                   VocabKanji=entry.get('headword', entry['lemma']),
+                  VocabPitch=entry.get('pitch', ''),
                   VocabFurigana=entry['reading_hiragana'], VocabPoS=entry['part_of_speech'],
                   VocabDefSC=entry['definition_sc'], VocabDefTC=entry['definition_tc'],
-                  VocabPlus='本项目依据 EJU 真题新增；例句为原创教学例句，单词与例句使用本地合成音频。未填写未经核实的音调。',
+                  VocabPlus=entry.get('vocab_plus', ''),
                   VocabAudio='[sound:' + audio['word_filename'] + ']',
                   SentKanji1=entry['sentence'], SentFurigana1=entry['sentence_furigana'],
                   SentDefSC1=entry['sentence_sc'], SentDefTC1=entry['sentence_tc'],
@@ -228,6 +229,11 @@ def run(args):
     notes, frequency, provenance, official_provenance, repository_provenance = [], [], {}, {}, {}
     version = (ROOT / 'VERSION').read_text().strip()
     corpus_size = inventory['metadata']['corpus_exam_count']
+    basic_path = ROOT / 'data/basic-words.json'
+    basic_words = ({(w['headword'], w['reading']) for w in read_json(basic_path).get('words', [])}
+                   if basic_path.exists() else set())
+    section_tags = {'reading': 'EJU::読解', 'listeningReading': 'EJU::聴読解',
+                    'listening': 'EJU::聴解', 'writing': 'EJU::記述'}
     for rank, group in enumerate(selected, 1):
         fields = group['fields']
         count = len(group['exams'])
@@ -235,12 +241,17 @@ def run(args):
         refs = group['references']
         official_refs = [r for r in refs if r['source_id'] in official_ids]
         repository_refs = [r for r in refs if r['source_id'] not in official_ids]
-        fields.update(Alt1='',Alt2='',EjuExamCount=str(count),EjuTokenCount=str(group['token_count']),
+        fields.update(Alt1='',Alt2='',Sort=f'{rank:04d}',EjuExamCount=str(count),
+                      EjuTokenCount=str(group['token_count']),
                       EjuCorpusSize=str(corpus_size),EjuRank=str(rank),EjuSources=sources_html(refs))
         tags = ['EJU::' + tier.split(' ',1)[1], 'EJU::过去问', 'anki-eju-decks::' + version]
+        tags.extend(sorted({section_tags[r['section']] for r in refs if r['section'] in section_tags}))
         if group['teaching_source'] == 'project_authored':
-            fields['Sort'] = str(rank)
             tags += ['EJU::原创教材','音频::合成']
+        elif fields.get('UpstreamNoteID') in resources.lexicon.onomatopoeia:
+            tags.append('オノマトペ')
+        if (group['headword'], group['reading']) in basic_words:
+            tags.append('EJU::基础词')
         if re.fullmatch(r'[ァ-ヺー]+',group['headword']): tags.append('カタカナ語')
         candidate_ids = [c['candidate_id'] for c in group['candidates']]
         notes.append(dict(fields=fields,tags=tags,deck='EJU 高频词::'+tier,

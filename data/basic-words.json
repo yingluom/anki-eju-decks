@@ -1,0 +1,734 @@
+{
+  "schema_version": 1,
+  "description": "Curated foundational everyday Japanese words tagged EJU::基础词 so intermediate/advanced learners can filter them (-tag:EJU::基础词) without altering EJU selection, ranking, or subdeck grouping. Independent of JLPT levels.",
+  "words": [
+    {
+      "headword": "言う",
+      "reading": "いう"
+    },
+    {
+      "headword": "人",
+      "reading": "ひと"
+    },
+    {
+      "headword": "学生",
+      "reading": "がくせい"
+    },
+    {
+      "headword": "自分",
+      "reading": "じぶん"
+    },
+    {
+      "headword": "そう",
+      "reading": "そう"
+    },
+    {
+      "headword": "時",
+      "reading": "とき"
+    },
+    {
+      "headword": "考える",
+      "reading": "かんがえる"
+    },
+    {
+      "headword": "思う",
+      "reading": "おもう"
+    },
+    {
+      "headword": "どう",
+      "reading": "どう"
+    },
+    {
+      "headword": "いい",
+      "reading": "いい"
+    },
+    {
+      "headword": "見る",
+      "reading": "みる"
+    },
+    {
+      "headword": "中",
+      "reading": "なか"
+    },
+    {
+      "headword": "多い",
+      "reading": "おおい"
+    },
+    {
+      "headword": "分かる",
+      "reading": "わかる"
+    },
+    {
+      "headword": "方",
+      "reading": "ほう"
+    },
+    {
+      "headword": "良い",
+      "reading": "よい"
+    },
+    {
+      "headword": "作る",
+      "reading": "つくる"
+    },
+    {
+      "headword": "どんな",
+      "reading": "どんな"
+    },
+    {
+      "headword": "しかし",
+      "reading": "しかし"
+    },
+    {
+      "headword": "持つ",
+      "reading": "もつ"
+    },
+    {
+      "headword": "同じ",
+      "reading": "おなじ"
+    },
+    {
+      "headword": "所",
+      "reading": "ところ"
+    },
+    {
+      "headword": "知る",
+      "reading": "しる"
+    },
+    {
+      "headword": "聞く",
+      "reading": "きく"
+    },
+    {
+      "headword": "よく",
+      "reading": "よく"
+    },
+    {
+      "headword": "次",
+      "reading": "つぎ"
+    },
+    {
+      "headword": "また",
+      "reading": "また"
+    },
+    {
+      "headword": "行く",
+      "reading": "いく"
+    },
+    {
+      "headword": "入る",
+      "reading": "はいる"
+    },
+    {
+      "headword": "先生",
+      "reading": "せんせい"
+    },
+    {
+      "headword": "話す",
+      "reading": "はなす"
+    },
+    {
+      "headword": "使う",
+      "reading": "つかう"
+    },
+    {
+      "headword": "読む",
+      "reading": "よむ"
+    },
+    {
+      "headword": "問題",
+      "reading": "もんだい"
+    },
+    {
+      "headword": "話",
+      "reading": "はなし"
+    },
+    {
+      "headword": "前",
+      "reading": "まえ"
+    },
+    {
+      "headword": "高い",
+      "reading": "たかい"
+    },
+    {
+      "headword": "後",
+      "reading": "あと"
+    },
+    {
+      "headword": "場所",
+      "reading": "ばしょ"
+    },
+    {
+      "headword": "体",
+      "reading": "からだ"
+    },
+    {
+      "headword": "新しい",
+      "reading": "あたらしい"
+    },
+    {
+      "headword": "書く",
+      "reading": "かく"
+    },
+    {
+      "headword": "生活",
+      "reading": "せいかつ"
+    },
+    {
+      "headword": "やる",
+      "reading": "やる"
+    },
+    {
+      "headword": "出る",
+      "reading": "でる"
+    },
+    {
+      "headword": "大学",
+      "reading": "だいがく"
+    },
+    {
+      "headword": "そして",
+      "reading": "そして"
+    },
+    {
+      "headword": "取る",
+      "reading": "とる"
+    },
+    {
+      "headword": "大きい",
+      "reading": "おおきい"
+    },
+    {
+      "headword": "まず",
+      "reading": "まず"
+    },
+    {
+      "headword": "こう",
+      "reading": "こう"
+    },
+    {
+      "headword": "少ない",
+      "reading": "すくない"
+    },
+    {
+      "headword": "違う",
+      "reading": "ちがう"
+    },
+    {
+      "headword": "たくさん",
+      "reading": "たくさん"
+    },
+    {
+      "headword": "子供",
+      "reading": "こども"
+    },
+    {
+      "headword": "男子",
+      "reading": "だんし"
+    },
+    {
+      "headword": "女子",
+      "reading": "じょし"
+    },
+    {
+      "headword": "本",
+      "reading": "ほん"
+    },
+    {
+      "headword": "上",
+      "reading": "うえ"
+    },
+    {
+      "headword": "出す",
+      "reading": "だす"
+    },
+    {
+      "headword": "日",
+      "reading": "ひ"
+    },
+    {
+      "headword": "質問",
+      "reading": "しつもん"
+    },
+    {
+      "headword": "入れる",
+      "reading": "いれる"
+    },
+    {
+      "headword": "来る",
+      "reading": "くる"
+    },
+    {
+      "headword": "あまり",
+      "reading": "あまり"
+    },
+    {
+      "headword": "少し",
+      "reading": "すこし"
+    },
+    {
+      "headword": "難しい",
+      "reading": "むずかしい"
+    },
+    {
+      "headword": "食べる",
+      "reading": "たべる"
+    },
+    {
+      "headword": "言葉",
+      "reading": "ことば"
+    },
+    {
+      "headword": "目",
+      "reading": "め"
+    },
+    {
+      "headword": "ほか",
+      "reading": "ほか"
+    },
+    {
+      "headword": "大切",
+      "reading": "たいせつ"
+    },
+    {
+      "headword": "今",
+      "reading": "いま"
+    },
+    {
+      "headword": "国",
+      "reading": "くに"
+    },
+    {
+      "headword": "決める",
+      "reading": "きめる"
+    },
+    {
+      "headword": "一番",
+      "reading": "いちばん"
+    },
+    {
+      "headword": "いろいろ",
+      "reading": "いろいろ"
+    },
+    {
+      "headword": "仕事",
+      "reading": "しごと"
+    },
+    {
+      "headword": "買う",
+      "reading": "かう"
+    },
+    {
+      "headword": "強い",
+      "reading": "つよい"
+    },
+    {
+      "headword": "好き",
+      "reading": "すき"
+    },
+    {
+      "headword": "住む",
+      "reading": "すむ"
+    },
+    {
+      "headword": "今日",
+      "reading": "きょう"
+    },
+    {
+      "headword": "面白い",
+      "reading": "おもしろい"
+    },
+    {
+      "headword": "外",
+      "reading": "そと"
+    },
+    {
+      "headword": "教える",
+      "reading": "おしえる"
+    },
+    {
+      "headword": "木",
+      "reading": "き"
+    },
+    {
+      "headword": "鳥",
+      "reading": "とり"
+    },
+    {
+      "headword": "学校",
+      "reading": "がっこう"
+    },
+    {
+      "headword": "立つ",
+      "reading": "たつ"
+    },
+    {
+      "headword": "昔",
+      "reading": "むかし"
+    },
+    {
+      "headword": "一緒",
+      "reading": "いっしょ"
+    },
+    {
+      "headword": "もっと",
+      "reading": "もっと"
+    },
+    {
+      "headword": "乗る",
+      "reading": "のる"
+    },
+    {
+      "headword": "水",
+      "reading": "みず"
+    },
+    {
+      "headword": "短い",
+      "reading": "みじかい"
+    },
+    {
+      "headword": "低い",
+      "reading": "ひくい"
+    },
+    {
+      "headword": "頭",
+      "reading": "あたま"
+    },
+    {
+      "headword": "まだ",
+      "reading": "まだ"
+    },
+    {
+      "headword": "広い",
+      "reading": "ひろい"
+    },
+    {
+      "headword": "答え",
+      "reading": "こたえ"
+    },
+    {
+      "headword": "声",
+      "reading": "こえ"
+    },
+    {
+      "headword": "電話",
+      "reading": "でんわ"
+    },
+    {
+      "headword": "勉強",
+      "reading": "べんきょう"
+    },
+    {
+      "headword": "海",
+      "reading": "うみ"
+    },
+    {
+      "headword": "親",
+      "reading": "おや"
+    },
+    {
+      "headword": "悪い",
+      "reading": "わるい"
+    },
+    {
+      "headword": "お金",
+      "reading": "おかね"
+    },
+    {
+      "headword": "お店",
+      "reading": "おみせ"
+    },
+    {
+      "headword": "お菓子",
+      "reading": "おかし"
+    },
+    {
+      "headword": "小さい",
+      "reading": "ちいさい"
+    },
+    {
+      "headword": "長い",
+      "reading": "ながい"
+    },
+    {
+      "headword": "近い",
+      "reading": "ちかい"
+    },
+    {
+      "headword": "遠い",
+      "reading": "とおい"
+    },
+    {
+      "headword": "早い",
+      "reading": "はやい"
+    },
+    {
+      "headword": "遅い",
+      "reading": "おそい"
+    },
+    {
+      "headword": "古い",
+      "reading": "ふるい"
+    },
+    {
+      "headword": "楽しい",
+      "reading": "たのしい"
+    },
+    {
+      "headword": "重い",
+      "reading": "おもい"
+    },
+    {
+      "headword": "軽い",
+      "reading": "かるい"
+    },
+    {
+      "headword": "明るい",
+      "reading": "あかるい"
+    },
+    {
+      "headword": "暗い",
+      "reading": "くらい"
+    },
+    {
+      "headword": "寒い",
+      "reading": "さむい"
+    },
+    {
+      "headword": "暖かい",
+      "reading": "あたたかい"
+    },
+    {
+      "headword": "飲む",
+      "reading": "のむ"
+    },
+    {
+      "headword": "寝る",
+      "reading": "ねる"
+    },
+    {
+      "headword": "起きる",
+      "reading": "おきる"
+    },
+    {
+      "headword": "歩く",
+      "reading": "あるく"
+    },
+    {
+      "headword": "走る",
+      "reading": "はしる"
+    },
+    {
+      "headword": "泳ぐ",
+      "reading": "およぐ"
+    },
+    {
+      "headword": "待つ",
+      "reading": "まつ"
+    },
+    {
+      "headword": "会う",
+      "reading": "あう"
+    },
+    {
+      "headword": "帰る",
+      "reading": "かえる"
+    },
+    {
+      "headword": "休む",
+      "reading": "やすむ"
+    },
+    {
+      "headword": "働く",
+      "reading": "はたらく"
+    },
+    {
+      "headword": "遊ぶ",
+      "reading": "あそぶ"
+    },
+    {
+      "headword": "始める",
+      "reading": "はじめる"
+    },
+    {
+      "headword": "終わる",
+      "reading": "おわる"
+    },
+    {
+      "headword": "開ける",
+      "reading": "あける"
+    },
+    {
+      "headword": "名前",
+      "reading": "なまえ"
+    },
+    {
+      "headword": "家族",
+      "reading": "かぞく"
+    },
+    {
+      "headword": "母",
+      "reading": "はは"
+    },
+    {
+      "headword": "友達",
+      "reading": "ともだち"
+    },
+    {
+      "headword": "部屋",
+      "reading": "へや"
+    },
+    {
+      "headword": "家",
+      "reading": "いえ"
+    },
+    {
+      "headword": "毎日",
+      "reading": "まいにち"
+    },
+    {
+      "headword": "朝",
+      "reading": "あさ"
+    },
+    {
+      "headword": "夜",
+      "reading": "よる"
+    },
+    {
+      "headword": "春",
+      "reading": "はる"
+    },
+    {
+      "headword": "夏",
+      "reading": "なつ"
+    },
+    {
+      "headword": "秋",
+      "reading": "あき"
+    },
+    {
+      "headword": "冬",
+      "reading": "ふゆ"
+    },
+    {
+      "headword": "山",
+      "reading": "やま"
+    },
+    {
+      "headword": "川",
+      "reading": "かわ"
+    },
+    {
+      "headword": "花",
+      "reading": "はな"
+    },
+    {
+      "headword": "雨",
+      "reading": "あめ"
+    },
+    {
+      "headword": "風",
+      "reading": "かぜ"
+    },
+    {
+      "headword": "雪",
+      "reading": "ゆき"
+    },
+    {
+      "headword": "空",
+      "reading": "そら"
+    },
+    {
+      "headword": "車",
+      "reading": "くるま"
+    },
+    {
+      "headword": "電車",
+      "reading": "でんしゃ"
+    },
+    {
+      "headword": "駅",
+      "reading": "えき"
+    },
+    {
+      "headword": "道",
+      "reading": "みち"
+    },
+    {
+      "headword": "店",
+      "reading": "みせ"
+    },
+    {
+      "headword": "足",
+      "reading": "あし"
+    },
+    {
+      "headword": "口",
+      "reading": "くち"
+    },
+    {
+      "headword": "耳",
+      "reading": "みみ"
+    },
+    {
+      "headword": "顔",
+      "reading": "かお"
+    },
+    {
+      "headword": "色",
+      "reading": "いろ"
+    },
+    {
+      "headword": "白",
+      "reading": "しろ"
+    },
+    {
+      "headword": "黒",
+      "reading": "くろ"
+    },
+    {
+      "headword": "赤",
+      "reading": "あか"
+    },
+    {
+      "headword": "青",
+      "reading": "あお"
+    },
+    {
+      "headword": "白い",
+      "reading": "しろい"
+    },
+    {
+      "headword": "黒い",
+      "reading": "くろい"
+    },
+    {
+      "headword": "とても",
+      "reading": "とても"
+    },
+    {
+      "headword": "すぐ",
+      "reading": "すぐ"
+    },
+    {
+      "headword": "もう",
+      "reading": "もう"
+    },
+    {
+      "headword": "ちょっと",
+      "reading": "ちょっと"
+    },
+    {
+      "headword": "みんな",
+      "reading": "みんな"
+    },
+    {
+      "headword": "皆",
+      "reading": "みな"
+    },
+    {
+      "headword": "なぜ",
+      "reading": "なぜ"
+    }
+  ]
+}

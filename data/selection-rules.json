@@ -97,5 +97,16 @@
     "lemma asc",
     "reading asc",
     "pos asc"
-  ]
+  ],
+  "study_tags": {
+    "section_tags": {
+      "reading": "EJU::読解",
+      "listeningReading": "EJU::聴読解",
+      "listening": "EJU::聴解",
+      "writing": "EJU::記述"
+    },
+    "basic_words_file": "data/basic-words.json",
+    "basic_word_tag": "EJU::基础词",
+    "note": "Tags aid Anki browser filtering only and never affect word eligibility, subdeck assignment, or ranking."
+  }
 }

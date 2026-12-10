@@ -148,10 +148,10 @@ def load_notes(path: Path, schema: dict) -> dict:
             for name in ("VocabDefTC", "SentKanji1", "SentFurigana1", "SentDefSC1", "SentDefTC1", "SentAudio1"):
                 if not fields[name].strip():
                     raise BuildError(f"Note {note_id}: project-authored entry is missing {name}")
-            if fields["VocabPitch"].strip():
-                raise BuildError(f"Note {note_id}: project-authored pitch has not been independently verified; leave it empty")
-            if "合成" not in fields["VocabPlus"]:
-                raise BuildError(f"Note {note_id}: project-authored audio must be labelled 合成 in VocabPlus")
+            if fields["VocabPitch"].strip() and not re.fullmatch(r"[⓪①②③④⑤⑥⑦⑧⑨⑩⑪⑫]+", fields["VocabPitch"].strip()):
+                raise BuildError(f"Note {note_id}: invalid VocabPitch format {fields['VocabPitch']!r}")
+            if "音频::合成" not in row.get("tags", []) and "合成" not in fields["VocabPlus"]:
+                raise BuildError(f"Note {note_id}: project-authored audio must be tagged 音频::合成")
         counts = {}
         for name in ("EjuExamCount", "EjuTokenCount", "EjuCorpusSize", "EjuRank"):
             if not re.fullmatch(r"[1-9][0-9]*", fields[name]):
